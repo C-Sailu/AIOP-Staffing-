@@ -1,0 +1,16 @@
+employee_id,employee_name,skills,education,experience_years,industry_experience,bench_status,expected_salary_lpa
+AIR001,Ravi Kumar,"Python, Advanced Python, SQL, PostgreSQL, AWS, FastAPI, REST API, Docker",B.Tech Computer Science,3,"IT, Software Development, Cloud Computing",Available,6.5
+AIR002,Priya Sharma,"Java, Core Java, Spring Boot, Microservices, SQL, MySQL, Hibernate, REST API",B.Tech Information Technology,4,"Banking, FinTech, Financial Services",Available,7
+AIR003,Kiran Reddy,"SAP MM, SAP FICO, SAP S/4HANA, Material Management, Financial Accounting, Procurement",MBA Finance,5,"Manufacturing, Automotive, Supply Chain",Available,8.5
+AIR004,Sneha Rao,"Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, Pandas, NumPy, NLP",B.Tech AI & ML,2,"IT, Artificial Intelligence, Data Science",Allocated,5
+AIR005,Arjun Kumar,"AWS, EC2, S3, Lambda, Docker, Kubernetes, CI/CD, Jenkins, Terraform, Linux",B.Tech Computer Science,3,"Telecom, Cloud Infrastructure, DevOps",Available,6.6
+AIR006,Meena Patel,"Python, SQL, Power BI, Tableau, Excel, Pandas, Data Analysis, ETL",B.Tech Information Technology,4,"Banking, Retail, Data Analytics",Available,6.2
+AIR007,Suresh Reddy,"SAP FICO, SAP MM, SAP SD, SAP S/4HANA, ERP, Financial Accounting",B.Tech Mechanical Engineering,6,"Manufacturing, Automotive, ERP",Available,9
+AIR008,Anjali Verma,"Java, Spring Boot, Microservices, AWS, Kafka, MongoDB, REST API, Git",B.Tech Computer Science,3,"IT, E-commerce, Banking",Available,7.2
+AIR009,Vikram Singh,"Python, Django, FastAPI, PostgreSQL, MongoDB, Redis, REST API, Git",B.Tech Computer Science,5,"IT, Product Development, Healthcare",Available,8
+AIR010,Neha Gupta,"Machine Learning, Python, TensorFlow, PyTorch, NLP, Generative AI, LLM, LangChain",M.Tech AI & ML,3,"IT, AI, Data Science",Available,8.5
+AIR011,Rahul Sharma,"AWS, Azure, Docker, Kubernetes, Terraform, Jenkins, Ansible, Linux",B.Tech Electronics,5,"Telecom, Cloud Computing, DevOps",Available,8
+AIR012,Divya Reddy,"SAP MM, SAP WM, SAP EWM, Procurement, Inventory Management, SAP S/4HANA",MBA Operations,4,"Manufacturing, Logistics, Supply Chain",Available,7.8
+AIR013,Manoj Kumar,"SQL, Python, Power BI, Tableau, ETL, Data Warehousing, Snowflake",B.Tech Computer Science,3,"Banking, Finance, Analytics",Available,6
+AIR014,Pooja Nair,"Java, Spring Boot, SQL, Hibernate, Microservices, Angular, REST API",B.Tech Information Technology,2,"IT, Banking, Software Development",Available,5.5
+AIR015,Ajay Verma,"Python, AWS, Machine Learning, Scikit-learn, Pandas, NumPy, Flask, FastAPI",B.Tech AI & ML,4,"IT, Manufacturing, AI Solutions",Available,7.5
