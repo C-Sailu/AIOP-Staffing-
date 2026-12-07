@@ -23,7 +23,9 @@ from database import get_db
 from database import Base, engine, create_tables
 from sqlalchemy import select
 from schemas import ConfigurationCreate
-
+from fastapi.responses import HTMLResponse
+from fastapi.templating import Jinja2Templates
+from fastapi.responses import HTMLResponse
 # --------------------------------------------------
 # LOAD ENVIRONMENT VARIABLES
 # --------------------------------------------------
@@ -31,6 +33,9 @@ from schemas import ConfigurationCreate
 try:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     load_dotenv(os.path.join(BASE_DIR, ".env"))
+    templates = Jinja2Templates(
+    directory=os.path.join(BASE_DIR, "templates")
+)
 
     app = FastAPI()
     
@@ -1242,14 +1247,26 @@ async def search_jobs(
     print(f"Database save result: {database_result}")
 
     # STEP 11: Save successful extracted jobs into JSON
-    with open(EXTRACTED_FILE, "w", encoding="utf-8") as file:
-        json.dump(
-            final_jobs,
-            file,
-            indent=4,
-            ensure_ascii=False
-        )
 
+    # Add configuration ID to every extracted job
+    for job in final_jobs:
+        job["configuration_id"] = configuration_id
+
+    # Create a separate file for this configuration
+    configuration_file = os.path.join(
+        BASE_DIR,
+        f"extracted_jobs_config_{configuration_id}.json"
+    )
+    # Save all extracted jobs
+    with open(configuration_file, "w", encoding="utf-8") as file:
+
+        json.dump(
+        final_jobs,
+        file,
+        indent=4,
+        ensure_ascii=False
+    )
+    print("Extracted jobs saved:", configuration_file)
     # STEP 12: Calculate total processing time
     total_time = round(time.time() - start_time, 2)
 
@@ -1269,74 +1286,6 @@ async def search_jobs(
         "failed_job_details": failed_jobs,
         "jobs": final_jobs
     }
-
-# --------------------------------------------------
-# DOWNLOAD ORIGINAL SERPAPI RESPONSE
-# --------------------------------------------------
-
-@app.get("/download/original")
-def download_original():
-
-    try:
-
-        if not os.path.exists(ORIGINAL_FILE):
-
-            raise HTTPException(
-                status_code=404,
-                detail="Original response file not found. Run a search first."
-            )
-
-        return FileResponse(
-            path=ORIGINAL_FILE,
-            filename="serpapi_response.json",
-            media_type="application/json"
-        )
-
-    except HTTPException:
-
-        raise
-
-    except Exception as error:
-
-        raise HTTPException(
-            status_code=500,
-            detail=f"Original file download failed: {str(error)}"
-        )
-
-
-# --------------------------------------------------
-# DOWNLOAD EXTRACTED JOB RECORDS
-# --------------------------------------------------
-
-@app.get("/download/extracted")
-def download_extracted():
-
-    try:
-
-        if not os.path.exists(EXTRACTED_FILE):
-
-            raise HTTPException(
-                status_code=404,
-                detail="Extracted jobs file not found. Run a search first."
-            )
-
-        return FileResponse(
-            path=EXTRACTED_FILE,
-            filename="extracted_jobs.json",
-            media_type="application/json"
-        )
-
-    except HTTPException:
-
-        raise
-
-    except Exception as error:
-
-        raise HTTPException(
-            status_code=500,
-            detail=f"Extracted file download failed: {str(error)}"
-        )
-
 
 # --------------------------------------------------
 # RETRIEVE ALL STORED HIRING SIGNALS
@@ -1582,6 +1531,68 @@ async def health():
     await create_tables()
     return "code successful"
 
+
+@app.get(
+    "/download/extracted/{configuration_id}",
+    response_class=HTMLResponse
+)
+async def download_extracted(
+    configuration_id: int,
+    db: AsyncSession = Depends(get_db)
+):
+    try:
+        configuration = await db.get(Configuration, configuration_id)
+
+        if configuration is None:
+            raise HTTPException(
+                status_code=404,
+                detail="Configuration not found."
+            )
+
+        configuration_file = os.path.join(
+            BASE_DIR,
+            f"extracted_jobs_config_{configuration_id}.json"
+        )
+
+        if not os.path.exists(configuration_file):
+            raise HTTPException(
+                status_code=404,
+                detail="No extracted jobs file found. Run a search first."
+            )
+
+        with open(configuration_file, "r", encoding="utf-8") as file:
+            jobs = json.load(file)
+
+        if not jobs:
+            raise HTTPException(
+                status_code=404,
+                detail="No extracted jobs available for this configuration."
+            )
+
+        html_content = templates.get_template(
+            "extracted_jobs.html"
+        ).render(
+            jobs=jobs,
+            configuration_id=configuration_id
+        )
+
+        return HTMLResponse(
+    content=html_content,
+    headers={
+        "Content-Disposition": f'attachment; filename="extracted_jobs_config_{configuration_id}.html"'
+    }
+)
+
+    except HTTPException:
+        raise
+
+    except Exception as error:
+        raise HTTPException(
+            status_code=500,
+            detail=f"HTML response failed: {str(error)}"
+        )
+
+    
 
 # --------------------------------------------------
 # INITIALIZE DATABASE

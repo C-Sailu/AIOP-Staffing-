@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Extracted Jobs - Configuration {{ configuration_id }}</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background: #f5f5f5;
+        }
+
+        h2 {
+            color: #222;
+        }
+
+        .job {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .job h3 {
+            margin-top: 0;
+            color: #2563eb;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Extracted Jobs</h2>
+
+    <p>Configuration ID: {{ configuration_id }}</p>
+    <p>Total Jobs: {{ jobs|length }}</p>
+
+    {% for job in jobs %}
+
+    <div class="job">
+        <h3>{{ job.job_title or "N/A" }}</h3>
+
+        <p><strong>Company:</strong> {{ job.company_name or "N/A" }}</p>
+        <p><strong>Location:</strong> {{ job.location or "N/A" }}</p>
+        <p><strong>Experience:</strong> {{ job.experience or "N/A" }}</p>
+        <p><strong>Salary:</strong> {{ job.salary or "N/A" }}</p>
+        <p><strong>Education:</strong> {{ job.required_education or "N/A" }}</p>
+        <p><strong>Industry:</strong> {{ job.industry or "N/A" }}</p>
+        <p><strong>Overall Score:</strong> {{ job.overall_score or 0 }}</p>
+
+        <p>
+            <strong>Skills:</strong>
+            {% for skill in job.skills or [] %}
+                {{ skill.name if skill is mapping else skill }}{% if not loop.last %}, {% endif %}
+            {% endfor %}
+        </p>
+
+        <p><strong>Description:</strong> {{ job.description or "N/A" }}</p>
+
+        <p>
+            <strong>Source URL:</strong>
+            {% if job.source_url %}
+                <a href="{{ job.source_url }}">View Job</a>
+            {% else %}
+                N/A
+            {% endif %}
+        </p>
+    </div>
+
+    {% endfor %}
+
+</body>
+</html>

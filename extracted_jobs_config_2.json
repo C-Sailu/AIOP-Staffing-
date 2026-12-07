@@ -1,0 +1,932 @@
+[
+    {
+        "job_title": "Java FullStack - Sr. Consultant | Lead_Bengaluru - Employment | Immediate",
+        "company_name": "10XTD",
+        "location": "Bengaluru, Karnataka",
+        "source": "LinkedIn",
+        "source_url": "https://in.linkedin.com/jobs/view/java-fullstack-sr-consultant-lead-bengaluru-employment-immediate-at-10xtd-4498880797",
+        "hash_value": "6fd4279478acf33da15a381589e1bf118ca80a5920f5ffd3c0f41faf60c462de",
+        "description": "Opportunity for JAVA Full Stack (Sr. Consultant, Lead)\n\nEmployment | Immediate\n\n\n\n\nAbout the Role\n\nWe are seeking a highly skilled and motivated Senior Software Engineer / Lead Software Engineer to join our Credit Risk Technology team. The ideal candidate will play a key role in modernizing and enhancing the Credit Risk technology stack, building scalable and secure applications, and driving engineering excellence through modern software development practices.\n\nThis role requires strong expertise in backend development, data engineering, cloud technologies, system design, and software architecture, along with the ability to solve complex technical challenges in a large enterprise environment.\n\n\n\n\nKey Responsibilities\n\nParticipate in the modernization and upgrade of Credit Risk technology platforms using industry best practices.Design, develop, test, and maintain high-quality software solutions with a focus on scalability, performance, and reliability.Troubleshoot complex technical issues and propose innovative solutions beyond conventional approaches.Develop secure, efficient, and production-ready applications while adhering to coding standards and architectural guidelines.Create and maintain architecture and design artifacts for complex systems and ensure implementation aligns with design principles.Analyze large and diverse datasets to generate insights, visualizations, and reports that support continuous application improvement.Identify hidden trends, performance bottlenecks, and architectural weaknesses, and recommend improvements.Collaborate with cross-functional teams including Product Owners, Architects, Data Engineers, and DevOps teams.Contribute to software engineering communities of practice and evaluate emerging technologies.Leverage enterprise AI-assisted development tools to improve productivity, code quality, testing, troubleshooting, and documentation while ensuring secure and responsible usage.\n\n\nRequired Skills & Qualifications\n\nExperience\n\n6+ years of hands-on experience in software engineering, application development, and large-scale enterprise systems.Strong experience in system design, software architecture, development, testing, deployment, and operational support.\n\n\nTechnical Skills\n\nProficiency in Java.SQL and relational databasesOracle, PostgreSQL, SQL ServerElasticSearchApache KafkaApache SparkExperience with distributed, event-driven, and high-performance systems.Hands-on experience in debugging, code optimization, and production support in enterprise environments.Working knowledge of: AWS Cloud Services, Databricks, CI/CD pipelines and DevOps practices\n\n\nSoftware Engineering Knowledge\n\nStrong understanding of Software Development Life Cycle (SDLC).Experience with software design patterns, code reviews, automated testing, and engineering best practices.Familiarity with secure coding principles and operational stability requirements.\n\n\nAI-Assisted Development\n\nHands-on experience using enterprise-approved AI coding assistants for:Code generation and refactoringUnit test creationTroubleshootingTechnical documentationAbility to validate AI-generated outputs for correctness, performance, security, and maintainability.Understanding of responsible AI usage, data security, and compliance considerations.\n\n\nPreferred Qualifications\n\nAWS Cloud Services DatabricksSnowflakePrior exposure to Credit Risk, Risk Management, or Financial Services domains is a plus.Experience working in Agile/Scrum environments.\n\n\nKey Competencies\n\nStrong analytical and problem-solving capabilities.Excellent communication and stakeholder management skills.Ability to drive technical discussions and influence architecture decisions.Ownership mindset with a focus on delivering high-quality solutions.Passion for continuous learning and adoption of emerging technologies.\n\n\nScreening Criteria\n\n6 years + experience in JAVA Full Stack Proficiency in Java.Proficiency in SQL and relational databasesProficiency in Oracle, PostgreSQL, SQL ServerProficiency in ElasticSearchProficiency in Apache KafkaProficiency in Apache SparkExperience with distributed, event-driven, and high-performance systems.Hands-on experience in debugging, code optimization, and production support in enterprise environments.Working knowledge of: AWS Cloud Services, Databricks, CI/CD pipelines and DevOps practicesAvailable to work from office in Bengaluru Available to join within 45 days",
+        "collected_at": "2026-12-07T11:22:17.182156",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Relational databases",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Oracle",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "PostgreSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL Server",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "ElasticSearch",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Apache Kafka",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Apache Spark",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AWS Cloud Services",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Databricks",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "CI/CD pipelines",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "DevOps practices",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Snowflake",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": "6+ years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "2 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 6,
+        "industry": "Financial Services",
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 22.77,
+        "education_score": 0.0,
+        "experience_score": 16.07,
+        "salary_fit_score": 0.0,
+        "overall_score": 59.75,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 22.77, \"education\": 0.0, \"experience\": 16.07, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 22.77, \"education\": 0, \"experience\": 16.07, \"salary_fit\": 0}, \"overall_score\": 59.75, \"scoring_summary\": {\"total_earned_points\": 38.84, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 59.75/100. Technology Fit: 22.77/40.0 (56.93%), contributing 22.77/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 22.77, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 14.77, \"good_to_have_score\": 8.0, \"must_have_total\": 13, \"must_have_matched\": 6, \"good_to_have_total\": 1, \"good_to_have_matched\": 1, \"matched_must_have_skills\": [\"apache kafka\", \"aws cloud services\", \"ci/cd pipelines\", \"java\", \"postgresql\", \"sql\"], \"missing_must_have_skills\": [\"apache spark\", \"databricks\", \"devops practices\", \"elasticsearch\", \"oracle\", \"relational databases\", \"sql server\"], \"matched_good_to_have_skills\": [\"snowflake\"], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"apache kafka\", \"aws cloud services\", \"ci/cd pipelines\", \"java\", \"postgresql\", \"snowflake\", \"sql\"], \"missing_skills\": [\"apache spark\", \"databricks\", \"devops practices\", \"elasticsearch\", \"oracle\", \"relational databases\", \"sql server\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"aws cloud services\", \"postgresql\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\", \"sql\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"aws cloud services\", \"ci/cd pipelines\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"apache kafka\", \"aws cloud services\", \"java\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"postgresql\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"aws cloud services\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"snowflake\", \"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"java\", \"sql\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"aws cloud services\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 16.07, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 6.0, \"matching_employees\": [{\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}], \"matching_employee_count\": 1, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 64.29}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 59.75/100. Technology Fit: 22.77/40.0 (56.93%), contributing 22.77/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:22.539747",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Java Software Engineer",
+        "company_name": "DataArt",
+        "location": "Bengaluru, Karnataka",
+        "source": "Dataart.team",
+        "source_url": "https://www.dataart.team/vacancies/jav00310",
+        "hash_value": "63db65aced277107c3efb5bf1960f79da5844e0b4352cce06b7c9fff64bbc609",
+        "description": "We are looking for a Java Developer to design, develop, and deploy microservices and front end solutions, with a focus on scalability, security, performance, and code quality.\n\nLead the design of Java based microservicesDevelop and deploy Java based microservicesEnsure scalability security and high performance of backend servicesImplement React based user interfaces integrated with backend servicesDrive the adoption of Test Driven DevelopmentEnforce comprehensive unit testing practicesCollaborate with product managers UX UI designers DevOps engineers and other stakeholdersDeliver end to end solutionsUse AI assisted tools in coding workflowsExperience designing developing and deploying Java based microservicesExperience ensuring scalability security and high performance in application developmentExperience with Test Driven DevelopmentExperience with comprehensive unit testingExperience collaborating with product managers UX UI designers DevOps engineers and other stakeholdersExperience using AI assisted tools for coding",
+        "collected_at": "2026-12-07T11:22:17.788801",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Microservices",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "React",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Test Driven Development",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Unit Testing",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AI assisted coding tools",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": null,
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "4 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": null,
+        "industry": null,
+        "warnings": [
+            "experience is unavailable",
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "min_experience_years is unavailable",
+            "max_experience_years is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 13.33,
+        "education_score": 0.0,
+        "experience_score": 0.0,
+        "salary_fit_score": 0.0,
+        "overall_score": 33.32,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 13.33, \"education\": 0.0, \"experience\": 0.0, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": false, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 13.33, \"education\": 0, \"experience\": 0, \"salary_fit\": 0}, \"overall_score\": 33.32, \"scoring_summary\": {\"total_earned_points\": 13.33, \"applicable_weight\": 40, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\"], \"unavailable_factors\": [\"education\", \"experience\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 33.32/100. Technology Fit: 13.33/40.0 (33.32%), contributing 13.33/40 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Experience: Job minimum experience is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 13.33, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 13.33, \"good_to_have_score\": 0, \"must_have_total\": 6, \"must_have_matched\": 2, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"java\", \"microservices\"], \"missing_must_have_skills\": [\"ai assisted coding tools\", \"react\", \"test driven development\", \"unit testing\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"java\", \"microservices\"], \"missing_skills\": [\"ai assisted coding tools\", \"react\", \"test driven development\", \"unit testing\"], \"matching_employees\": [{\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\", \"microservices\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"java\", \"microservices\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"java\", \"microservices\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 0, \"max_score\": 25, \"applicable\": false, \"reason\": \"Job minimum experience is unavailable\", \"matching_employees\": [], \"employees_with_known_experience\": 0, \"total_bench_employees\": 14}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 33.32/100. Technology Fit: 13.33/40.0 (33.32%), contributing 13.33/40 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Experience: Job minimum experience is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:25.259658",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Java Full Stack Developer (Java + Angular)",
+        "company_name": "VY SYSTEMS PRIVATE LIMITED",
+        "location": "Bengaluru, Karnataka",
+        "source": "Cutshort",
+        "source_url": "https://cutshort.io/job/Java-Full-Stack-Developer-Java-Angular-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-9EAy2plB",
+        "hash_value": "da1e25e31a5e0e2ddef6372f8656e703ed274d5354e9508a977f524288fc454b",
+        "description": "🚀 WE ARE HIRING | Java Full Stack Developer (Java + Angular)\n\n📍 Location: Bangalore\n\n💼 Experience: 5+ Years\n\n🏢 Work Mode: Hybrid (3 Days Onsite per Week)\n\nRequired Skills:\n\nJavaSpring BootAngularREST API DevelopmentTypeScriptJavaScriptSQL📩 Interested candidates, share your updated resume:\n\n📧 Email: revathi.r@ vysystems.com\n\n📱 WhatsApp: 6 3 8 5 0 7 6 1 4 2",
+        "collected_at": "2026-12-07T11:22:17.863440",
+        "scraped_at": "2026-12-07T11:22:18.381217",
+        "scraped_text": "🚀 WE ARE HIRING | Java Full Stack Developer (Java + Angular) 📍 Location: Bangalore 💼 Experience: 5+ Years 🏢 Work Mode: Hybrid (3 Days Onsite per Week) Required Skills: Java Spring Boot Angular REST API Development TypeScript JavaScript SQL 📩 Interested candidates, share your updated resume: 📧 Email: revathi.r@ vysystems.com 📱 WhatsApp: 6 3 8 5 0 7 6 1 4 2",
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Spring Boot",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Angular",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "REST API Development",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "TypeScript",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "JavaScript",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "5+ Years",
+        "salary": "₹5L–₹19L a year",
+        "employment_type": "Full-time",
+        "posted_time": "9 days ago",
+        "scrape_status": "Success",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "Scraping",
+        "salary_min_lpa": 5.0,
+        "salary_max_lpa": 19.0,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 5.0,
+        "industry": null,
+        "warnings": [
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 22.86,
+        "education_score": 0.0,
+        "experience_score": 18.93,
+        "salary_fit_score": 20.0,
+        "overall_score": 72.69,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 22.86, \"education\": 0.0, \"experience\": 18.93, \"salary_fit\": 20.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": true}, \"factor_weighted_scores\": {\"technology_fit\": 22.86, \"education\": 0, \"experience\": 18.93, \"salary_fit\": 20.0}, \"overall_score\": 72.69, \"scoring_summary\": {\"total_earned_points\": 61.79, \"applicable_weight\": 85, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\", \"salary_fit\"], \"unavailable_factors\": [\"education\"]}, \"score_summary\": \"Overall score: 72.69/100. Technology Fit: 22.86/40.0 (57.15%), contributing 22.86/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 22.86, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 22.86, \"good_to_have_score\": 0, \"must_have_total\": 7, \"must_have_matched\": 4, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"angular\", \"java\", \"spring boot\", \"sql\"], \"missing_must_have_skills\": [\"javascript\", \"rest api development\", \"typescript\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"angular\", \"java\", \"spring boot\", \"sql\"], \"missing_skills\": [\"javascript\", \"rest api development\", \"typescript\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\", \"spring boot\", \"sql\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"java\", \"spring boot\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"angular\", \"java\", \"spring boot\", \"sql\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 18.93, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 5.0, \"matching_employees\": [{\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}], \"matching_employee_count\": 4, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 75.71}, \"salary_fit\": {\"score\": 20.0, \"max_score\": 20, \"applicable\": true, \"salary_min_lpa\": 5.0, \"salary_max_lpa\": 19.0, \"fixed_salary_lpa\": null, \"matched_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"expected_salary_lpa\": 6.5}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"expected_salary_lpa\": 7.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"expected_salary_lpa\": 6.6}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"expected_salary_lpa\": 6.2}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"expected_salary_lpa\": 9.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"expected_salary_lpa\": 7.2}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"expected_salary_lpa\": 7.8}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"expected_salary_lpa\": 6.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"expected_salary_lpa\": 5.5}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"expected_salary_lpa\": 7.5}], \"matched_employee_count\": 14, \"employees_with_known_salary\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}}}",
+        "score_summary": "Overall score: 72.69/100. Technology Fit: 22.86/40.0 (57.15%), contributing 22.86/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:29.831616",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Senior Java/Python Developer with Automation _ Exp 8+ Years",
+        "company_name": "Mployee.me",
+        "location": "Bengaluru, Karnataka",
+        "source": "Shine",
+        "source_url": "https://www.shine.com/jobs/senior-java-python-developer-with-automation-exp-8-years/mployeeme/20179162",
+        "hash_value": "60560709ec1aed14823c5f25e9aa6be850bc352e127dd1732ee76d952c8cbf08",
+        "description": "Role & responsibilities8+ years of experience in software development, automation, and scripting.Strong hands-on programming experience in Java and/or Python.Strong communication and stakeholder management skills, with the ability to engage effectively with business and technical stakeholders.Ability to work independently, take ownership of assigned tasks, and drive them to successful completion with minimal supervision.Hands-on experience in designing and developing solutions involving multiple API integrations.Strong understanding of APIs and their implementation using programming languages such as Java or Python.Ability to analyze requirements, design appropriate solutions, and clearly articulate the proposed approach.Candidate must have a thorough understanding of the generated solution, including its logic, design considerations, and implementation details.Capability to retain and apply knowledge across different projects and business scenarios rather than relying solely on AI-generated outputs.Ability to design solutions with future scalability and reusability in mind.Adaptable and capable of working across multiple projects and use cases, rather than being confined to a single requirement area.Demonstrates a proactive mindset, strong ownership, accountability, and the ability to thrive in a dynamic environment. .",
+        "collected_at": "2026-12-07T11:22:17.865527",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Software development",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Automation",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Scripting",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "API integrations",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "8+ years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "5 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 8,
+        "industry": null,
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 13.33,
+        "education_score": 0.0,
+        "experience_score": 12.05,
+        "salary_fit_score": 0.0,
+        "overall_score": 39.05,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 13.33, \"education\": 0.0, \"experience\": 12.05, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 13.33, \"education\": 0, \"experience\": 12.05, \"salary_fit\": 0}, \"overall_score\": 39.05, \"scoring_summary\": {\"total_earned_points\": 25.38, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 39.05/100. Technology Fit: 13.33/40.0 (33.32%), contributing 13.33/40 weighted points; Experience: 12.05/25.0 (48.2%), contributing 12.05/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 13.33, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 13.33, \"good_to_have_score\": 0, \"must_have_total\": 6, \"must_have_matched\": 2, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"java\", \"python\"], \"missing_must_have_skills\": [\"api integrations\", \"automation\", \"scripting\", \"software development\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"java\", \"python\"], \"missing_skills\": [\"api integrations\", \"automation\", \"scripting\", \"software development\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"java\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"java\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 12.05, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 8.0, \"matching_employees\": [], \"matching_employee_count\": 0, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 48.21}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 39.05/100. Technology Fit: 13.33/40.0 (33.32%), contributing 13.33/40 weighted points; Experience: 12.05/25.0 (48.2%), contributing 12.05/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:22.241353",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Java Fullstack Developer (Java + Angular/ ReactJS)",
+        "company_name": "Capgemini",
+        "location": "Bengaluru, Karnataka",
+        "source": "Capgemini Careers",
+        "source_url": "https://careers.capgemini.com/job/Pune-Java-Fullstack-Developer-%28Java-%2B-Angular-ReactJS%29/1454524433/",
+        "hash_value": "012cead6dacb0ee971c324d157f9166dc4b3e3d24405f1fe59c3c099ea229f05",
+        "description": "Your Role We are seeking a highly skilled Java Fullstack Developer with 5–12 years of experience to join our dynamic team in Pune, Bangalore, Hyderabad & Chennai. The ideal candidate will have strong expertise in back-end development using Java technologies, Frontend: Angular/ ReactJS along with AWS. Exposure to treasury and capital markets will be considered a significant advantage.Your Profile  Strong proficiency in Java, Spring Boot, and RESTful APIs. Proficiency in Anglar/ React JS. Hands-on experience with databases such as Oracle, MySQL, or PostgreSQL. Familiarity with version control systems like Git. Understanding of software development lifecycle and agile methodologies. Excellent problem-solving and analytical skills. Strong communication and collaboration abilities. Strong proficiency in Java, Spring Boot, and RESTful APIs. Hands-on experience with databases such as Oracle, MySQL, or PostgreSQL. Familiarity with version control systems like Git. What you'll love working here  You can shape your career with us. We offer a range of career paths and internal opportunities within Capgemini group. You will also get personalized career guidance from our leaders. You will get comprehensive wellness benefits including health checks, telemedicine, insurance with top-ups, elder care, partner coverage or new parent support via flexible work. At Capgemini, you can work on cutting-edge projects in tech and engineering with industry leaders or create solutions to overcome societal and environmental challenges.",
+        "collected_at": "2026-12-07T11:22:17.929232",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Spring Boot",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "RESTful APIs",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Angular",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "ReactJS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AWS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Oracle",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "MySQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "PostgreSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Git",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Treasury and capital markets",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": "5–12 years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "3 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 5,
+        "industry": null,
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 22.4,
+        "education_score": 0.0,
+        "experience_score": 18.93,
+        "salary_fit_score": 0.0,
+        "overall_score": 63.58,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 22.4, \"education\": 0.0, \"experience\": 18.93, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 22.4, \"education\": 0, \"experience\": 18.93, \"salary_fit\": 0}, \"overall_score\": 63.58, \"scoring_summary\": {\"total_earned_points\": 41.33, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 63.58/100. Technology Fit: 22.4/40.0 (56.0%), contributing 22.4/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 22.4, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 22.4, \"good_to_have_score\": 0.0, \"must_have_total\": 10, \"must_have_matched\": 7, \"good_to_have_total\": 1, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"angular\", \"aws\", \"git\", \"java\", \"mysql\", \"postgresql\", \"spring boot\"], \"missing_must_have_skills\": [\"oracle\", \"reactjs\", \"restful apis\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [\"treasury and capital markets\"], \"matched_skills\": [\"angular\", \"aws\", \"git\", \"java\", \"mysql\", \"postgresql\", \"spring boot\"], \"missing_skills\": [\"oracle\", \"reactjs\", \"restful apis\", \"treasury and capital markets\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"aws\", \"postgresql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\", \"mysql\", \"spring boot\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"aws\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"aws\", \"git\", \"java\", \"spring boot\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"git\", \"postgresql\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"aws\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"angular\", \"java\", \"spring boot\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"aws\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 18.93, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 5.0, \"matching_employees\": [{\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}], \"matching_employee_count\": 4, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 75.71}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 63.58/100. Technology Fit: 22.4/40.0 (56.0%), contributing 22.4/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:24.291444",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Senior Java Full Stack Developer – Java, Spring Boot, React.js, Microservices, Docker, Kubernetes, Kafka & IBM MQ | IBM | Bangalore",
+        "company_name": "International Business Machines Corporation",
+        "location": "Bengaluru, Karnataka",
+        "source": "JobLeads",
+        "source_url": "https://www.jobleads.com/in/job/senior-java-full-stack-developer-java-spring-boot-react-js-microservices-docker-kubernetes-kafka-ibm-mq-ibm-bangalore--bengaluru--e341a81472e132fcfbfff54f8c4a22a96",
+        "hash_value": "94d0658f4bf139e13a93934d93b4b9392d33404673154d4f04062e8e2a6f32bf",
+        "description": "Position SummaryIBM is hiring Senior Java Full Stack Developers (React) in Bangalore, seeking seasoned engineers with 6+ years of Java backend development experience and 3+ years of hands‑on React.js delivery. Step into enterprise‑grade full‑stack engineering where resilient Java and Spring Boot microservices, responsive React.js interfaces, Docker and Kubernetes orchestration, and event‑driven Apache Kafka or IBM MQ messaging power enterprise platforms in Bangalore. If you pair deep object‑oriented Java design with modern React.js craftsmanship and containerized microservices operations in Bangalore, this opportunity puts your end‑to‑end engineering skills front and center.\n\nDetailed Job DescriptionAs a Senior Java Full Stack Developer with IBM based in Bangalore, you will architect, develop, test, containerize, and support full‑stack enterprise applications spanning Java backend services and modern React.js user interfaces. Drawing on 6+ years of Java backend experience and 3+ years of hands‑on React.js work, you will collaborate with fellow full‑stack developers, architects, and QA engineers in Bangalore to build clean REST APIs, model relational MySQL data with Hibernate/JPA, and uphold Test‑Driven Development (TDD).\n\nYour day‑to‑day execution spans designing Spring Framework and Spring Boot microservices, integrating asynchronous messaging via Kafka or IBM MQ, instrumenting microservices logging, monitoring, debugging, and automated TDD suites, and managing builds and container deployments with Maven or Ant, Docker, and Kubernetes in Bangalore.\n\nKey ResponsibilitiesDesign, develop, and maintain full‑stack Java and React.js enterprise applications in Bangalore with IBM.Architect and implement scalable backend microservices and REST APIs using Java, Spring Framework, and Spring Boot.Build responsive, component‑driven frontend interfaces with React.js aligned to backend service contracts.Apply Object‑Oriented Programming (OOP) principles, software design patterns, and Hibernate/JPA persistence over relational databases such as MySQL.Implement asynchronous, event‑driven service communication using Apache Kafka or IBM MQ.Containerize and deploy microservices using Docker and Kubernetes across enterprise environments.Drive microservices logging, monitoring, debugging, and automated testing using Test‑Driven Development (TDD) practices.Manage project builds and dependencies smoothly using Maven, Ant, or comparable build automation tools.Required Qualifications & Skills6+ years of hands‑on experience in Java Backend Development.3+ years of hands‑on experience building frontend applications with React.js.Strong proficiency in Java, Spring Framework, Spring Boot, and REST APIs.Excellent understanding of Object‑Oriented Programming (OOP) concepts and Design Patterns.Hands‑on experience with Hibernate/JPA and relational databases such as MySQL.Strong experience designing and building Microservices architectures, including logging, monitoring, debugging, and testing.Practical experience with Docker and Kubernetes container orchestration alongside Kafka or IBM MQ messaging.Good understanding of Test‑Driven Development (TDD), familiarity with Maven, Ant, or similar build automation tools, and readiness to work in {city}.Nice‑to‑Have SkillsProven track record scaling high‑throughput Spring Boot microservices backed by Kafka or IBM MQ in production.Strong full‑stack debugging fluency across React.js frontends, REST APIs, Hibernate/JPA queries, and Kubernetes pods.Disciplined Test‑Driven Development (TDD) habits that keep release quality and test coverage consistently high.Experience tuning MySQL schemas, indexes, and transactional persistence layers under enterprise workloads.Local presence in {city} ready for smooth collaboration with IBM engineering teams.",
+        "collected_at": "2026-12-07T11:22:17.929399",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Spring Boot",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "React.js",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Microservices",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Docker",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Kubernetes",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Apache Kafka",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "IBM MQ",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Hibernate/JPA",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "MySQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Test-Driven Development (TDD)",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Maven",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Ant",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "6+ years of Java backend development experience and 3+ years of hands-on React.js delivery",
+        "salary": "₹18L–₹30L a year",
+        "employment_type": "Full-time",
+        "posted_time": "7 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": 18.0,
+        "salary_max_lpa": 30.0,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 6,
+        "industry": "Information Technology",
+        "warnings": [
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 24.62,
+        "education_score": 0.0,
+        "experience_score": 16.07,
+        "salary_fit_score": 20.0,
+        "overall_score": 71.4,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 24.62, \"education\": 0.0, \"experience\": 16.07, \"salary_fit\": 20.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": true}, \"factor_weighted_scores\": {\"technology_fit\": 24.62, \"education\": 0, \"experience\": 16.07, \"salary_fit\": 20.0}, \"overall_score\": 71.4, \"scoring_summary\": {\"total_earned_points\": 60.69, \"applicable_weight\": 85, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\", \"salary_fit\"], \"unavailable_factors\": [\"education\"]}, \"score_summary\": \"Overall score: 71.4/100. Technology Fit: 24.62/40.0 (61.55%), contributing 24.62/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 24.62, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 24.62, \"good_to_have_score\": 0, \"must_have_total\": 13, \"must_have_matched\": 8, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"apache kafka\", \"docker\", \"hibernate/jpa\", \"java\", \"kubernetes\", \"microservices\", \"mysql\", \"spring boot\"], \"missing_must_have_skills\": [\"ant\", \"ibm mq\", \"maven\", \"react.js\", \"test-driven development (tdd)\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"apache kafka\", \"docker\", \"hibernate/jpa\", \"java\", \"kubernetes\", \"microservices\", \"mysql\", \"spring boot\"], \"missing_skills\": [\"ant\", \"ibm mq\", \"maven\", \"react.js\", \"test-driven development (tdd)\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"docker\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"hibernate/jpa\", \"java\", \"microservices\", \"mysql\", \"spring boot\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"docker\", \"kubernetes\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"apache kafka\", \"java\", \"microservices\", \"spring boot\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"docker\", \"kubernetes\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"hibernate/jpa\", \"java\", \"microservices\", \"spring boot\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 16.07, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 6.0, \"matching_employees\": [{\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}], \"matching_employee_count\": 1, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 64.29}, \"salary_fit\": {\"score\": 20.0, \"max_score\": 20, \"applicable\": true, \"salary_min_lpa\": 18.0, \"salary_max_lpa\": 30.0, \"fixed_salary_lpa\": null, \"matched_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"expected_salary_lpa\": 6.5}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"expected_salary_lpa\": 7.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"expected_salary_lpa\": 6.6}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"expected_salary_lpa\": 6.2}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"expected_salary_lpa\": 9.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"expected_salary_lpa\": 7.2}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"expected_salary_lpa\": 7.8}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"expected_salary_lpa\": 6.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"expected_salary_lpa\": 5.5}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"expected_salary_lpa\": 7.5}], \"matched_employee_count\": 14, \"employees_with_known_salary\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}}}",
+        "score_summary": "Overall score: 71.4/100. Technology Fit: 24.62/40.0 (61.55%), contributing 24.62/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:24.704270",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Java And Groovy Developer (PriceFx) - Associate",
+        "company_name": "PwC Acceleration Center India",
+        "location": "Bengaluru, Karnataka (+1 other)",
+        "source": "Careerfit",
+        "source_url": "https://careerfit.ai/find-jobs/java-and-groovy-developer-pricefx-associate-pwc-acceleration-center-india-430429",
+        "hash_value": "cf8e5482f31502056239f58a0d76692c647becddc6a863de476379681b1d3eb8",
+        "description": "Hiring Associates for Java and Groovy developers at Pricefx Configuration Engineer (Groovy)\nWere building a new PriceFx team and looking for strong Java/Groovy/SaaS developers who want to specialize. You dont need PriceFx experience. Well train you\n\nRole summary\n\nWe are hiring a Associate Pricefx Configuration Engineer for our Pricing Technology practice in India.\nStrong Java/ Groovy/ SaaS developers.\nThis role is focused on configuring and extending Pricefx solutions using Groovy scripting to deliver enterprise pricing capabilities including price execution, deal guidance, approval workflows and rebates/incentives.\nYou will also support pricing analytics (dashboards, KPIs, and insight generation) and enable AI-assisted pricing use cases (e.g., intelligent deal guidance, anomaly detection, segmentation signals) to improve commercial outcomes.\nThis is a client-facing delivery role within cross-functional transformation programs.\n\nLevel-specific expectations\nAssociate (2-5 years)\n• Strong proficiency in Groovy scripting (or equivalent scripting background with demonstrated Groovy delivery).\n• Solid understanding of pricing concepts: price lists, discounts, approvals, segmentation, customer/product hierarchies, rebate structures, governance controls.\n• Proficiency with Git-based version control and practical CI/CD execution (pipelineas-code, automated validation, and controlled environment promotion).\n• Experience working in cross-functional delivery teams (functional, data/integration, QA, release management).\n• Strong troubleshooting and problem-solving skills.\n• Bachelors degree (Engineering / Computer Science / IT or related field preferred).\n• Ability to translate requirements into scalable configuration and analytics outputs; strong troubleshooting skills.\n\nCore competencies\n• Strong Pricefx configuration or Groovy-based extensions\n• Analytics mindset with focus on KPI accuracy and business impact\n• AI-aware delivery (governance, explainability, operationalization of insights)\n• Testing discipline and structured defect management\n• Clear communication of risks, dependencies, and design tradeoffs\n• Collaboration across distributed and multi-time-zone teams",
+        "collected_at": "2026-12-07T11:22:17.929598",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Groovy",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SaaS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Pricefx configuration",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Git",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "CI/CD",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Pricing analytics",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AI-assisted pricing",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "2-5 years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "3 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": "Bachelors degree",
+        "min_experience_years": 2,
+        "industry": "Pricing Technology",
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 15.0,
+        "education_score": 15.0,
+        "experience_score": 25.0,
+        "salary_fit_score": 0.0,
+        "overall_score": 68.75,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 15.0, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": true, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 15.0, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 0}, \"overall_score\": 68.75, \"scoring_summary\": {\"total_earned_points\": 55.0, \"applicable_weight\": 80, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"education\", \"experience\"], \"unavailable_factors\": [\"salary_fit\"]}, \"score_summary\": \"Overall score: 68.75/100. Technology Fit: 15.0/40.0 (37.5%), contributing 15.0/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points; Experience: 25.0/25.0 (100.0%), contributing 25.0/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 15.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 15.0, \"good_to_have_score\": 0, \"must_have_total\": 8, \"must_have_matched\": 3, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"ci/cd\", \"git\", \"java\"], \"missing_must_have_skills\": [\"ai-assisted pricing\", \"groovy\", \"pricefx configuration\", \"pricing analytics\", \"saas\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"ci/cd\", \"git\", \"java\"], \"missing_skills\": [\"ai-assisted pricing\", \"groovy\", \"pricefx configuration\", \"pricing analytics\", \"saas\"], \"matching_employees\": [{\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"ci/cd\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"git\", \"java\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"git\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"java\"]}]}, \"education\": {\"score\": 15.0, \"max_score\": 15, \"applicable\": true, \"required_education\": \"Bachelors degree\", \"required_education_level\": 2, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"education\": \"MBA Finance\"}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"education\": \"B.Tech Mechanical Engineering\"}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"education\": \"M.Tech AI & ML\"}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"education\": \"B.Tech Electronics\"}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"education\": \"MBA Operations\"}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"education\": \"B.Tech AI & ML\"}], \"matching_employee_count\": 14, \"employees_with_known_education\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}, \"experience\": {\"score\": 25.0, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 2.0, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"experience_years\": 2.0}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"experience_years\": 4.0}], \"matching_employee_count\": 14, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 100.0}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 68.75/100. Technology Fit: 15.0/40.0 (37.5%), contributing 15.0/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points; Experience: 25.0/25.0 (100.0%), contributing 25.0/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:24.258271",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Java API Developer",
+        "company_name": "Birlasoft Limited",
+        "location": "Bengaluru, Karnataka",
+        "source": "Birlasoft",
+        "source_url": "https://jobs.birlasoft.com/job/Bengaluru-Java-API-Developer-INDI/61207644/",
+        "hash_value": "90294d593b01e30a0e31abde168d74dd03f980c3f1bff4a674adc8b8312444b1",
+        "description": "Area(s) of responsibility About the Role We are seeking a Java developer focused on building secure, scalable, and resilient RESTful APIs using Spring Boot. You’ll work closely with product managers, architects, and DevOps to deliver backend services powering web and mobile applications. The ideal candidate brings strong Java fundamentals, Spring ecosystem experience, and hands-on API design/implementation skills and with using GitHub CoPilot experience. ________________________________________ Key Responsibilities •    Design, build, and maintain RESTful APIs using Java and Spring Boot (Web, Data, Security, Actuator). •    Model and integrate with databases (SQL/NoSQL), write efficient queries, and manage schema migrations  •    Implement API security: OAuth2/OIDC, JWT, role-based access, rate limiting, input validation. •    Write clean, testable code with unit, integration, and contract tests  •    Optimize performance and reliability (caching, connection pooling, async/non-blocking I/O, pagination). •    Observability: structured logging (SLF4J/Logback), metrics/tracing (Micrometer, OpenTelemetry), and health checks (Actuator). •    CI/CD and cloud deployment (Docker, basic Kubernetes concepts, pipelines; Azure exposure a must). •    Collaborate in Agile teams: participate in grooming, estimation, code reviews, and documentation (OpenAPI/Swagger). •    Own services end to end: from design and development to deployment and production support (on-call rotation optional). ________________________________________ Required Qualifications •    Strong knowledge of Java 8+ (preferably 11/17 or later) and Spring Boot. •    knowledge and experience of using GitHub Copilot  •    Experience building RESTful APIs and integrating with external/internal services. •    Solid understanding of data structures, concurrency, and error handling. •    Hands-on with RDBMS (e.g., PostgreSQL/MySQL) and ORMs (JPA/Hibernate). •    Proficient with Git, branching strategies, and Maven/Gradle. •    Familiarity with API documentation (OpenAPI/Swagger) and Postman/Rest Assured. Senior / Lead  •    API architecture & design (resource modeling, versioning, idempotency, resilience patterns). •    Security best practices (OAuth2/OIDC, JWT, mTLS, secrets management). •    Scalability & resilience patterns (Circuit Breaker/Retry/Backoff with Resilience4j; async/reactive programming). •    Experience with microservices, message brokers (Kafka/RabbitMQ), and event-driven patterns. •    Cloud-native deployments (Docker/K8s) and IaC (Terraform/Helm is a plus). •    Mentoring developers and leading design/code reviews. ________________________________________ Education •    Bachelor’s in Computer Science/Engineering or equivalent practical experience.",
+        "collected_at": "2026-12-07T11:22:17.929716",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Spring Boot",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "RESTful APIs",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "GitHub Copilot",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "NoSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "OAuth2/OIDC",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "JWT",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Docker",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Kubernetes",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Azure",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "JPA/Hibernate",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Maven/Gradle",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Terraform",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Helm",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Kafka",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "RabbitMQ",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": null,
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "6 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": "Bachelor’s in Computer Science/Engineering",
+        "min_experience_years": null,
+        "industry": null,
+        "warnings": [
+            "experience is unavailable",
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "min_experience_years is unavailable",
+            "max_experience_years is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 18.77,
+        "education_score": 15.0,
+        "experience_score": 0.0,
+        "salary_fit_score": 0.0,
+        "overall_score": 61.4,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 18.77, \"education\": 15.0, \"experience\": 0.0, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": true, \"experience\": false, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 18.77, \"education\": 15.0, \"experience\": 0, \"salary_fit\": 0}, \"overall_score\": 61.4, \"scoring_summary\": {\"total_earned_points\": 33.77, \"applicable_weight\": 55, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"education\"], \"unavailable_factors\": [\"experience\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 61.4/100. Technology Fit: 18.77/40.0 (46.92%), contributing 18.77/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Experience: Job minimum experience is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 18.77, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 14.77, \"good_to_have_score\": 4.0, \"must_have_total\": 13, \"must_have_matched\": 6, \"good_to_have_total\": 4, \"good_to_have_matched\": 2, \"matched_must_have_skills\": [\"azure\", \"docker\", \"java\", \"kubernetes\", \"spring boot\", \"sql\"], \"missing_must_have_skills\": [\"github copilot\", \"jpa/hibernate\", \"jwt\", \"maven/gradle\", \"nosql\", \"oauth2/oidc\", \"restful apis\"], \"matched_good_to_have_skills\": [\"kafka\", \"terraform\"], \"missing_good_to_have_skills\": [\"helm\", \"rabbitmq\"], \"matched_skills\": [\"azure\", \"docker\", \"java\", \"kafka\", \"kubernetes\", \"spring boot\", \"sql\", \"terraform\"], \"missing_skills\": [\"github copilot\", \"helm\", \"jpa/hibernate\", \"jwt\", \"maven/gradle\", \"nosql\", \"oauth2/oidc\", \"rabbitmq\", \"restful apis\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"docker\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\", \"spring boot\", \"sql\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"docker\", \"kubernetes\", \"terraform\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"java\", \"kafka\", \"spring boot\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"azure\", \"docker\", \"kubernetes\", \"terraform\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"java\", \"spring boot\", \"sql\"]}]}, \"education\": {\"score\": 15.0, \"max_score\": 15, \"applicable\": true, \"required_education\": \"Bachelor’s in Computer Science/Engineering\", \"required_education_level\": 2, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"education\": \"MBA Finance\"}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"education\": \"B.Tech Mechanical Engineering\"}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"education\": \"M.Tech AI & ML\"}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"education\": \"B.Tech Electronics\"}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"education\": \"MBA Operations\"}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"education\": \"B.Tech AI & ML\"}], \"matching_employee_count\": 14, \"employees_with_known_education\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}, \"experience\": {\"score\": 0, \"max_score\": 25, \"applicable\": false, \"reason\": \"Job minimum experience is unavailable\", \"matching_employees\": [], \"employees_with_known_experience\": 0, \"total_bench_employees\": 14}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 61.4/100. Technology Fit: 18.77/40.0 (46.92%), contributing 18.77/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Experience: Job minimum experience is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:25.677848",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Java Backend Developer Senior (Spring Boot, AWS & AI)",
+        "company_name": "Fidelity National Information Services",
+        "location": "Bengaluru, Karnataka",
+        "source": "Shine",
+        "source_url": "https://www.shine.com/jobs/java-backend-developer-senior-spring-boot-aws-ai/fidelity-national-information-services/20186052?jobtype=cr&position_in_results=248",
+        "hash_value": "7273b7b9fb19c42bf0c363647cc7b97b777e6e90202d1efb27f465d844a6e092",
+        "description": "Java Backend Developer Senior (Spring Boot, AWS & AI)  5 -7 Yrs  Pune Location\n\n \n\nAbout the team: \n\n\nFIS offers award-winning Treasury and Risk (T&R) management solutions that support a best-in-class, digital, modernized functions. Hosted in a SaaS, private cloud or on-premises environment, FIS T&R solutions cater to Treasury & Cash management,  Payments & Bank Connectivity, Bank Account Management, Enterprise Risk for firms in Capital Markets space and Accounting & Reporting solution for Insurance Industry.\n\n \n\nAbout the Role\n\n\nYou will join as a Java Backend Developer, contributing to the development and delivery of bank connectivity solutions. You will build secure, scalable backend services using Java, Spring Boot and AWS while incorporating AI-enabled capabilities where appropriate. You will work within an Agile Scrum team throughout the software development lifecycle, from design and development through testing and production support. Success in this role requires strong backend engineering, cloud development and practical AI skills.\n\n \n\nWhat You Will Be Doing\n\n\nDesign, develop and maintain scalable backend applications and microservices using Java and Spring Boot.Build secure REST APIs and integration services supporting enterprise banking and connectivity requirements.Develop, deploy and support cloud-native services using AWS technologies and modern DevOps practices.Integrate AI-powered capabilities using LLM APIs, AI services, RAG patterns and agent-based workflows where appropriate.Participate in sprint planning, technical design, development, unit testing, code reviews and defect resolution.Apply Java design patterns, clean coding principles and resilient microservices architecture to production solutions.Develop automated unit and integration tests to improve application quality, reliability and maintainability.Troubleshoot application issues and provide UAT and production support during customer onboarding and releases.Collaborate with product, architecture, QA, DevOps and distributed engineering teams to deliver high-quality solutions.Mentor junior developers through code reviews, technical guidance and knowledge-sharing sessions. \n\nWhat you will bring\n\n\n57 years of hands-on software engineering experience with strong backend development expertise.Strong hands-on expertise in Java, Spring Boot, REST APIs and microservices architecture.Hands-on experience building, deploying and supporting applications on AWS cloud services.Practical AI experience, including LLM APIs, AI agents, prompt/context management, RAG or AI-assisted development.Strong knowledge of Java design patterns, object-oriented programming, API design and application security.Experience with relational databases and SQL, including Oracle or Microsoft SQL Server.Experience with unit testing, integration testing, observability, CI/CD and modern DevOps practices.Strong analytical, problem-solving and communication skills with experience working in Agile Scrum teams. \n\nPreferred Qualifications\n\n\nFamiliarity with vector search, embeddings, RAG pipelines, AI agent orchestration and evaluation of AI-generated outputs.Knowledge on UI development using Angular.Experience with Git, Bitbucket, Artifactory and automated CI/CD pipelines.Working knowledge of Angular or other modern front-end frameworks.Experience developing financial services, payments, treasury, banking or enterprise connectivity solutions. \n\nWhat We Offer you\n\n\nAt FIS, we are as committed to growing our employees careers as our own business. We offer:\n\nOpportunities to innovate in fintechInclusive and diverse team atmosphereProfessional and personal developmentResources to contribute to your communityCompetitive salary and benefits\n\nPrivacy Statement\n\n\n\nFIS is committed to protecting the privacy and security of all personal information that we process in order to provide services to our clients. For specific information on how FIS protects personal information online, please see the Online Privacy Notice.\n\n\n\nSourcing Model\n\n\n\nRecruitment at FIS works primarily on a direct sourcing model; a relatively small portion of our hiring is through recruitment agencies. FIS does not accept resumes from recruitment agencies which are not on the preferred supplier list and is not responsible for any related fees for resumes submitted to job postings, our employees, or any other part of our company.\n\n\n\n#pridepass .",
+        "collected_at": "2026-12-07T11:22:17.929985",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Spring Boot",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "REST APIs",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Microservices architecture",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AWS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AI",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "DevOps",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Vector search",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Angular",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "CI/CD",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": "5-7 years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "5 days ago",
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 5,
+        "industry": "Fintech",
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 29.33,
+        "education_score": 0.0,
+        "experience_score": 18.93,
+        "salary_fit_score": 0.0,
+        "overall_score": 74.25,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 29.33, \"education\": 0.0, \"experience\": 18.93, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 29.33, \"education\": 0, \"experience\": 18.93, \"salary_fit\": 0}, \"overall_score\": 74.25, \"scoring_summary\": {\"total_earned_points\": 48.26, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 74.25/100. Technology Fit: 29.33/40.0 (73.32%), contributing 29.33/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 29.33, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 24.0, \"good_to_have_score\": 5.33, \"must_have_total\": 8, \"must_have_matched\": 6, \"good_to_have_total\": 3, \"good_to_have_matched\": 2, \"matched_must_have_skills\": [\"aws\", \"java\", \"microservices architecture\", \"rest apis\", \"spring boot\", \"sql\"], \"missing_must_have_skills\": [\"ai\", \"devops\"], \"matched_good_to_have_skills\": [\"angular\", \"ci/cd\"], \"missing_good_to_have_skills\": [\"vector search\"], \"matched_skills\": [\"angular\", \"aws\", \"ci/cd\", \"java\", \"microservices architecture\", \"rest apis\", \"spring boot\", \"sql\"], \"missing_skills\": [\"ai\", \"devops\", \"vector search\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"aws\", \"rest apis\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\", \"microservices architecture\", \"rest apis\", \"spring boot\", \"sql\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"aws\", \"ci/cd\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"aws\", \"java\", \"microservices architecture\", \"rest apis\", \"spring boot\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"rest apis\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"aws\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"angular\", \"java\", \"microservices architecture\", \"rest apis\", \"spring boot\", \"sql\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"aws\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 18.93, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 5.0, \"matching_employees\": [{\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}], \"matching_employee_count\": 4, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 75.71}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 74.25/100. Technology Fit: 29.33/40.0 (73.32%), contributing 29.33/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:26.853101",
+        "configuration_id": 2
+    },
+    {
+        "job_title": "Software Engineer-Java (Bangalore)",
+        "company_name": "Dassault Systèmes",
+        "location": "Bengaluru, Karnataka",
+        "source": "Dassault Systèmes",
+        "source_url": "https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684",
+        "hash_value": "6de2529bb49d5cf3f46483b8529c2dcdea55268518e81ec2f61bbabdc9ab3801",
+        "description": "Software Engineer-Java (Bangalore)Dassault Systemes' ENOVIA is the world's leading solution for collaborative product development and lifecycle management. Deployed by global leaders such as Honda, Toyota, Boeing, and Airbus — across 12 industr",
+        "collected_at": "2026-12-07T11:22:17.930234",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Java",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": null,
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": "6 days ago",
+        "scrape_status": "Failed",
+        "scrape_error": "https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684: Website request failed: Redirect response '301 Moved Permanently' for url 'https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684'\nRedirect location: '/fr/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301 | https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic: Website request failed: Redirect response '301 Moved Permanently' for url 'https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic'\nRedirect location: '/fr/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301 | https://www.foundit.in/job/software-engineer-javascript-bangalore-dassault-systemes-bengaluru-bangalore-70098641?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic: Website request failed: Client error '403 Forbidden' for url 'https://www.foundit.in/job/software-engineer-javascript-bangalore-dassault-systemes-bengaluru-bangalore-70098641?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": null,
+        "industry": "Product Development and Lifecycle Management",
+        "warnings": [
+            "experience is unavailable",
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "min_experience_years is unavailable",
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 40.0,
+        "education_score": 0.0,
+        "experience_score": 0.0,
+        "salary_fit_score": 0.0,
+        "overall_score": 100.0,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 40.0, \"education\": 0.0, \"experience\": 0.0, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": false, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 40.0, \"education\": 0, \"experience\": 0, \"salary_fit\": 0}, \"overall_score\": 100.0, \"scoring_summary\": {\"total_earned_points\": 40.0, \"applicable_weight\": 40, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\"], \"unavailable_factors\": [\"education\", \"experience\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 100.0/100. Technology Fit: 40.0/40.0 (100.0%), contributing 40.0/40 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Experience: Job minimum experience is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 40.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 40.0, \"good_to_have_score\": 0, \"must_have_total\": 1, \"must_have_matched\": 1, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"java\"], \"missing_must_have_skills\": [], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"java\"], \"missing_skills\": [], \"matching_employees\": [{\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"java\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"java\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"java\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 0, \"max_score\": 25, \"applicable\": false, \"reason\": \"Job minimum experience is unavailable\", \"matching_employees\": [], \"employees_with_known_experience\": 0, \"total_bench_employees\": 14}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 100.0/100. Technology Fit: 40.0/40.0 (100.0%), contributing 40.0/40 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Experience: Job minimum experience is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-07T11:22:27.283038",
+        "configuration_id": 2
+    }
+]

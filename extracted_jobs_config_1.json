@@ -1,0 +1,944 @@
+[
+    {
+        "job_title": "Python Developer(5-9yrs) (Bengaluru)",
+        "company_name": "Infosys",
+        "location": "Bengaluru, Karnataka",
+        "source": "Shine",
+        "source_url": "https://www.shine.com/jobs/python-developer5-9yrs-bengaluru/infosys/20181471",
+        "hash_value": "824b1e555c9a65fb24ae9703092b18de90623ade2aea21fcf71a3dce00aa272e",
+        "description": "## Job highlights   \n- Strong Python developer with expertise in Django, RESTful API design, and AWS cloud services   \n- Develop and maintain Django web applications, design RESTful APIs, deploy and scale on AWS, optimize databases, and collaborate with teams Role & responsibilities   \n\nJob description  \nJob Title: Python Developer (Django) Job Summary We are looking for a skilled Python Developer with robust experience in Django to build, deploy, and maintain scalable web applications. The ideal candidate should have solid backend development skills, experience designing RESTful APIs, and hands-on expertise in cloud-based architectures using AWS.   \n\nKey Responsibilities  \n\n- Develop and maintain web applications using Python and Django framework   \n- Design and build RESTful APIs for integration with frontend and third-party services   \n- Deploy, manage, and scale applications on AWS cloud infrastructure   \n- Work with AWS services such as EC2, S3, RDS, Lambda, API Gateway, CloudWatch   \n- Develop secure, scalable, and high-performance applications   \n- Optimize database queries and ensure efficient data management   \n- Collaborate with front-end developers, DevOps teams, and stakeholders   \n- Implement authentication, authorization, and data protection mechanisms   \n- Write clean, reusable, and testable code   \n- Troubleshoot and resolve application issues   \n- Participate in code reviews and improve development standards .",
+        "collected_at": "2026-12-04T17:27:19.455594",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Django",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "RESTful API design",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AWS cloud services",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "EC2",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "S3",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "RDS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Lambda",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "API Gateway",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "CloudWatch",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "5-9yrs",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 5,
+        "industry": null,
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 24.0,
+        "education_score": 0.0,
+        "experience_score": 18.93,
+        "salary_fit_score": 0.0,
+        "overall_score": 66.05,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 24.0, \"education\": 0.0, \"experience\": 18.93, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 24.0, \"education\": 0, \"experience\": 18.93, \"salary_fit\": 0}, \"overall_score\": 66.05, \"scoring_summary\": {\"total_earned_points\": 42.93, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 66.05/100. Technology Fit: 24.0/40.0 (60.0%), contributing 24.0/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 24.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 24.0, \"good_to_have_score\": 0, \"must_have_total\": 10, \"must_have_matched\": 6, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"aws cloud services\", \"django\", \"ec2\", \"lambda\", \"python\", \"s3\"], \"missing_must_have_skills\": [\"api gateway\", \"cloudwatch\", \"rds\", \"restful api design\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"aws cloud services\", \"django\", \"ec2\", \"lambda\", \"python\", \"s3\"], \"missing_skills\": [\"api gateway\", \"cloudwatch\", \"rds\", \"restful api design\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"aws cloud services\", \"python\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"aws cloud services\", \"ec2\", \"lambda\", \"s3\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"aws cloud services\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"django\", \"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"aws cloud services\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"aws cloud services\", \"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 18.93, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 5.0, \"matching_employees\": [{\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}], \"matching_employee_count\": 4, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 75.71}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 66.05/100. Technology Fit: 24.0/40.0 (60.0%), contributing 24.0/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:25.308576",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Senior Python Developer (Python with SSH / Paramiko and Pytest / Robot Framework is mandatory),8+yrs,Bangalore, Immediate Joiners only",
+        "company_name": "Global Technologies",
+        "location": "Bengaluru, Karnataka",
+        "source": "LinkedIn",
+        "source_url": "https://in.linkedin.com/jobs/view/senior-python-developer-python-with-ssh-paramiko-and-pytest-robot-framework-is-mandatory-8%2Byrs-bangalore-immediate-joiners-only-at-global-technologies-4495171282",
+        "hash_value": "b7cc2bed9503ef6c62e8caecb1d0bf14f9df8f7883e0f810b34a9546435adeb1",
+        "description": "8+ years of experience in Python with SSH / Paramiko and Pytest / Robot Framework in production environments.\n\nStrong Software Development skills, including Python and experience integrating with C/C++ in production environments.\n\nAbility to write clean, structured, reusable code.\n\nHands on experience with Framework ownership, not just scripting.\n\nHands on experience with SSH/paramiko, pytest/Robot Framework, log parsing, report generation.\n\nSolid Back-End Web Development skills, including APIs, microservices, and performance optimization.\n\nProficiency in Object-Oriented Programming (OOP) and general Programming principles, design patterns, and clean code practices.\n\nExperience working with Databases (SQL/NoSQL), data modeling, and query optimization.\n\n6+ years of hands-on development experience in Python, preferably in complex, high-performance systems.\n\nExperience with Linux environments, build systems, version control (Git), and CI/CD pipelines.\n\nAbility to analyze requirements, design scalable solutions, and troubleshoot complex issues efficiently.\n\nEffective communication, collaboration, and mentoring skills in cross-functional engineering teams.\n\nBachelor’s or Master’s degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience.\n\nExperience in product-based or high-transaction systems and familiarity with modern software engineering practices is an advantage.\n\n\n\n\nNote : Please send Cv only, who can attend the interview weekdays, with short notice period (max 15 days only)\n\n \n\n Job Location: Bangalore (Work from office only)",
+        "collected_at": "2026-12-04T17:27:19.909749",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SSH",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Paramiko",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Pytest",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Robot Framework",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "C/C++",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Back-End Web Development",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "APIs",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Microservices",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "OOP",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "NoSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Linux",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Git",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "CI/CD",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "8+ years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": "Bachelor’s or Master’s degree",
+        "min_experience_years": 8,
+        "industry": null,
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "max_experience_years is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 16.0,
+        "education_score": 15.0,
+        "experience_score": 12.05,
+        "salary_fit_score": 0.0,
+        "overall_score": 53.81,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 16.0, \"education\": 15.0, \"experience\": 12.05, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": true, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 16.0, \"education\": 15.0, \"experience\": 12.05, \"salary_fit\": 0}, \"overall_score\": 53.81, \"scoring_summary\": {\"total_earned_points\": 43.05, \"applicable_weight\": 80, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"education\", \"experience\"], \"unavailable_factors\": [\"salary_fit\"]}, \"score_summary\": \"Overall score: 53.81/100. Technology Fit: 16.0/40.0 (40.0%), contributing 16.0/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points; Experience: 12.05/25.0 (48.2%), contributing 12.05/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 16.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 16.0, \"good_to_have_score\": 0, \"must_have_total\": 15, \"must_have_matched\": 6, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"ci/cd\", \"git\", \"linux\", \"microservices\", \"python\", \"sql\"], \"missing_must_have_skills\": [\"apis\", \"back-end web development\", \"c/c++\", \"nosql\", \"oop\", \"paramiko\", \"pytest\", \"robot framework\", \"ssh\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"ci/cd\", \"git\", \"linux\", \"microservices\", \"python\", \"sql\"], \"missing_skills\": [\"apis\", \"back-end web development\", \"c/c++\", \"nosql\", \"oop\", \"paramiko\", \"pytest\", \"robot framework\", \"ssh\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"microservices\", \"sql\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"ci/cd\", \"linux\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"git\", \"microservices\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"git\", \"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"linux\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"microservices\", \"sql\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"python\"]}]}, \"education\": {\"score\": 15.0, \"max_score\": 15, \"applicable\": true, \"required_education\": \"Bachelor’s or Master’s degree\", \"required_education_level\": 2, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"education\": \"MBA Finance\"}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"education\": \"B.Tech Mechanical Engineering\"}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"education\": \"M.Tech AI & ML\"}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"education\": \"B.Tech Electronics\"}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"education\": \"MBA Operations\"}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"education\": \"B.Tech AI & ML\"}], \"matching_employee_count\": 14, \"employees_with_known_education\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}, \"experience\": {\"score\": 12.05, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 8.0, \"matching_employees\": [], \"matching_employee_count\": 0, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 48.21}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 53.81/100. Technology Fit: 16.0/40.0 (40.0%), contributing 16.0/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points; Experience: 12.05/25.0 (48.2%), contributing 12.05/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:26.271030",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Senior Python Backend Developer (Immediate Joiners Only)",
+        "company_name": "MishiPay",
+        "location": "Bengaluru, Karnataka",
+        "source": "LinkedIn",
+        "source_url": "https://in.linkedin.com/jobs/view/senior-python-backend-developer-immediate-joiners-only-at-mishipay-4495156302",
+        "hash_value": "5c4f985f2374f7e5ad839fdf8914a647ebd6e997cdf5651e0afd2b8de4d02887",
+        "description": "Senior Python Backend Developer (Immediate Joiners Only)\n\nMishiPay\n\nBangalore\n\nSalary plus 20% bonus\n\nUnlimited Holidays\n\n\n\n\nAbout MishiPay\n\nMishiPay is a global leader in next-generation checkout technology, enabling seamless in-store purchases via shoppers’ own smartphones or our minimalist, low capex kiosks.\n\nWe provide a complete checkout ecosystem - spanning self-checkout, Mobile POS, Click & Collect and traditional tills - allowing retailers to run their entire store checkout operation on MishiPay.\n\nOur technology reduces operating costs, increases basket size and visit frequency, lowers abandonment, and unlocks rich, real-time customer data, delivering both immediate commercial impact and deeper insight into the in-store customer journey. We now have major international retail customers in the UK, Europe, Middle East, Australia and the USA, and we’re expanding!\n\n\n\n\nAbout The Role\n\nWe are looking for Senior Python Backend Developers to join our talented engineering squad. The team is responsible for our main infrastructure and delivering the necessary tools to create the best in-store experience possible. You MUST have atleast 6 years of experience in Python, Django, and within a scaling product business, as you will need to work at speed.\n\n\n\n\nYou’ll work closely with the Director of Backend and other squad members, alongside the Product, Payment, Security and Delivery teams achieving the roadmap which has been set against our top business priorities. You’ll work on getting rid of tech debt, deploy best in class systems and architecture and ensure that we can scale to 1000s of stores while maintaining system performance at over 99.9% at the push of a button.\n\n\n\n\nYou should have experience building microservices from scratch that have over time scaled to millions of requests, experience working with retail systems such as inventory, promotions, ERP, EPOS, loyalty programmes or payments in a physical or online retail environment is a huge plus for this position. If you're a startup enthusiast who is passionate about solving complex problems and wants to learn something new everyday, we'd absolutely love to speak to you!\n\n\n\n\nKey Responsibilities\n\nDeliver stability of over 99.95% across MishiPay’s key platformsAchieve ability to scale the infrastructure so it can handle up to 100k transactions a dayDesign, code, and develop new features/fix bugs/add enhancements improve performance of large scale services.Actively work to clear tech-debt as we continue developing new technology.Coach and mentor junior team membersPrepare high quality technical documentation\n\n\nRequired Experience\n\nWe are looking for immediate joiners only.Experience with at least one relational like PostgreSQL, MySQL & also one NoSQL database like MongoDB, Cassandra, DynamoDBHands on experience with at least one major cloud provider like AWS, Azure or GCP (Azure preferred)Hands-on experience with at least one of the deployments-orchestration technologies like Kubernetes, Docker Swarm etc(bonus) Hands-on experience with event-driven services and technologies like Kafka, Amazon SQS, Apache Spark etc(bonus) Worked in a startup that has seen scale or coming from an entrepreneur background(bonus) Experience of fintech, retail-system and technologies\n\n\nWhy MishiPay?\n\nYou’ll work with an inspirational multi-cultural team, based in our Dubai HQ, the US, London and Bangalore, who are redefining the retail industry globally. We offer a tight-knit, collaborative and exciting work environment, coupled with the opportunity to see the apps we develop live in action within some of the world’s largest retailers, impacting the lives of millions of shoppers.\n\n\n\n\nWe also offer:\n\nBonusesUnlimited holidaysHybrid Working (36 days WFH a year)Monthly Employee AwardsA small monthly training budgetCompany eventsFree lunch in BangaloreMacBookCareer progression and a chance to work with some of the brightest minds in tech",
+        "collected_at": "2026-12-04T17:27:19.953090",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Django",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "PostgreSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "MySQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "NoSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "MongoDB",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Cassandra",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "DynamoDB",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AWS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Azure",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "GCP",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Kubernetes",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Docker Swarm",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Kafka",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Amazon SQS",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Apache Spark",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": "atleast 6 years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 6,
+        "industry": "Retail Technology",
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 22.36,
+        "education_score": 0.0,
+        "experience_score": 16.07,
+        "salary_fit_score": 0.0,
+        "overall_score": 59.12,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 22.36, \"education\": 0.0, \"experience\": 16.07, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 22.36, \"education\": 0, \"experience\": 16.07, \"salary_fit\": 0}, \"overall_score\": 59.12, \"scoring_summary\": {\"total_earned_points\": 38.43, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 59.12/100. Technology Fit: 22.36/40.0 (55.9%), contributing 22.36/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 22.36, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 19.69, \"good_to_have_score\": 2.67, \"must_have_total\": 13, \"must_have_matched\": 8, \"good_to_have_total\": 3, \"good_to_have_matched\": 1, \"matched_must_have_skills\": [\"aws\", \"azure\", \"django\", \"kubernetes\", \"mongodb\", \"mysql\", \"postgresql\", \"python\"], \"missing_must_have_skills\": [\"cassandra\", \"docker swarm\", \"dynamodb\", \"gcp\", \"nosql\"], \"matched_good_to_have_skills\": [\"kafka\"], \"missing_good_to_have_skills\": [\"amazon sqs\", \"apache spark\"], \"matched_skills\": [\"aws\", \"azure\", \"django\", \"kafka\", \"kubernetes\", \"mongodb\", \"mysql\", \"postgresql\", \"python\"], \"missing_skills\": [\"amazon sqs\", \"apache spark\", \"cassandra\", \"docker swarm\", \"dynamodb\", \"gcp\", \"nosql\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"aws\", \"postgresql\", \"python\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"mysql\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"aws\", \"kubernetes\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"aws\", \"kafka\", \"mongodb\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"django\", \"mongodb\", \"postgresql\", \"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"aws\", \"azure\", \"kubernetes\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"aws\", \"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 16.07, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 6.0, \"matching_employees\": [{\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}], \"matching_employee_count\": 1, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 64.29}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 59.12/100. Technology Fit: 22.36/40.0 (55.9%), contributing 22.36/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:26.133168",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Senior Python ETL Developer + Database Migration",
+        "company_name": "JRD Systems",
+        "location": "Anywhere",
+        "source": "LinkedIn",
+        "source_url": "https://in.linkedin.com/jobs/view/senior-python-etl-developer-%2B-database-migration-at-jrd-systems-4498120491",
+        "hash_value": "b88c73c2cb0e5189d6df3ab80fe8853c79a1beb16a93455e0f7e9143399b1136",
+        "description": "Senior Python ETL Developer – Data Engineering & Database Migration\n\nExperience: 10+ Years\n\nRole: Senior Python ETL Developer\n\nTechnical Focus: Python, Pandas, DataFrames, ETL/ELT, SQL, Database Migration, DuckDB, and GCP\n\nJob Summary\n\nWe are seeking an experienced Senior Python ETL Developer with 10+ years of overall IT experience and strong hands-on expertise in Python, Pandas DataFrames, ETL pipeline development, and relational databases.The candidate will design and implement reliable data extraction, transformation, and loading pipelines to migrate data from legacy Microsoft SQL Server databases to PostgreSQL on Google Cloud Platform (GCP).Experience with DuckDB for local analytical processing, SQL-based data transformation, and working with CSV or Parquet files is an added advantage but is not mandatory.\n\n\nKey Responsibilities\n\n• Design, develop, and maintain end-to-end ETL/ELT pipelines using Python and Pandas.\n\n• Build reusable Python components for data extraction, transformation, validation, and\n\nloading.\n\n• Use Pandas DataFrames and Series for data cleansing, filtering, aggregation, joins, merging,\n\nreshaping, and complex business transformations.\n\n• Develop efficient data-processing workflows for large datasets using vectorized operations,\n\nchunking, and memory optimization.\n\n• Extract data from Microsoft SQL Server and migrate transformed data to PostgreSQL.\n\n• Implement bulk-loading strategies using PostgreSQL COPY and appropriate database drivers.\n\n• Develop file-based processing workflows using CSV, JSON, and other structured data\n\nformats.\n\n• Implement source-to-target mappings, schema transformations, data type conversions, and\n\ndata quality checks.\n\n• Build reconciliation mechanisms covering row counts, duplicate records, null values,\n\naggregate comparisons, and business-rule validation.\n\n• Implement restartable and idempotent ETL pipelines with batch processing, logging, error\n\nhandling, and recovery mechanisms.\n\n• Optimize Python code, Pandas operations, SQL queries, and database interactions for\n\nperformance and scalability.\n\n• Integrate migration workflows with GCP services, including Cloud SQL for PostgreSQL,\n\nGoogle Cloud Storage, Secret Manager, and Cloud Logging.\n\n• Write automated tests, maintain technical documentation, and participate in code reviews.\n\n• Provide technical guidance and mentor developers on Python, ETL architecture, data\n\nprocessing, and database migration.\n\n\n\n\nRequired Skills\n\nPython and Pandas\n\n• 10+ years of overall IT experience, with substantial hands-on experience in Python\n\ndevelopment and data processing.\n\n• Strong proficiency in Python 3.x, object-oriented programming, modular design, and\n\nexception handling.\n\n• Extensive practical experience with Pandas DataFrames and Series.\n\n• Experience with DataFrame operations such as merge, join, concat, groupby, pivot, melt,\n\nfiltering, and aggregation.\n\n• Strong understanding of vectorized operations, data type conversions, missing-value\n\nhandling, and date/time transformations.\n\n• Experience optimizing DataFrame operations for large datasets and managing memory\n\nefficiently.\n\n• Familiarity with NumPy and Python data-processing libraries.\n\n• ETL and Data Engineering\n\n• Strong understanding of ETL/ELT architecture and data pipeline development.\n\n• Experience building reusable, configurable, and maintainable ETL frameworks.\n\n• Proficiency in data extraction, cleansing, transformation, normalization, and loading.\n\n• Experience with full loads, incremental loads, batch processing, and data synchronization.\n\n• Knowledge of data validation, source-to-target reconciliation, audit trails, and data quality\n\nmanagement.\n\n• Understanding of idempotency, transaction management, restartability, and failure recovery.\n\n• SQL and Databases\n\n• Strong SQL skills, including joins, CTEs, aggregations, subqueries, and query optimization.\n\n• Hands-on experience with Microsoft SQL Server and PostgreSQL.\n\n• Experience with Python database connectivity libraries such as pyodbc, psycopg, or\n\nSQLAlchemy.\n\n• Knowledge of database schemas, indexes, constraints, transactions, and data types.\n\n• Experience with database migration and bulk data loading.\n\nCloud and Engineering Practices\n\n• Experience with Google Cloud SQL for PostgreSQL and Google Cloud Storage.\n\n• Familiarity with IAM, Secret Manager, and Cloud Logging.\n\n• Experience with Docker, Git, automated testing using pytest, and CI/CD practices.\n\n• Ability to troubleshoot data discrepancies, pipeline failures, and performance bottlenecks.\n\nGood-to-Have Skills (Not Mandatory)\n\n• Basic or working knowledge of DuckDB for analytical data processing and SQL-based\n\ntransformations.\n\n• Experience querying CSV and Parquet files directly using DuckDB.\n\n• Familiarity with using DuckDB alongside Python and Pandas for data transformation and\n\nvalidation.\n\n• Exposure to PyArrow, Apache Spark, or other data-processing technologies.\n\n• Familiarity with Apache Airflow, Prefect, or similar workflow orchestration tools.\n\n• Experience with Cloud Run Jobs or other GCP-based execution environments.\n\n\n\n\nExpected Candidate Profile\n\n• 10+ years of overall IT experience with strong Python development and data engineering\n\ncapabilities.\n\n• Demonstrated hands-on expertise in Pandas and DataFrame-based data transformations.\n\n• Experience designing, implementing, and troubleshooting production ETL pipelines.\n\n• Ability to independently drive technical design, development, testing, and deployment.\n\n• Strong analytical, problem-solving, and communication skills.\n\n• DuckDB knowledge is desirable but must not be treated as a screening requirement.\n\nCore Technology Stack: Python, Pandas, DataFrames, NumPy, ETL/ELT, SQL, Microsoft SQL Server,\n\nPostgreSQL, CSV, pyodbc, psycopg, GCP Cloud SQL, Google Cloud Storage, Docker, pytest, and Git.",
+        "collected_at": "2026-12-04T17:27:20.006238",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Pandas",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "ETL/ELT",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Database Migration",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Microsoft SQL Server",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "PostgreSQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "GCP",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "DuckDB",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "PyArrow",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Apache Spark",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Apache Airflow",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Prefect",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": "10+ Years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 10,
+        "industry": "IT",
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 20.0,
+        "education_score": 0.0,
+        "experience_score": 9.64,
+        "salary_fit_score": 0.0,
+        "overall_score": 45.6,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 20.0, \"education\": 0.0, \"experience\": 9.64, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 20.0, \"education\": 0, \"experience\": 9.64, \"salary_fit\": 0}, \"overall_score\": 45.6, \"scoring_summary\": {\"total_earned_points\": 29.64, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 45.6/100. Technology Fit: 20.0/40.0 (50.0%), contributing 20.0/40 weighted points; Experience: 9.64/25.0 (38.56%), contributing 9.64/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 20.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 20.0, \"good_to_have_score\": 0.0, \"must_have_total\": 8, \"must_have_matched\": 5, \"good_to_have_total\": 5, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"etl/elt\", \"pandas\", \"postgresql\", \"python\", \"sql\"], \"missing_must_have_skills\": [\"database migration\", \"gcp\", \"microsoft sql server\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [\"apache airflow\", \"apache spark\", \"duckdb\", \"prefect\", \"pyarrow\"], \"matched_skills\": [\"etl/elt\", \"pandas\", \"postgresql\", \"python\", \"sql\"], \"missing_skills\": [\"apache airflow\", \"apache spark\", \"database migration\", \"duckdb\", \"gcp\", \"microsoft sql server\", \"prefect\", \"pyarrow\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"postgresql\", \"python\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"etl/elt\", \"pandas\", \"python\", \"sql\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"postgresql\", \"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"etl/elt\", \"python\", \"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"pandas\", \"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 9.64, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 10.0, \"matching_employees\": [], \"matching_employee_count\": 0, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 38.57}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 45.6/100. Technology Fit: 20.0/40.0 (50.0%), contributing 20.0/40 weighted points; Experience: 9.64/25.0 (38.56%), contributing 9.64/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:31.540440",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Python Developers-OpenShift",
+        "company_name": "VY SYSTEMS PRIVATE LIMITED",
+        "location": "Bengaluru, Karnataka",
+        "source": "Cutshort",
+        "source_url": "https://cutshort.io/job/Python-Developers-OpenShift-Bengaluru-Bangalore-Gurugram-VY-SYSTEMS-PRIVATE-LIMITED-kKQkZxHH",
+        "hash_value": "c7c1f54057557cc9223545cf3024db69ad28b7c7117ae07af0f130f8086e1c86",
+        "description": "🚀 WE ARE HIRING –  PYTHON DEVELOPER!\n\n\n\n\nWe are looking for experienced Python Developers OpenShift for an exciting opportunity!\n\n📌 Position: Python Developer-OpenShift \n\n📍 Location: Bangalore / Gurgaon \n\n💼 Experience: 8+ Years\n\n⏳ Notice Period: Immediate Joiners Preferred\n\n\n\n\nRequired Technical Skills:\n\nStrong experience in Python development\n\nHands-on experience with OpenShift\n\nGood knowledge of Docker\n\nStrong experience with Kubernetes\n\n\n\n\n\n\n\n#Hiring #PythonDeveloper #PythonJobs #ImmediateJoiners #OpenShift #Docker #Kubernetes #BangaloreJobs #GurgaonJobs #TechHiring #ITJobs",
+        "collected_at": "2026-12-04T17:27:20.006547",
+        "scraped_at": "2026-12-04T17:27:21.982273",
+        "scraped_text": "🚀 WE ARE HIRING –  PYTHON DEVELOPER! We are looking for experienced Python Developers OpenShift for an exciting opportunity! 📌 Position: Python Developer-OpenShift 📍 Location: Bangalore / Gurgaon 💼 Experience: 8+ Years ⏳ Notice Period: Immediate Joiners Preferred Required Technical Skills: Strong experience in Python development Hands-on experience with OpenShift Good knowledge of Docker Strong experience with Kubernetes #Hiring #PythonDeveloper #PythonJobs #ImmediateJoiners #OpenShift #Docker #Kubernetes #BangaloreJobs #GurgaonJobs #TechHiring #ITJobs",
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "OpenShift",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Docker",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Kubernetes",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "8+ Years",
+        "salary": "₹8L–₹28L a year",
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Success",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "Scraping",
+        "salary_min_lpa": 8.0,
+        "salary_max_lpa": 28.0,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 8.0,
+        "industry": null,
+        "warnings": [
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 30.0,
+        "education_score": 0.0,
+        "experience_score": 12.05,
+        "salary_fit_score": 20.0,
+        "overall_score": 73.0,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 30.0, \"education\": 0.0, \"experience\": 12.05, \"salary_fit\": 20.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": true}, \"factor_weighted_scores\": {\"technology_fit\": 30.0, \"education\": 0, \"experience\": 12.05, \"salary_fit\": 20.0}, \"overall_score\": 73.0, \"scoring_summary\": {\"total_earned_points\": 62.05, \"applicable_weight\": 85, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\", \"salary_fit\"], \"unavailable_factors\": [\"education\"]}, \"score_summary\": \"Overall score: 73.0/100. Technology Fit: 30.0/40.0 (75.0%), contributing 30.0/40 weighted points; Experience: 12.05/25.0 (48.2%), contributing 12.05/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 30.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 30.0, \"good_to_have_score\": 0, \"must_have_total\": 4, \"must_have_matched\": 3, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"docker\", \"kubernetes\", \"python\"], \"missing_must_have_skills\": [\"openshift\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"docker\", \"kubernetes\", \"python\"], \"missing_skills\": [\"openshift\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"docker\", \"python\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"docker\", \"kubernetes\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"docker\", \"kubernetes\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 12.05, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 8.0, \"matching_employees\": [], \"matching_employee_count\": 0, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 48.21}, \"salary_fit\": {\"score\": 20.0, \"max_score\": 20, \"applicable\": true, \"salary_min_lpa\": 8.0, \"salary_max_lpa\": 28.0, \"fixed_salary_lpa\": null, \"matched_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"expected_salary_lpa\": 6.5}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"expected_salary_lpa\": 7.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"expected_salary_lpa\": 6.6}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"expected_salary_lpa\": 6.2}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"expected_salary_lpa\": 9.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"expected_salary_lpa\": 7.2}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"expected_salary_lpa\": 7.8}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"expected_salary_lpa\": 6.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"expected_salary_lpa\": 5.5}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"expected_salary_lpa\": 7.5}], \"matched_employee_count\": 14, \"employees_with_known_salary\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}}}",
+        "score_summary": "Overall score: 73.0/100. Technology Fit: 30.0/40.0 (75.0%), contributing 30.0/40 weighted points; Experience: 12.05/25.0 (48.2%), contributing 12.05/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:32.937024",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Python Developer - Fresher",
+        "company_name": "Honhr",
+        "location": "Bengaluru, Karnataka",
+        "source": "Internshala",
+        "source_url": "https://internshala.com/job/detail/fresher-python-developer-job-in-bangalore-at-honhr1796017009",
+        "hash_value": "aa3269c00a0ef4186fa2b32549e000b3deb5b43d3c1bd7547f6c6e0290d9b1db",
+        "description": "About the job:\n\nKey responsibilities: \n\n\n\n1. Develop, test, and maintain Python-based applications and services.\n\n2. Write clean, scalable, reusable, and well-documented code.\n\n3. Build and integrate RESTful APIs and backend services.\n\n4. Develop web applications using modern Python frameworks.\n\n5. Collaborate with product managers, designers, and software engineers.\n\n6. Troubleshoot, debug, and optimize application performance.\n\n7. Participate in code reviews and follow software development best practices.\n\n8. Work with databases and manage data efficiently.\n\n9. Maintain technical documentation and development standards.\n\n10. Support application deployment, maintenance, and continuous improvements.\n\nWho can apply:\n\nOnly those candidates can apply who:\n\nare Computer Science Engineering students\n\nSalary:\n\n₹ 4,80,000 /year\n\nExperience:\n\nNo experience required\n\nDeadline:\n\n2026-12-30 23:59:59\n\nSkills required:\n\nHTML, CSS, Python, Django, Machine Learning, REST API and Flask\n\nOther Requirements:\n\n1. Bachelor's degree in Computer Science, Information Technology, Engineering, or a related discipline.2. Freshers and experienced professionals are encouraged to apply.3. Strong knowledge of Python programming.4. Good understanding of Object-Oriented Programming (OOP).5. Familiarity with SQL databases and backend development concepts.6. Knowledge of REST APIs and software development best practices.7. Strong analytical thinking and problem-solving skills.8. Excellent communication and teamwork abilities.9. Passion for software development and continuous learning.\n\nAbout Company:\n\nAt Honhr, we believe people are the core of every thriving business. We're a UK-based human resources consultancy and training firm dedicated to helping organisations solve real-world HR challenges through strategic consulting, compliance guidance, and tailored learning programs. \n\r\n\n\r\nFounded with the vision of blending deep HR knowledge with integrity-driven practices, Honhr partners with businesses across industries, from tech startups to manufacturing giants, to elevate their people strategy and unlock sustainable growth. Whether it's designing future-ready talent plans, navigating complex employment laws, or building leadership capabilities, our goal remains clear: empower your people, strengthen your operations, and help your business thrive.",
+        "collected_at": "2026-12-04T17:27:20.007641",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "HTML",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "CSS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Django",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Machine Learning",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "REST API",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Flask",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "Fresher",
+        "salary": "₹4.8L a year",
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": 4.8,
+        "salary_max_lpa": 4.8,
+        "total_openings": null,
+        "required_education": "Bachelor's degree",
+        "min_experience_years": 0,
+        "industry": "Human Resources",
+        "warnings": [
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 28.57,
+        "education_score": 15.0,
+        "experience_score": 25.0,
+        "salary_fit_score": 0.0,
+        "overall_score": 68.57,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 28.57, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": true, \"experience\": true, \"salary_fit\": true}, \"factor_weighted_scores\": {\"technology_fit\": 28.57, \"education\": 15.0, \"experience\": 25.0, \"salary_fit\": 0.0}, \"overall_score\": 68.57, \"scoring_summary\": {\"total_earned_points\": 68.57, \"applicable_weight\": 100, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"education\", \"experience\", \"salary_fit\"], \"unavailable_factors\": []}, \"score_summary\": \"Overall score: 68.57/100. Technology Fit: 28.57/40.0 (71.43%), contributing 28.57/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points; Experience: 25.0/25.0 (100.0%), contributing 25.0/25 weighted points; Salary Fit: 0.0/20.0 (0.0%), contributing 0.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors.\", \"score_details\": {\"technology_fit\": {\"score\": 28.57, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 28.57, \"good_to_have_score\": 0, \"must_have_total\": 7, \"must_have_matched\": 5, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"django\", \"flask\", \"machine learning\", \"python\", \"rest api\"], \"missing_must_have_skills\": [\"css\", \"html\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"django\", \"flask\", \"machine learning\", \"python\", \"rest api\"], \"missing_skills\": [\"css\", \"html\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"python\", \"rest api\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"rest api\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"rest api\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"django\", \"python\", \"rest api\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"machine learning\", \"python\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"rest api\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"flask\", \"machine learning\", \"python\"]}]}, \"education\": {\"score\": 15.0, \"max_score\": 15, \"applicable\": true, \"required_education\": \"Bachelor's degree\", \"required_education_level\": 2, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"education\": \"MBA Finance\"}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"education\": \"B.Tech Mechanical Engineering\"}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"education\": \"M.Tech AI & ML\"}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"education\": \"B.Tech Electronics\"}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"education\": \"MBA Operations\"}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"education\": \"B.Tech Computer Science\"}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"education\": \"B.Tech Information Technology\"}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"education\": \"B.Tech AI & ML\"}], \"matching_employee_count\": 14, \"employees_with_known_education\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}, \"experience\": {\"score\": 25.0, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 0.0, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"experience_years\": 2.0}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"experience_years\": 4.0}], \"matching_employee_count\": 14, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 100.0}, \"salary_fit\": {\"score\": 0.0, \"max_score\": 20, \"applicable\": true, \"salary_min_lpa\": 4.8, \"salary_max_lpa\": 4.8, \"fixed_salary_lpa\": null, \"matched_employees\": [], \"matched_employee_count\": 0, \"employees_with_known_salary\": 14, \"total_bench_employees\": 14, \"match_percentage\": 0.0}}}",
+        "score_summary": "Overall score: 68.57/100. Technology Fit: 28.57/40.0 (71.43%), contributing 28.57/40 weighted points; Education: 15.0/15.0 (100.0%), contributing 15.0/15 weighted points; Experience: 25.0/25.0 (100.0%), contributing 25.0/25 weighted points; Salary Fit: 0.0/20.0 (0.0%), contributing 0.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors.",
+        "scored_at": "2026-12-04T17:27:28.316308",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Salesforce & Python Developer (Django) – Bangalore | 6–8 yrs",
+        "company_name": "Techila Global Services",
+        "location": "Bengaluru, Karnataka",
+        "source": "Techila Global Services",
+        "source_url": "https://techilaservices.com/careers/salesforce-python-developer-django-bangalore-6-8-yrs-bangalore-jb002204",
+        "hash_value": "c4d912727bb5becdce1fbf65a2dd81fa405480dde481dd43ad3199109115c950",
+        "description": "Techila Global Services is hiring a Salesforce & Python Developer (Django) – Bangalore | 6–8 yrs in Bangalore. It is a hybrid contract role for someone with 6–8 years of experience.\n\n## About the role\n\n\nThis contract, hybrid role in Bangalore is for a Salesforce & Python Developer with strong Python, Django, DRF, FastAPI, API, AWS, and SQL skills. The position involves independently developing and implementing solutions, building and securing REST APIs, and supporting Salesforce CRM integrations as a secondary skill. Success means delivering strong coding, problem-solving, and API security across application and integration work.\n\n\n## ResponsibilitiesDevelop and implement Python solutions independently using Django and DRF.Build and secure REST APIs using FastAPI, including API security practices.Integrate Salesforce with external applications, covering Salesforce objects, APIs, and data flow.Use relevant AWS services to support application development.Write SQL queries and apply good SQL knowledge.Use CI/CD and Git in development workflows.Apply strong coding and problem-solving skills to deliver robust solutions.## Must-have skills6–8 years of experience preferred in Python development.Strong Python fundamentals with strong coding and problem-solving skills.Strong Django and Django REST Framework (DRF) skills, with the ability to independently develop and implement solutions.Hands-on experience developing and securing REST APIs using FastAPI.Exposure to relevant AWS services.Good SQL knowledge.Basic Salesforce CRM knowledge, including CRM concepts, Salesforce objects, APIs/integrations, and data flow between Salesforce and external applications; Salesforce is a secondary skill, and candidates without Salesforce experience can be considered.Experience with API Security, CI/CD, and Git.## Details**Location:** Bangalore**Experience:** 6–8 years**Type:** Contract**Mode:** Hybrid",
+        "collected_at": "2026-12-04T17:27:20.007798",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Django",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Django REST Framework",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "FastAPI",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "AWS",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Salesforce CRM",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "API Security",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "CI/CD",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Git",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "6–8 years",
+        "salary": null,
+        "employment_type": "Contract",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 6,
+        "industry": null,
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 28.0,
+        "education_score": 0.0,
+        "experience_score": 16.07,
+        "salary_fit_score": 0.0,
+        "overall_score": 67.8,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 28.0, \"education\": 0.0, \"experience\": 16.07, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 28.0, \"education\": 0, \"experience\": 16.07, \"salary_fit\": 0}, \"overall_score\": 67.8, \"scoring_summary\": {\"total_earned_points\": 44.07, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 67.8/100. Technology Fit: 28.0/40.0 (70.0%), contributing 28.0/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 28.0, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 28.0, \"good_to_have_score\": 0, \"must_have_total\": 10, \"must_have_matched\": 7, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"aws\", \"ci/cd\", \"django\", \"fastapi\", \"git\", \"python\", \"sql\"], \"missing_must_have_skills\": [\"api security\", \"django rest framework\", \"salesforce crm\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"aws\", \"ci/cd\", \"django\", \"fastapi\", \"git\", \"python\", \"sql\"], \"missing_skills\": [\"api security\", \"django rest framework\", \"salesforce crm\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"aws\", \"fastapi\", \"python\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"matched_skills\": [\"aws\", \"ci/cd\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"matched_skills\": [\"aws\", \"git\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"django\", \"fastapi\", \"git\", \"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"matched_skills\": [\"aws\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"aws\", \"fastapi\", \"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 16.07, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 6.0, \"matching_employees\": [{\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}], \"matching_employee_count\": 1, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 64.29}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 67.8/100. Technology Fit: 28.0/40.0 (70.0%), contributing 28.0/40 weighted points; Experience: 16.07/25.0 (64.28%), contributing 16.07/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:31.204282",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Python Developer – Credit Risk / AI & Data Engineering",
+        "company_name": "VY SYSTEMS PRIVATE LIMITED",
+        "location": "Bengaluru, Karnataka",
+        "source": "Cutshort",
+        "source_url": "https://cutshort.io/job/Python-Developer-Credit-Risk-AI-Data-Engineering-Bengaluru-Bangalore-Mumbai-VY-SYSTEMS-PRIVATE-LIMITED-1YQi3xGB",
+        "hash_value": "cb8c7a1199763a4e72e3cc4c41c78caaebefb20f7cab704e68b51a1e0d6407b2",
+        "description": "🚀 WE ARE HIRING! | Python Developer – Credit Risk / AI & Data Engineering 🚀\n\n📌 Job Details:\n\n📍 Locations: Bangalore / Mumbai\n\n💼 Experience: 5+ Years\n\n👨‍💻 Role: Python Developer – Credit Risk / AI & Data Engineering\n\n🔹 Required Technical Skills:\n\n✅ Strong experience in Python Programming\n\n✅ Knowledge or experience in Agentic AI\n\n✅ Experience in Credit Risk / Risk Analytics\n\n✅ Strong SQL and database knowledge\n\n✅ Data Engineering concepts and practices\n\n✅ Experience in developing scalable applications and data solutions\n\n✅ Strong analytical and problem-solving skills\n\n📩 Interested candidates can share their updated resumes:\n\n📧 Email: revathi.r@ vysystems.com\n\n📱 WhatsApp:  6 3 8 5 0 7 6 1 4 2",
+        "collected_at": "2026-12-04T17:27:20.007904",
+        "scraped_at": "2026-12-04T17:27:21.874215",
+        "scraped_text": "🚀 WE ARE HIRING! | Python Developer – Credit Risk / AI & Data Engineering 🚀 📌 Job Details: 📍 Locations: Bangalore / Mumbai 💼 Experience: 5+ Years 👨‍💻 Role: Python Developer – Credit Risk / AI & Data Engineering 🔹 Required Technical Skills: ✅ Strong experience in Python Programming ✅ Knowledge or experience in Agentic AI ✅ Experience in Credit Risk / Risk Analytics ✅ Strong SQL and database knowledge ✅ Data Engineering concepts and practices ✅ Experience in developing scalable applications and data solutions ✅ Strong analytical and problem-solving skills 📩 Interested candidates can share their updated resumes: 📧 Email: revathi.r@ vysystems.com 📱 WhatsApp: 6 3 8 5 0 7 6 1 4 2",
+        "skills": [
+            {
+                "name": "Python Programming",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Agentic AI",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Credit Risk / Risk Analytics",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Database knowledge",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Data Engineering",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Developing scalable applications",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Data solutions",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Analytical and problem-solving skills",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "5+ Years",
+        "salary": "₹5L–₹21L a year",
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Success",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "Scraping",
+        "salary_min_lpa": 5.0,
+        "salary_max_lpa": 21.0,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 5.0,
+        "industry": "AI & Data Engineering",
+        "warnings": [
+            "required_education is unavailable",
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 4.44,
+        "education_score": 0.0,
+        "experience_score": 18.93,
+        "salary_fit_score": 20.0,
+        "overall_score": 51.02,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 4.44, \"education\": 0.0, \"experience\": 18.93, \"salary_fit\": 20.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": true}, \"factor_weighted_scores\": {\"technology_fit\": 4.44, \"education\": 0, \"experience\": 18.93, \"salary_fit\": 20.0}, \"overall_score\": 51.02, \"scoring_summary\": {\"total_earned_points\": 43.37, \"applicable_weight\": 85, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\", \"salary_fit\"], \"unavailable_factors\": [\"education\"]}, \"score_summary\": \"Overall score: 51.02/100. Technology Fit: 4.44/40.0 (11.1%), contributing 4.44/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 4.44, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 4.44, \"good_to_have_score\": 0, \"must_have_total\": 9, \"must_have_matched\": 1, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"sql\"], \"missing_must_have_skills\": [\"agentic ai\", \"analytical and problem-solving skills\", \"credit risk / risk analytics\", \"data engineering\", \"data solutions\", \"database knowledge\", \"developing scalable applications\", \"python programming\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"sql\"], \"missing_skills\": [\"agentic ai\", \"analytical and problem-solving skills\", \"credit risk / risk analytics\", \"data engineering\", \"data solutions\", \"database knowledge\", \"developing scalable applications\", \"python programming\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"sql\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 18.93, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 5.0, \"matching_employees\": [{\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}], \"matching_employee_count\": 4, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 75.71}, \"salary_fit\": {\"score\": 20.0, \"max_score\": 20, \"applicable\": true, \"salary_min_lpa\": 5.0, \"salary_max_lpa\": 21.0, \"fixed_salary_lpa\": null, \"matched_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"expected_salary_lpa\": 6.5}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"expected_salary_lpa\": 7.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"expected_salary_lpa\": 6.6}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"expected_salary_lpa\": 6.2}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"expected_salary_lpa\": 9.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"expected_salary_lpa\": 7.2}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"expected_salary_lpa\": 8.5}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"expected_salary_lpa\": 8.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"expected_salary_lpa\": 7.8}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"expected_salary_lpa\": 6.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"expected_salary_lpa\": 5.5}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"expected_salary_lpa\": 7.5}], \"matched_employee_count\": 14, \"employees_with_known_salary\": 14, \"total_bench_employees\": 14, \"match_percentage\": 100.0}}}",
+        "score_summary": "Overall score: 51.02/100. Technology Fit: 4.44/40.0 (11.1%), contributing 4.44/40 weighted points; Experience: 18.93/25.0 (75.72%), contributing 18.93/25 weighted points; Salary Fit: 20.0/20.0 (100.0%), contributing 20.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:30.758839",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Python Developer - Internship",
+        "company_name": "Sparkz Strategies LLP",
+        "location": "Bengaluru, Karnataka",
+        "source": "Internshala",
+        "source_url": "https://internshala.com/internship/detail/python-developer-internship-in-bangalore-at-sparkz-strategies-llp1795759942",
+        "hash_value": "b2e0783c9beeb047dc2105cca27eb41f48a5b71ae37b62a70737790c1227d765",
+        "description": "About the internship:\n\nSelected intern's day-to-day responsibilities include:\n\n\n\n1. Collect, clean and analyse historical and real-time market data using Python.\n\n2. Develop and run backtests for indicator-based and systematic trading strategies.\n\n3. Optimise strategy parameters and evaluate performance across different market conditions.\n\n4. Analyse profitability, win rate, drawdown, risk and consistency.\n\n5. Apply statistical methods, walk-forward testing and out-of-sample validation.\n\n6. Develop Python scripts and dashboards for live strategy monitoring and reporting.\n\n7. Document research findings, testing methodologies and performance results.\n\nWho can apply:\n\nOnly those candidates can apply who:\n\nare available for full time (in-office) internshipcan start the internship between 27th Nov'26 and 1st Jan'27are available for duration of 6 monthshave relevant skills and interests* Women wanting to start/restart their career can also apply.are Computer Science Engineering students\n\nStipend:\n\nINR₹ 2,000 - 5,000 /month\n\nDeadline:\n\n2026-12-27 23:59:59\n\nOther perks:\n\nCertificate, Letter of recommendation, 5 days a week\n\nSkills required:\n\nPython, Mathematics, Statistics, NumPy, Pandas, Matplotlib, Probability and Python Libraries\n\nOther Requirements:\n\n1. Good programming knowledge in Python.2. Familiarity with Pandas, NumPy and Matplotlib.3. Basic understanding of mathematics, statistics and probability.4. Strong analytical and problem-solving skills.5. Interest in stock markets, technical indicators and algorithmic trading.6. Willingness to learn and experiment.\n\nAbout Company:\n\nSparkz Strategies LLP is a Bengaluru-based fintech venture that develops and manages technology-driven, rules-based investment strategies by combining algorithmic and quantitative trading engines with a disciplined portfolio construction framework. The company aims to make professionally managed, multi-asset portfolios, previously accessible mainly to large institutions, available to Indian investors. It addresses the challenges of traditional discretionary and relationship-driven fund management, where investment decisions can lack transparency, consistency, and systematic risk controls and may be influenced by human bias. The company seeks to provide smaller investors and high-net-worth individuals (HNIs) with access to professionally managed, multi-strategy portfolios at reasonable fees, with transparent investment processes and fee structures that are better aligned with investor outcomes.",
+        "collected_at": "2026-12-04T17:27:20.009008",
+        "scraped_at": null,
+        "scraped_text": null,
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Mathematics",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Statistics",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "NumPy",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Pandas",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Matplotlib",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Probability",
+                "category": "must_have",
+                "openings": null
+            }
+        ],
+        "experience": "Fresher",
+        "salary": "₹2K–₹5K a month",
+        "employment_type": "Internship",
+        "posted_time": null,
+        "scrape_status": "Skipped",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "SerpAPI",
+        "salary_min_lpa": 0.024,
+        "salary_max_lpa": 0.06,
+        "total_openings": null,
+        "required_education": "Computer Science Engineering",
+        "min_experience_years": 0,
+        "industry": "Fintech",
+        "warnings": [
+            "max_experience_years is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 17.14,
+        "education_score": 0.0,
+        "experience_score": 25.0,
+        "salary_fit_score": 0.0,
+        "overall_score": 49.58,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 17.14, \"education\": 0.0, \"experience\": 25.0, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": true}, \"factor_weighted_scores\": {\"technology_fit\": 17.14, \"education\": 0, \"experience\": 25.0, \"salary_fit\": 0.0}, \"overall_score\": 49.58, \"scoring_summary\": {\"total_earned_points\": 42.14, \"applicable_weight\": 85, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\", \"salary_fit\"], \"unavailable_factors\": [\"education\"]}, \"score_summary\": \"Overall score: 49.58/100. Technology Fit: 17.14/40.0 (42.85%), contributing 17.14/40 weighted points; Experience: 25.0/25.0 (100.0%), contributing 25.0/25 weighted points; Salary Fit: 0.0/20.0 (0.0%), contributing 0.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement could not be identified. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 17.14, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 17.14, \"good_to_have_score\": 0, \"must_have_total\": 7, \"must_have_matched\": 3, \"good_to_have_total\": 0, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"numpy\", \"pandas\", \"python\"], \"missing_must_have_skills\": [\"mathematics\", \"matplotlib\", \"probability\", \"statistics\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [], \"matched_skills\": [\"numpy\", \"pandas\", \"python\"], \"missing_skills\": [\"mathematics\", \"matplotlib\", \"probability\", \"statistics\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"pandas\", \"python\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"numpy\", \"pandas\", \"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement could not be identified\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 25.0, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 0.0, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"experience_years\": 2.0}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"experience_years\": 4.0}], \"matching_employee_count\": 14, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 100.0}, \"salary_fit\": {\"score\": 0.0, \"max_score\": 20, \"applicable\": true, \"salary_min_lpa\": 0.024, \"salary_max_lpa\": 0.06, \"fixed_salary_lpa\": null, \"matched_employees\": [], \"matched_employee_count\": 0, \"employees_with_known_salary\": 14, \"total_bench_employees\": 14, \"match_percentage\": 0.0}}}",
+        "score_summary": "Overall score: 49.58/100. Technology Fit: 17.14/40.0 (42.85%), contributing 17.14/40 weighted points; Experience: 25.0/25.0 (100.0%), contributing 25.0/25 weighted points; Salary Fit: 0.0/20.0 (0.0%), contributing 0.0/20 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement could not be identified. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:30.665516",
+        "configuration_id": 1
+    },
+    {
+        "job_title": "Python Developer (Backend) | 3-6 years | Immediate Joiner",
+        "company_name": "Zcodia Technologies",
+        "location": "Bengaluru, Karnataka",
+        "source": "Shine",
+        "source_url": "https://www.shine.com/jobs/python-developer-backend-3-6-years-immediate-joiner/zcodia-technologies/20173713",
+        "hash_value": "b5d63b8dc26d2d384cf8b234a965cbd044825abfa63fc5cc4c357fb4eb70a068",
+        "description": "Zcodia Technologies is looking for skilled Python Backend Developers to join our team in Bangalore.\n\nThe location is CV Raman Nagar, Bangalore, and the work mode is Hybrid (3 Days Work from Office).\n\nDevelop REST APIs using frameworks such as Django, Flask, or FastAPI.\n\nUtilize strong hands-on experience in Python Backend Development.\n\nWork with SQL.\n\n3-6 years of experience in Python Backend Development.\n\nStrong hands-on experience in developing REST APIs.\n\nStrong hands-on experience with SQL.\n\nPreferred: Exposure to Financial Services or Capital Markets domain. .",
+        "collected_at": "2026-12-04T17:27:20.009325",
+        "scraped_at": "2026-12-04T17:27:22.800622",
+        "scraped_text": "Zcodia Technologies is looking for skilled Python Backend Developers to join our team in Bangalore.\n\nThe location is CV Raman Nagar, Bangalore, and the work mode is Hybrid (3 Days Work from Office).\n\nDevelop REST APIs using frameworks such as Django, Flask, or FastAPI.\n\nUtilize strong hands-on experience in Python Backend Development.\n\nWork with SQL.\n\n3-6 years of experience in Python Backend Development.\n\nStrong hands-on experience in developing REST APIs.\n\nStrong hands-on experience with SQL.\n\nPreferred: Exposure to Financial Services or Capital Markets domain. .",
+        "skills": [
+            {
+                "name": "Python",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Django",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Flask",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "FastAPI",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "REST APIs",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "SQL",
+                "category": "must_have",
+                "openings": null
+            },
+            {
+                "name": "Financial Services",
+                "category": "good_to_have",
+                "openings": null
+            },
+            {
+                "name": "Capital Markets",
+                "category": "good_to_have",
+                "openings": null
+            }
+        ],
+        "experience": "3-6 years",
+        "salary": null,
+        "employment_type": "Full-time",
+        "posted_time": null,
+        "scrape_status": "Success",
+        "scrape_error": null,
+        "pipeline_status": "Success",
+        "pipeline_error": null,
+        "selected_data_source": "Scraping",
+        "salary_min_lpa": null,
+        "salary_max_lpa": null,
+        "total_openings": null,
+        "required_education": null,
+        "min_experience_years": 3,
+        "industry": null,
+        "warnings": [
+            "salary is unavailable",
+            "salary_min_lpa is unavailable",
+            "salary_max_lpa is unavailable",
+            "required_education is unavailable",
+            "industry is unavailable",
+            "total_openings is unavailable"
+        ],
+        "technology_fit_score": 26.67,
+        "education_score": 0.0,
+        "experience_score": 24.4,
+        "salary_fit_score": 0.0,
+        "overall_score": 78.57,
+        "score_details": "{\"factor_scores\": {\"technology_fit\": 26.67, \"education\": 0.0, \"experience\": 24.4, \"salary_fit\": 0.0}, \"factor_max_scores\": {\"technology_fit\": 40.0, \"education\": 10.0, \"experience\": 25.0, \"salary_fit\": 20.0}, \"factor_applicability\": {\"technology_fit\": true, \"education\": false, \"experience\": true, \"salary_fit\": false}, \"factor_weighted_scores\": {\"technology_fit\": 26.67, \"education\": 0, \"experience\": 24.4, \"salary_fit\": 0}, \"overall_score\": 78.57, \"scoring_summary\": {\"total_earned_points\": 51.07, \"applicable_weight\": 65, \"maximum_possible_weight\": 100, \"applicable_factors\": [\"technology_fit\", \"experience\"], \"unavailable_factors\": [\"education\", \"salary_fit\"]}, \"score_summary\": \"Overall score: 78.57/100. Technology Fit: 26.67/40.0 (66.68%), contributing 26.67/40 weighted points; Experience: 24.4/25.0 (97.6%), contributing 24.4/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.\", \"score_details\": {\"technology_fit\": {\"score\": 26.67, \"max_score\": 40, \"applicable\": true, \"must_have_score\": 26.67, \"good_to_have_score\": 0.0, \"must_have_total\": 6, \"must_have_matched\": 5, \"good_to_have_total\": 2, \"good_to_have_matched\": 0, \"matched_must_have_skills\": [\"django\", \"fastapi\", \"flask\", \"python\", \"sql\"], \"missing_must_have_skills\": [\"rest apis\"], \"matched_good_to_have_skills\": [], \"missing_good_to_have_skills\": [\"capital markets\", \"financial services\"], \"matched_skills\": [\"django\", \"fastapi\", \"flask\", \"python\", \"sql\"], \"missing_skills\": [\"capital markets\", \"financial services\", \"rest apis\"], \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"matched_skills\": [\"fastapi\", \"python\", \"sql\"]}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"matched_skills\": [\"django\", \"fastapi\", \"python\"]}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"matched_skills\": [\"python\"]}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"matched_skills\": [\"python\", \"sql\"]}, {\"employee_id\": \"AIR014\", \"employee_name\": \"Pooja Nair\", \"matched_skills\": [\"sql\"]}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"matched_skills\": [\"fastapi\", \"flask\", \"python\"]}]}, \"education\": {\"score\": 0, \"max_score\": 10, \"applicable\": false, \"reason\": \"Job education requirement is unavailable\", \"matching_employees\": [], \"employees_with_known_education\": 0, \"total_bench_employees\": 14}, \"experience\": {\"score\": 24.4, \"max_score\": 25, \"applicable\": true, \"required_experience_years\": 3.0, \"matching_employees\": [{\"employee_id\": \"AIR001\", \"employee_name\": \"Ravi Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR002\", \"employee_name\": \"Priya Sharma\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR003\", \"employee_name\": \"Kiran Reddy\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR005\", \"employee_name\": \"Arjun Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR006\", \"employee_name\": \"Meena Patel\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR007\", \"employee_name\": \"Suresh Reddy\", \"experience_years\": 6.0}, {\"employee_id\": \"AIR008\", \"employee_name\": \"Anjali Verma\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR009\", \"employee_name\": \"Vikram Singh\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR010\", \"employee_name\": \"Neha Gupta\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR011\", \"employee_name\": \"Rahul Sharma\", \"experience_years\": 5.0}, {\"employee_id\": \"AIR012\", \"employee_name\": \"Divya Reddy\", \"experience_years\": 4.0}, {\"employee_id\": \"AIR013\", \"employee_name\": \"Manoj Kumar\", \"experience_years\": 3.0}, {\"employee_id\": \"AIR015\", \"employee_name\": \"Ajay Verma\", \"experience_years\": 4.0}], \"matching_employee_count\": 13, \"employees_with_known_experience\": 14, \"total_bench_employees\": 14, \"average_experience_match_percentage\": 97.62}, \"salary_fit\": {\"score\": 0, \"max_score\": 20, \"applicable\": false, \"reason\": \"Job salary information unavailable\", \"matched_employees\": [], \"employees_with_known_salary\": 0, \"total_bench_employees\": 14}}}",
+        "score_summary": "Overall score: 78.57/100. Technology Fit: 26.67/40.0 (66.68%), contributing 26.67/40 weighted points; Experience: 24.4/25.0 (97.6%), contributing 24.4/25 weighted points. The overall score is calculated using the weighted average of applicable factors. Excluded factors: Education: Job education requirement is unavailable; Salary Fit: Job salary information unavailable. These factors were not included in the calculation.",
+        "scored_at": "2026-12-04T17:27:32.246018",
+        "configuration_id": 1
+    }
+]

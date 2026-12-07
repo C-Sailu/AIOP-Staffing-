@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Extracted Jobs</title>
+</head>
+
+<body>
+
+    <h2>Download Extracted Jobs</h2>
+
+    <form id="downloadForm">
+
+        <label>Enter Configuration Number:</label>
+
+        <input
+            type="number"
+            id="configuration_id"
+            required
+            min="1"
+        >
+
+        <button type="submit">
+            Download Jobs
+        </button>
+
+    </form>
+
+    <script>
+
+        document.getElementById("downloadForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const configurationId =
+                document.getElementById("configuration_id").value;
+
+            window.location.href =
+                `/download/extracted/${configurationId}`;
+
+        });
+
+    </script>
+
+</body>
+</html>

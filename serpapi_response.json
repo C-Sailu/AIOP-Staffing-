@@ -1,0 +1,608 @@
+{
+    "search_metadata": {
+        "id": "6b16498f37ff8de158468e1d",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/yoeSbru8LOl1X2igLS0qAK02f3Z0t8ozKDDbBS3PGUE/6b16498f37ff8de158468e1d.json",
+        "markdown_endpoint": "https://serpapi.com/searches/yoeSbru8LOl1X2igLS0qAK02f3Z0t8ozKDDbBS3PGUE/6b16498f37ff8de158468e1d.md",
+        "created_at": "2026-12-07 05:52:15 UTC",
+        "processed_at": "2026-12-07 05:52:15 UTC",
+        "google_jobs_url": "https://www.google.com/search?q=java+developer&hl=en&gl=in&udm=8&uule=w+CAIQICIZQmVuZ2FsdXJ1LEthcm5hdGFrYSxJbmRpYQ",
+        "raw_html_file": "https://serpapi.com/searches/yoeSbru8LOl1X2igLS0qAK02f3Z0t8ozKDDbBS3PGUE/6b16498f37ff8de158468e1d.html",
+        "total_time_taken": 2.17
+    },
+    "search_parameters": {
+        "q": "java developer",
+        "engine": "google_jobs",
+        "location_requested": "bengaluru , India",
+        "location_used": "Bengaluru,Karnataka,India",
+        "google_domain": "google.com",
+        "hl": "en",
+        "gl": "in"
+    },
+    "filters": [
+        {
+            "name": "Remote",
+            "parameters": {
+                "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbyT2W-ZyUIdqv7s2sE-FvOfaA0dKyeNW0Zo4i_266LAr8etPYw05JvKx977_qDdyxNVzpmyDMWYF-VByfSYiBi34fsJliKCpooAOv5uEbe0S5ecQTj5mY9eh16RLInWi2NhmwiRyoff16t5_A0idWPcHXIg",
+                "q": "java developer remote"
+            },
+            "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbyT2W-ZyUIdqv7s2sE-FvOfaA0dKyeNW0Zo4i_266LAr8etPYw05JvKx977_qDdyxNVzpmyDMWYF-VByfSYiBi34fsJliKCpooAOv5uEbe0S5ecQTj5mY9eh16RLInWi2NhmwiRyoff16t5_A0idWPcHXIg&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQxKsJKAB6BAgZEAE&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbyT2W-ZyUIdqv7s2sE-FvOfaA0dKyeNW0Zo4i_266LAr8etPYw05JvKx977_qDdyxNVzpmyDMWYF-VByfSYiBi34fsJliKCpooAOv5uEbe0S5ecQTj5mY9eh16RLInWi2NhmwiRyoff16t5_A0idWPcHXIg"
+        },
+        {
+            "name": "Job type",
+            "options": [
+                {
+                    "name": "Full time",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J4O2j1B2vJhKl6-5wxrqF0t5xFiTfsXb9EA4wPBnzba7acC8TT3RRzpKJt8ghwUnCmYnY3CIhsm1IridFjQlcx5xipp8XmSrrMnfu-inFkTS-vmZpMsYzQXdiS8861PrQSoPCMsn9LOgMrqQ00TGNZRU4dOHJPXzpeG9tP_a0cZaX4E5zE-Sn4TgSJxHDJDsil5QQiVcGeOUAEYoBCklpTYhbBMfoVyFu-3PEleNz8zLbA0DD00rqbyFvr7J9Qm49OotvZY1fb7KblSyW7io2656sGsLw",
+                        "q": "java developer full time"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J4O2j1B2vJhKl6-5wxrqF0t5xFiTfsXb9EA4wPBnzba7acC8TT3RRzpKJt8ghwUnCmYnY3CIhsm1IridFjQlcx5xipp8XmSrrMnfu-inFkTS-vmZpMsYzQXdiS8861PrQSoPCMsn9LOgMrqQ00TGNZRU4dOHJPXzpeG9tP_a0cZaX4E5zE-Sn4TgSJxHDJDsil5QQiVcGeOUAEYoBCklpTYhbBMfoVyFu-3PEleNz8zLbA0DD00rqbyFvr7J9Qm49OotvZY1fb7KblSyW7io2656sGsLw&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAC",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J4O2j1B2vJhKl6-5wxrqF0t5xFiTfsXb9EA4wPBnzba7acC8TT3RRzpKJt8ghwUnCmYnY3CIhsm1IridFjQlcx5xipp8XmSrrMnfu-inFkTS-vmZpMsYzQXdiS8861PrQSoPCMsn9LOgMrqQ00TGNZRU4dOHJPXzpeG9tP_a0cZaX4E5zE-Sn4TgSJxHDJDsil5QQiVcGeOUAEYoBCklpTYhbBMfoVyFu-3PEleNz8zLbA0DD00rqbyFvr7J9Qm49OotvZY1fb7KblSyW7io2656sGsLw"
+                },
+                {
+                    "name": "Part time",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J49Dw1ww-h7G9xKdsS2bKnd5sgindN5AGsqO5mTTl0t1eRm1HmyCTMEhGcLPyoHOANYwFjSaf_95MLkOOCuVOSfeDbF1p8TJWZQErBHLzXMeYx9EWu3nU_wJBM8EA7rfJ6vSWlItisbf9OXJOLw25UB0ie0MZ5cV7HgucRC7M8Z0TRUbRt5h7k62pCS5faYForD_GPDUnkDAinnjHzNgvAU1dl-Qahfafa0SjcGVSAX7pNECSTQaw2gORdqeKSlV0H0EUob0sHQ22FiVw0BkkbXrN5y4Q",
+                        "q": "java developer part time"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J49Dw1ww-h7G9xKdsS2bKnd5sgindN5AGsqO5mTTl0t1eRm1HmyCTMEhGcLPyoHOANYwFjSaf_95MLkOOCuVOSfeDbF1p8TJWZQErBHLzXMeYx9EWu3nU_wJBM8EA7rfJ6vSWlItisbf9OXJOLw25UB0ie0MZ5cV7HgucRC7M8Z0TRUbRt5h7k62pCS5faYForD_GPDUnkDAinnjHzNgvAU1dl-Qahfafa0SjcGVSAX7pNECSTQaw2gORdqeKSlV0H0EUob0sHQ22FiVw0BkkbXrN5y4Q&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAD",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J49Dw1ww-h7G9xKdsS2bKnd5sgindN5AGsqO5mTTl0t1eRm1HmyCTMEhGcLPyoHOANYwFjSaf_95MLkOOCuVOSfeDbF1p8TJWZQErBHLzXMeYx9EWu3nU_wJBM8EA7rfJ6vSWlItisbf9OXJOLw25UB0ie0MZ5cV7HgucRC7M8Z0TRUbRt5h7k62pCS5faYForD_GPDUnkDAinnjHzNgvAU1dl-Qahfafa0SjcGVSAX7pNECSTQaw2gORdqeKSlV0H0EUob0sHQ22FiVw0BkkbXrN5y4Q"
+                },
+                {
+                    "name": "Contract",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-fKH8U2f11-SYjvrDdxDAny3m-6Lp5Qk5aWwQXlbOH_HDcfOaTslyQi-edDX3Uyld90RYwxYggDmDzL22pflkfRd7S5XnLb1gUuphqVvDxRa2Fzi4OgV9uh-zOWMwt7w1HySarN6gLRicK-Qns-hlGi1B2jceZyLvT7r4zuz5MZFtLNtOyQVgakV-1YejdjvWuND15l-tvu8dR66Fa9vAEHwzWRqP_C_VsctKTmTTaOsrdCsJwVt2bfuLnuB9xcNtCsCPwGp-BN0FPWzegVrgfXQvpFF",
+                        "q": "java developer contract"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-fKH8U2f11-SYjvrDdxDAny3m-6Lp5Qk5aWwQXlbOH_HDcfOaTslyQi-edDX3Uyld90RYwxYggDmDzL22pflkfRd7S5XnLb1gUuphqVvDxRa2Fzi4OgV9uh-zOWMwt7w1HySarN6gLRicK-Qns-hlGi1B2jceZyLvT7r4zuz5MZFtLNtOyQVgakV-1YejdjvWuND15l-tvu8dR66Fa9vAEHwzWRqP_C_VsctKTmTTaOsrdCsJwVt2bfuLnuB9xcNtCsCPwGp-BN0FPWzegVrgfXQvpFF&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAE",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-fKH8U2f11-SYjvrDdxDAny3m-6Lp5Qk5aWwQXlbOH_HDcfOaTslyQi-edDX3Uyld90RYwxYggDmDzL22pflkfRd7S5XnLb1gUuphqVvDxRa2Fzi4OgV9uh-zOWMwt7w1HySarN6gLRicK-Qns-hlGi1B2jceZyLvT7r4zuz5MZFtLNtOyQVgakV-1YejdjvWuND15l-tvu8dR66Fa9vAEHwzWRqP_C_VsctKTmTTaOsrdCsJwVt2bfuLnuB9xcNtCsCPwGp-BN0FPWzegVrgfXQvpFF"
+                },
+                {
+                    "name": "Internship",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-QQo885PYHDu3v5mVNN-sNXs8dAb_5gPgTq2w9vVGZFXS9jZiUdlIfIGYzsClfQicKPDMrOqFnDn816ig5qADmxqirecha1p64nYL4LlzJZpNjEhDf2kXKj0yOPrNwG7bIEmzRKG7lg3c8jOy7cORlLCo9PgiTv2t9S4ghI7DO-Tf2KEdrBxvzC_y8lxhJQFGBesu61IhTySk41q68QrQQxSWS9GSRcvAbURx9rKPBNDZ7mWxjw76yWaKl64_r117oMeNFpn8SFXPYqzMal8RUGRu9hQunIGlQXruMrm0OvU8kvcluA",
+                        "q": "java developer internship"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-QQo885PYHDu3v5mVNN-sNXs8dAb_5gPgTq2w9vVGZFXS9jZiUdlIfIGYzsClfQicKPDMrOqFnDn816ig5qADmxqirecha1p64nYL4LlzJZpNjEhDf2kXKj0yOPrNwG7bIEmzRKG7lg3c8jOy7cORlLCo9PgiTv2t9S4ghI7DO-Tf2KEdrBxvzC_y8lxhJQFGBesu61IhTySk41q68QrQQxSWS9GSRcvAbURx9rKPBNDZ7mWxjw76yWaKl64_r117oMeNFpn8SFXPYqzMal8RUGRu9hQunIGlQXruMrm0OvU8kvcluA&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAF",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-QQo885PYHDu3v5mVNN-sNXs8dAb_5gPgTq2w9vVGZFXS9jZiUdlIfIGYzsClfQicKPDMrOqFnDn816ig5qADmxqirecha1p64nYL4LlzJZpNjEhDf2kXKj0yOPrNwG7bIEmzRKG7lg3c8jOy7cORlLCo9PgiTv2t9S4ghI7DO-Tf2KEdrBxvzC_y8lxhJQFGBesu61IhTySk41q68QrQQxSWS9GSRcvAbURx9rKPBNDZ7mWxjw76yWaKl64_r117oMeNFpn8SFXPYqzMal8RUGRu9hQunIGlQXruMrm0OvU8kvcluA"
+                }
+            ]
+        },
+        {
+            "name": "Job type",
+            "options": [
+                {
+                    "name": "Full time",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J4O2j1B2vJhKl6-5wxrqF0t5xFiTfsXb9EA4wPBnzba7acC8TT3RRzpKJt8ghwUnCmYnY3CIhsm1IridFjQlcx5xipp8XmSrrMnfu-inFkTS-vmZpMsYzQXdiS8861PrQSoPCMsn9LOgMrqQ00TGNZRU4dOHJPXzpeG9tP_a0cZaX4E5zE-Sn4TgSJxHDJDsil5QQiVcGeOUAEYoBCklpTYhbBMfoVyFu-3PEleNz8zLbA0DD00rqbyFvr7J9Qm49OotvZY1fb7KblSyW7io2656sGsLw",
+                        "q": "java developer full time"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J4O2j1B2vJhKl6-5wxrqF0t5xFiTfsXb9EA4wPBnzba7acC8TT3RRzpKJt8ghwUnCmYnY3CIhsm1IridFjQlcx5xipp8XmSrrMnfu-inFkTS-vmZpMsYzQXdiS8861PrQSoPCMsn9LOgMrqQ00TGNZRU4dOHJPXzpeG9tP_a0cZaX4E5zE-Sn4TgSJxHDJDsil5QQiVcGeOUAEYoBCklpTYhbBMfoVyFu-3PEleNz8zLbA0DD00rqbyFvr7J9Qm49OotvZY1fb7KblSyW7io2656sGsLw&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAC",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J4O2j1B2vJhKl6-5wxrqF0t5xFiTfsXb9EA4wPBnzba7acC8TT3RRzpKJt8ghwUnCmYnY3CIhsm1IridFjQlcx5xipp8XmSrrMnfu-inFkTS-vmZpMsYzQXdiS8861PrQSoPCMsn9LOgMrqQ00TGNZRU4dOHJPXzpeG9tP_a0cZaX4E5zE-Sn4TgSJxHDJDsil5QQiVcGeOUAEYoBCklpTYhbBMfoVyFu-3PEleNz8zLbA0DD00rqbyFvr7J9Qm49OotvZY1fb7KblSyW7io2656sGsLw"
+                },
+                {
+                    "name": "Part time",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J49Dw1ww-h7G9xKdsS2bKnd5sgindN5AGsqO5mTTl0t1eRm1HmyCTMEhGcLPyoHOANYwFjSaf_95MLkOOCuVOSfeDbF1p8TJWZQErBHLzXMeYx9EWu3nU_wJBM8EA7rfJ6vSWlItisbf9OXJOLw25UB0ie0MZ5cV7HgucRC7M8Z0TRUbRt5h7k62pCS5faYForD_GPDUnkDAinnjHzNgvAU1dl-Qahfafa0SjcGVSAX7pNECSTQaw2gORdqeKSlV0H0EUob0sHQ22FiVw0BkkbXrN5y4Q",
+                        "q": "java developer part time"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J49Dw1ww-h7G9xKdsS2bKnd5sgindN5AGsqO5mTTl0t1eRm1HmyCTMEhGcLPyoHOANYwFjSaf_95MLkOOCuVOSfeDbF1p8TJWZQErBHLzXMeYx9EWu3nU_wJBM8EA7rfJ6vSWlItisbf9OXJOLw25UB0ie0MZ5cV7HgucRC7M8Z0TRUbRt5h7k62pCS5faYForD_GPDUnkDAinnjHzNgvAU1dl-Qahfafa0SjcGVSAX7pNECSTQaw2gORdqeKSlV0H0EUob0sHQ22FiVw0BkkbXrN5y4Q&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAD",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKft7OYtmIMIfbe0FA82j-J49Dw1ww-h7G9xKdsS2bKnd5sgindN5AGsqO5mTTl0t1eRm1HmyCTMEhGcLPyoHOANYwFjSaf_95MLkOOCuVOSfeDbF1p8TJWZQErBHLzXMeYx9EWu3nU_wJBM8EA7rfJ6vSWlItisbf9OXJOLw25UB0ie0MZ5cV7HgucRC7M8Z0TRUbRt5h7k62pCS5faYForD_GPDUnkDAinnjHzNgvAU1dl-Qahfafa0SjcGVSAX7pNECSTQaw2gORdqeKSlV0H0EUob0sHQ22FiVw0BkkbXrN5y4Q"
+                },
+                {
+                    "name": "Contract",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-fKH8U2f11-SYjvrDdxDAny3m-6Lp5Qk5aWwQXlbOH_HDcfOaTslyQi-edDX3Uyld90RYwxYggDmDzL22pflkfRd7S5XnLb1gUuphqVvDxRa2Fzi4OgV9uh-zOWMwt7w1HySarN6gLRicK-Qns-hlGi1B2jceZyLvT7r4zuz5MZFtLNtOyQVgakV-1YejdjvWuND15l-tvu8dR66Fa9vAEHwzWRqP_C_VsctKTmTTaOsrdCsJwVt2bfuLnuB9xcNtCsCPwGp-BN0FPWzegVrgfXQvpFF",
+                        "q": "java developer contract"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-fKH8U2f11-SYjvrDdxDAny3m-6Lp5Qk5aWwQXlbOH_HDcfOaTslyQi-edDX3Uyld90RYwxYggDmDzL22pflkfRd7S5XnLb1gUuphqVvDxRa2Fzi4OgV9uh-zOWMwt7w1HySarN6gLRicK-Qns-hlGi1B2jceZyLvT7r4zuz5MZFtLNtOyQVgakV-1YejdjvWuND15l-tvu8dR66Fa9vAEHwzWRqP_C_VsctKTmTTaOsrdCsJwVt2bfuLnuB9xcNtCsCPwGp-BN0FPWzegVrgfXQvpFF&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAE",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-fKH8U2f11-SYjvrDdxDAny3m-6Lp5Qk5aWwQXlbOH_HDcfOaTslyQi-edDX3Uyld90RYwxYggDmDzL22pflkfRd7S5XnLb1gUuphqVvDxRa2Fzi4OgV9uh-zOWMwt7w1HySarN6gLRicK-Qns-hlGi1B2jceZyLvT7r4zuz5MZFtLNtOyQVgakV-1YejdjvWuND15l-tvu8dR66Fa9vAEHwzWRqP_C_VsctKTmTTaOsrdCsJwVt2bfuLnuB9xcNtCsCPwGp-BN0FPWzegVrgfXQvpFF"
+                },
+                {
+                    "name": "Internship",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-QQo885PYHDu3v5mVNN-sNXs8dAb_5gPgTq2w9vVGZFXS9jZiUdlIfIGYzsClfQicKPDMrOqFnDn816ig5qADmxqirecha1p64nYL4LlzJZpNjEhDf2kXKj0yOPrNwG7bIEmzRKG7lg3c8jOy7cORlLCo9PgiTv2t9S4ghI7DO-Tf2KEdrBxvzC_y8lxhJQFGBesu61IhTySk41q68QrQQxSWS9GSRcvAbURx9rKPBNDZ7mWxjw76yWaKl64_r117oMeNFpn8SFXPYqzMal8RUGRu9hQunIGlQXruMrm0OvU8kvcluA",
+                        "q": "java developer internship"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-QQo885PYHDu3v5mVNN-sNXs8dAb_5gPgTq2w9vVGZFXS9jZiUdlIfIGYzsClfQicKPDMrOqFnDn816ig5qADmxqirecha1p64nYL4LlzJZpNjEhDf2kXKj0yOPrNwG7bIEmzRKG7lg3c8jOy7cORlLCo9PgiTv2t9S4ghI7DO-Tf2KEdrBxvzC_y8lxhJQFGBesu61IhTySk41q68QrQQxSWS9GSRcvAbURx9rKPBNDZ7mWxjw76yWaKl64_r117oMeNFpn8SFXPYqzMal8RUGRu9hQunIGlQXruMrm0OvU8kvcluA&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGhAF",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-QQo885PYHDu3v5mVNN-sNXs8dAb_5gPgTq2w9vVGZFXS9jZiUdlIfIGYzsClfQicKPDMrOqFnDn816ig5qADmxqirecha1p64nYL4LlzJZpNjEhDf2kXKj0yOPrNwG7bIEmzRKG7lg3c8jOy7cORlLCo9PgiTv2t9S4ghI7DO-Tf2KEdrBxvzC_y8lxhJQFGBesu61IhTySk41q68QrQQxSWS9GSRcvAbURx9rKPBNDZ7mWxjw76yWaKl64_r117oMeNFpn8SFXPYqzMal8RUGRu9hQunIGlQXruMrm0OvU8kvcluA"
+                }
+            ]
+        },
+        {
+            "name": "Date posted",
+            "options": [
+                {
+                    "name": "Yesterday",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C3lcpiLrLFmAnQs05iLYKUc2kQhtWb2S2XCt_DCxQ72rqiS0Jvh6RVpJjLN2NQg0V80xOGZjRe8HvERmAMAHjbKBnmkHmvmebe4jnYeIwzXLojM9tnjJJq7fl7MlopOUgTFf6ZBCy_UeYnW3Jrr2_YxHTKKQXeAxYBLckPayy85OiiYXOWOVnV9a2uLMwggrumVUW3mChv2iTsBFuGiYo0CZk2OvD0DvWzI87mumML02L8AIcURerOaLSA8k0l8Kluswd6PA-bmvly7U9F3bp7ECrRytxqkKwOObNFQPMUPFjTc6kunC8JTAK8pjClDHol0t5I0",
+                        "q": "java developer since yesterday"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C3lcpiLrLFmAnQs05iLYKUc2kQhtWb2S2XCt_DCxQ72rqiS0Jvh6RVpJjLN2NQg0V80xOGZjRe8HvERmAMAHjbKBnmkHmvmebe4jnYeIwzXLojM9tnjJJq7fl7MlopOUgTFf6ZBCy_UeYnW3Jrr2_YxHTKKQXeAxYBLckPayy85OiiYXOWOVnV9a2uLMwggrumVUW3mChv2iTsBFuGiYo0CZk2OvD0DvWzI87mumML02L8AIcURerOaLSA8k0l8Kluswd6PA-bmvly7U9F3bp7ECrRytxqkKwOObNFQPMUPFjTc6kunC8JTAK8pjClDHol0t5I0&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAC",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C3lcpiLrLFmAnQs05iLYKUc2kQhtWb2S2XCt_DCxQ72rqiS0Jvh6RVpJjLN2NQg0V80xOGZjRe8HvERmAMAHjbKBnmkHmvmebe4jnYeIwzXLojM9tnjJJq7fl7MlopOUgTFf6ZBCy_UeYnW3Jrr2_YxHTKKQXeAxYBLckPayy85OiiYXOWOVnV9a2uLMwggrumVUW3mChv2iTsBFuGiYo0CZk2OvD0DvWzI87mumML02L8AIcURerOaLSA8k0l8Kluswd6PA-bmvly7U9F3bp7ECrRytxqkKwOObNFQPMUPFjTc6kunC8JTAK8pjClDHol0t5I0"
+                },
+                {
+                    "name": "Last 3 days",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84fYbzRIvUa-gjVe27I_fXbqzg5QfRgwabu8_qE1VjOZoyTee7REpeeVCEgLwxX6rTBW_Js-JsLV6s16e5HZQgyNeXzYoOEmmzFVQlGDg7ibwPPfsr2BsS-S8sCpbiuk1Go86ci0qxjdkiquHcxbD1DKWO5_YIaO3LvYs5LOFntOs6_UchAHvaGcMyRZepW8qs4fYTFLmf-kAGMmuRXlYTIZSmL_f-p8WwHX6AzWC_xUF_3DTaV2WsXtbkuY79FZW9B84Ixfj4UUTq6cAzrExIDZIOb5cEbvCM2y97TxUeM1c4bPWx7MbowWpN6iBUSPna8nCXCY",
+                        "q": "java developer in the last 3 days"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84fYbzRIvUa-gjVe27I_fXbqzg5QfRgwabu8_qE1VjOZoyTee7REpeeVCEgLwxX6rTBW_Js-JsLV6s16e5HZQgyNeXzYoOEmmzFVQlGDg7ibwPPfsr2BsS-S8sCpbiuk1Go86ci0qxjdkiquHcxbD1DKWO5_YIaO3LvYs5LOFntOs6_UchAHvaGcMyRZepW8qs4fYTFLmf-kAGMmuRXlYTIZSmL_f-p8WwHX6AzWC_xUF_3DTaV2WsXtbkuY79FZW9B84Ixfj4UUTq6cAzrExIDZIOb5cEbvCM2y97TxUeM1c4bPWx7MbowWpN6iBUSPna8nCXCY&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAD",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84fYbzRIvUa-gjVe27I_fXbqzg5QfRgwabu8_qE1VjOZoyTee7REpeeVCEgLwxX6rTBW_Js-JsLV6s16e5HZQgyNeXzYoOEmmzFVQlGDg7ibwPPfsr2BsS-S8sCpbiuk1Go86ci0qxjdkiquHcxbD1DKWO5_YIaO3LvYs5LOFntOs6_UchAHvaGcMyRZepW8qs4fYTFLmf-kAGMmuRXlYTIZSmL_f-p8WwHX6AzWC_xUF_3DTaV2WsXtbkuY79FZW9B84Ixfj4UUTq6cAzrExIDZIOb5cEbvCM2y97TxUeM1c4bPWx7MbowWpN6iBUSPna8nCXCY"
+                },
+                {
+                    "name": "Last week",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rDfca65oz5ezbAJcnDNT9p566HVcEqf-2MtAbTwZM7kgCCp44r3M4B7YWuWcnJbTvQ0obZ2QWtCJypc2XmuIrTqC_dOKMNxlo-dJ35Wuss28Wv13agn2TdAPnFiOpd52FH66-LUy61yXCoCcUXxsHy_Qh66rYMGmEpPoaXbzeZNqZ3BjCMGYtt7rsFhTAS2DVKNeBp-BNysqZVKo1Ze8Y45iE9IZyC7LUwRjadtNVSdlMaRHiGVbHzLjRAj33DVC9opySW3M5_vr0OYG2PN1ptQwDqKLABGERzT2QKcx1mmjG9EXCLmBBzPHl5eoGJEsMtJu2JM",
+                        "q": "java developer in the last week"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rDfca65oz5ezbAJcnDNT9p566HVcEqf-2MtAbTwZM7kgCCp44r3M4B7YWuWcnJbTvQ0obZ2QWtCJypc2XmuIrTqC_dOKMNxlo-dJ35Wuss28Wv13agn2TdAPnFiOpd52FH66-LUy61yXCoCcUXxsHy_Qh66rYMGmEpPoaXbzeZNqZ3BjCMGYtt7rsFhTAS2DVKNeBp-BNysqZVKo1Ze8Y45iE9IZyC7LUwRjadtNVSdlMaRHiGVbHzLjRAj33DVC9opySW3M5_vr0OYG2PN1ptQwDqKLABGERzT2QKcx1mmjG9EXCLmBBzPHl5eoGJEsMtJu2JM&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAE",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rDfca65oz5ezbAJcnDNT9p566HVcEqf-2MtAbTwZM7kgCCp44r3M4B7YWuWcnJbTvQ0obZ2QWtCJypc2XmuIrTqC_dOKMNxlo-dJ35Wuss28Wv13agn2TdAPnFiOpd52FH66-LUy61yXCoCcUXxsHy_Qh66rYMGmEpPoaXbzeZNqZ3BjCMGYtt7rsFhTAS2DVKNeBp-BNysqZVKo1Ze8Y45iE9IZyC7LUwRjadtNVSdlMaRHiGVbHzLjRAj33DVC9opySW3M5_vr0OYG2PN1ptQwDqKLABGERzT2QKcx1mmjG9EXCLmBBzPHl5eoGJEsMtJu2JM"
+                },
+                {
+                    "name": "Last month",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-g6k3EavuU9PX_5yMsZTpFp4Fy3K_CHbaptN6daHSOOm__aUHlhs9kthWyMIgg5hip9n_uPg0rDRbiRBZSjghWf0hsUqnfIiD9Wud139m7fDv0UfVA_tuw8QHTXtbpZxt4ZD4pgP8aIQ9XNfY5h17BC8CI4ztC-sNx8FwjYjF9FpRLoUePJn5uSIZGBI1Xo0XDL06Rg5kbUwTwDAO8K7N0oE23E3cRwcg9mm1tgQDaVVtPdVgYlJhImZkE8UkuEpnyV1hmp3PVu8vGhOKeRjn7Zen57_dyprzNJMFHdNCiifumbdGrfwxWWnlZ2QgQRRK08Dzijo",
+                        "q": "java developer in the last month"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-g6k3EavuU9PX_5yMsZTpFp4Fy3K_CHbaptN6daHSOOm__aUHlhs9kthWyMIgg5hip9n_uPg0rDRbiRBZSjghWf0hsUqnfIiD9Wud139m7fDv0UfVA_tuw8QHTXtbpZxt4ZD4pgP8aIQ9XNfY5h17BC8CI4ztC-sNx8FwjYjF9FpRLoUePJn5uSIZGBI1Xo0XDL06Rg5kbUwTwDAO8K7N0oE23E3cRwcg9mm1tgQDaVVtPdVgYlJhImZkE8UkuEpnyV1hmp3PVu8vGhOKeRjn7Zen57_dyprzNJMFHdNCiifumbdGrfwxWWnlZ2QgQRRK08Dzijo&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAF",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-g6k3EavuU9PX_5yMsZTpFp4Fy3K_CHbaptN6daHSOOm__aUHlhs9kthWyMIgg5hip9n_uPg0rDRbiRBZSjghWf0hsUqnfIiD9Wud139m7fDv0UfVA_tuw8QHTXtbpZxt4ZD4pgP8aIQ9XNfY5h17BC8CI4ztC-sNx8FwjYjF9FpRLoUePJn5uSIZGBI1Xo0XDL06Rg5kbUwTwDAO8K7N0oE23E3cRwcg9mm1tgQDaVVtPdVgYlJhImZkE8UkuEpnyV1hmp3PVu8vGhOKeRjn7Zen57_dyprzNJMFHdNCiifumbdGrfwxWWnlZ2QgQRRK08Dzijo"
+                }
+            ]
+        },
+        {
+            "name": "Date posted",
+            "options": [
+                {
+                    "name": "Yesterday",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C3lcpiLrLFmAnQs05iLYKUc2kQhtWb2S2XCt_DCxQ72rqiS0Jvh6RVpJjLN2NQg0V80xOGZjRe8HvERmAMAHjbKBnmkHmvmebe4jnYeIwzXLojM9tnjJJq7fl7MlopOUgTFf6ZBCy_UeYnW3Jrr2_YxHTKKQXeAxYBLckPayy85OiiYXOWOVnV9a2uLMwggrumVUW3mChv2iTsBFuGiYo0CZk2OvD0DvWzI87mumML02L8AIcURerOaLSA8k0l8Kluswd6PA-bmvly7U9F3bp7ECrRytxqkKwOObNFQPMUPFjTc6kunC8JTAK8pjClDHol0t5I0",
+                        "q": "java developer since yesterday"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C3lcpiLrLFmAnQs05iLYKUc2kQhtWb2S2XCt_DCxQ72rqiS0Jvh6RVpJjLN2NQg0V80xOGZjRe8HvERmAMAHjbKBnmkHmvmebe4jnYeIwzXLojM9tnjJJq7fl7MlopOUgTFf6ZBCy_UeYnW3Jrr2_YxHTKKQXeAxYBLckPayy85OiiYXOWOVnV9a2uLMwggrumVUW3mChv2iTsBFuGiYo0CZk2OvD0DvWzI87mumML02L8AIcURerOaLSA8k0l8Kluswd6PA-bmvly7U9F3bp7ECrRytxqkKwOObNFQPMUPFjTc6kunC8JTAK8pjClDHol0t5I0&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAC",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C3lcpiLrLFmAnQs05iLYKUc2kQhtWb2S2XCt_DCxQ72rqiS0Jvh6RVpJjLN2NQg0V80xOGZjRe8HvERmAMAHjbKBnmkHmvmebe4jnYeIwzXLojM9tnjJJq7fl7MlopOUgTFf6ZBCy_UeYnW3Jrr2_YxHTKKQXeAxYBLckPayy85OiiYXOWOVnV9a2uLMwggrumVUW3mChv2iTsBFuGiYo0CZk2OvD0DvWzI87mumML02L8AIcURerOaLSA8k0l8Kluswd6PA-bmvly7U9F3bp7ECrRytxqkKwOObNFQPMUPFjTc6kunC8JTAK8pjClDHol0t5I0"
+                },
+                {
+                    "name": "Last 3 days",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84fYbzRIvUa-gjVe27I_fXbqzg5QfRgwabu8_qE1VjOZoyTee7REpeeVCEgLwxX6rTBW_Js-JsLV6s16e5HZQgyNeXzYoOEmmzFVQlGDg7ibwPPfsr2BsS-S8sCpbiuk1Go86ci0qxjdkiquHcxbD1DKWO5_YIaO3LvYs5LOFntOs6_UchAHvaGcMyRZepW8qs4fYTFLmf-kAGMmuRXlYTIZSmL_f-p8WwHX6AzWC_xUF_3DTaV2WsXtbkuY79FZW9B84Ixfj4UUTq6cAzrExIDZIOb5cEbvCM2y97TxUeM1c4bPWx7MbowWpN6iBUSPna8nCXCY",
+                        "q": "java developer in the last 3 days"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84fYbzRIvUa-gjVe27I_fXbqzg5QfRgwabu8_qE1VjOZoyTee7REpeeVCEgLwxX6rTBW_Js-JsLV6s16e5HZQgyNeXzYoOEmmzFVQlGDg7ibwPPfsr2BsS-S8sCpbiuk1Go86ci0qxjdkiquHcxbD1DKWO5_YIaO3LvYs5LOFntOs6_UchAHvaGcMyRZepW8qs4fYTFLmf-kAGMmuRXlYTIZSmL_f-p8WwHX6AzWC_xUF_3DTaV2WsXtbkuY79FZW9B84Ixfj4UUTq6cAzrExIDZIOb5cEbvCM2y97TxUeM1c4bPWx7MbowWpN6iBUSPna8nCXCY&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAD",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84fYbzRIvUa-gjVe27I_fXbqzg5QfRgwabu8_qE1VjOZoyTee7REpeeVCEgLwxX6rTBW_Js-JsLV6s16e5HZQgyNeXzYoOEmmzFVQlGDg7ibwPPfsr2BsS-S8sCpbiuk1Go86ci0qxjdkiquHcxbD1DKWO5_YIaO3LvYs5LOFntOs6_UchAHvaGcMyRZepW8qs4fYTFLmf-kAGMmuRXlYTIZSmL_f-p8WwHX6AzWC_xUF_3DTaV2WsXtbkuY79FZW9B84Ixfj4UUTq6cAzrExIDZIOb5cEbvCM2y97TxUeM1c4bPWx7MbowWpN6iBUSPna8nCXCY"
+                },
+                {
+                    "name": "Last week",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rDfca65oz5ezbAJcnDNT9p566HVcEqf-2MtAbTwZM7kgCCp44r3M4B7YWuWcnJbTvQ0obZ2QWtCJypc2XmuIrTqC_dOKMNxlo-dJ35Wuss28Wv13agn2TdAPnFiOpd52FH66-LUy61yXCoCcUXxsHy_Qh66rYMGmEpPoaXbzeZNqZ3BjCMGYtt7rsFhTAS2DVKNeBp-BNysqZVKo1Ze8Y45iE9IZyC7LUwRjadtNVSdlMaRHiGVbHzLjRAj33DVC9opySW3M5_vr0OYG2PN1ptQwDqKLABGERzT2QKcx1mmjG9EXCLmBBzPHl5eoGJEsMtJu2JM",
+                        "q": "java developer in the last week"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rDfca65oz5ezbAJcnDNT9p566HVcEqf-2MtAbTwZM7kgCCp44r3M4B7YWuWcnJbTvQ0obZ2QWtCJypc2XmuIrTqC_dOKMNxlo-dJ35Wuss28Wv13agn2TdAPnFiOpd52FH66-LUy61yXCoCcUXxsHy_Qh66rYMGmEpPoaXbzeZNqZ3BjCMGYtt7rsFhTAS2DVKNeBp-BNysqZVKo1Ze8Y45iE9IZyC7LUwRjadtNVSdlMaRHiGVbHzLjRAj33DVC9opySW3M5_vr0OYG2PN1ptQwDqKLABGERzT2QKcx1mmjG9EXCLmBBzPHl5eoGJEsMtJu2JM&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAE",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rDfca65oz5ezbAJcnDNT9p566HVcEqf-2MtAbTwZM7kgCCp44r3M4B7YWuWcnJbTvQ0obZ2QWtCJypc2XmuIrTqC_dOKMNxlo-dJ35Wuss28Wv13agn2TdAPnFiOpd52FH66-LUy61yXCoCcUXxsHy_Qh66rYMGmEpPoaXbzeZNqZ3BjCMGYtt7rsFhTAS2DVKNeBp-BNysqZVKo1Ze8Y45iE9IZyC7LUwRjadtNVSdlMaRHiGVbHzLjRAj33DVC9opySW3M5_vr0OYG2PN1ptQwDqKLABGERzT2QKcx1mmjG9EXCLmBBzPHl5eoGJEsMtJu2JM"
+                },
+                {
+                    "name": "Last month",
+                    "parameters": {
+                        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-g6k3EavuU9PX_5yMsZTpFp4Fy3K_CHbaptN6daHSOOm__aUHlhs9kthWyMIgg5hip9n_uPg0rDRbiRBZSjghWf0hsUqnfIiD9Wud139m7fDv0UfVA_tuw8QHTXtbpZxt4ZD4pgP8aIQ9XNfY5h17BC8CI4ztC-sNx8FwjYjF9FpRLoUePJn5uSIZGBI1Xo0XDL06Rg5kbUwTwDAO8K7N0oE23E3cRwcg9mm1tgQDaVVtPdVgYlJhImZkE8UkuEpnyV1hmp3PVu8vGhOKeRjn7Zen57_dyprzNJMFHdNCiifumbdGrfwxWWnlZ2QgQRRK08Dzijo",
+                        "q": "java developer in the last month"
+                    },
+                    "link": "https://www.google.com/search?sca_esv=010e10ccd03b4a9b&hl=en&gl=in&sxsrf=AKL5yDja3QCCzT2N1ej5wqjP-2K81enjJQ:1796622736876&q=java+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-g6k3EavuU9PX_5yMsZTpFp4Fy3K_CHbaptN6daHSOOm__aUHlhs9kthWyMIgg5hip9n_uPg0rDRbiRBZSjghWf0hsUqnfIiD9Wud139m7fDv0UfVA_tuw8QHTXtbpZxt4ZD4pgP8aIQ9XNfY5h17BC8CI4ztC-sNx8FwjYjF9FpRLoUePJn5uSIZGBI1Xo0XDL06Rg5kbUwTwDAO8K7N0oE23E3cRwcg9mm1tgQDaVVtPdVgYlJhImZkE8UkuEpnyV1hmp3PVu8vGhOKeRjn7Zen57_dyprzNJMFHdNCiifumbdGrfwxWWnlZ2QgQRRK08Dzijo&udm=8&sa=X&ved=2ahUKEwj1iJugzcCYAxWFMTQIHbO2HYkQkbEKegQIGxAF",
+                    "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&q=java+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-g6k3EavuU9PX_5yMsZTpFp4Fy3K_CHbaptN6daHSOOm__aUHlhs9kthWyMIgg5hip9n_uPg0rDRbiRBZSjghWf0hsUqnfIiD9Wud139m7fDv0UfVA_tuw8QHTXtbpZxt4ZD4pgP8aIQ9XNfY5h17BC8CI4ztC-sNx8FwjYjF9FpRLoUePJn5uSIZGBI1Xo0XDL06Rg5kbUwTwDAO8K7N0oE23E3cRwcg9mm1tgQDaVVtPdVgYlJhImZkE8UkuEpnyV1hmp3PVu8vGhOKeRjn7Zen57_dyprzNJMFHdNCiifumbdGrfwxWWnlZ2QgQRRK08Dzijo"
+                }
+            ]
+        }
+    ],
+    "jobs_results": [
+        {
+            "title": "Java FullStack - Sr. Consultant | Lead_Bengaluru - Employment | Immediate",
+            "company_name": "10XTD",
+            "location": "Bengaluru, Karnataka",
+            "via": "LinkedIn",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=DpMDC0izcqo3kmW3AAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_z2OPQrCQBCFsc0RBGFq0SQKNtr5iz-dFnZhkgxJzO5O2J1IBAvv4IU8iycxWti85n3v43mvjhfv8IqwrpU6CiYlDOFofViwcbUSNAJ3OBCm0ZxMhqq2dUusdKX4punXbrWmtEAheD-ecOEYHKFNcmADG-ZMUXeWi1RuGgTOKT9zglIkfsI6YEMxN0E7ct-IXI6WKtXKovEkbPzKZP3eKDyfllAY-F8YwB6tQcESP5bWgwnDAAAA&shmds=v1_Ac3VAowCGbMTZMIC_On6WLThXNgCplGUXOYS-au9XiIa-_DWjQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=DpMDC0izcqo3kmW3AAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAYFBMVEX___8AAACqqqr7-_uvr6_o6OikpKRcXFxtbW3Dw8OQkJDZ2dlSUlK5ublxcXE5OTmHh4f19fV8fHxLS0uamprMzMxDQ0MzMzMNDQ0lJSUeHh7u7u7h4eHS0tJhYWE-Pj6to2EGAAABFklEQVRIie2R7XqDIAyFTwDBD6xodeuGuvu_y4WUdtandzDOnwSSNyQBKCoqKvoH0tO0JLvOod2Ayio7Ap1Vit277NiJbfQRrIkUG0NJAfggmgD2VUMPVTY7yxPrPB8NEIk-N_Y7VDnxigOoiG5f4mWul3sjjsFGNAMJ-k4pOsaOozHGdHfByM20GTR0mQWcUxsxhaVZqcBKz6fBGKyl-jWD65qGY7Al2jAS7XwpLeo34MLz_C1HvbzIYcgw7RuQKw5nkLvoscpaA4c5fz2BF4nUZ5AzvJ6IGqR9VCHXPoBD2F_-I4OYZL-DNBqg83oO4OOfn-q9b5K1P7chjDDeOU5tvPORv_d-4iTn3B4O7xUVFRUVnfUL7CkKtz7vIkIAAAAASUVORK5CYII.png",
+            "extensions": [
+                "2 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "2 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://in.linkedin.com/jobs/view/java-fullstack-sr-consultant-lead-bengaluru-employment-immediate-at-10xtd-4498880797",
+            "job_title": "Java FullStack - Sr. Consultant | Lead_Bengaluru - Employment | Immediate",
+            "description": "Opportunity for JAVA Full Stack (Sr. Consultant, Lead)\n\nEmployment | Immediate\n\n\n\n\nAbout the Role\n\nWe are seeking a highly skilled and motivated Senior Software Engineer / Lead Software Engineer to join our Credit Risk Technology team. The ideal candidate will play a key role in modernizing and enhancing the Credit Risk technology stack, building scalable and secure applications, and driving engineering excellence through modern software development practices.\n\nThis role requires strong expertise in backend development, data engineering, cloud technologies, system design, and software architecture, along with the ability to solve complex technical challenges in a large enterprise environment.\n\n\n\n\nKey Responsibilities\n\nParticipate in the modernization and upgrade of Credit Risk technology platforms using industry best practices.Design, develop, test, and maintain high-quality software solutions with a focus on scalability, performance, and reliability.Troubleshoot complex technical issues and propose innovative solutions beyond conventional approaches.Develop secure, efficient, and production-ready applications while adhering to coding standards and architectural guidelines.Create and maintain architecture and design artifacts for complex systems and ensure implementation aligns with design principles.Analyze large and diverse datasets to generate insights, visualizations, and reports that support continuous application improvement.Identify hidden trends, performance bottlenecks, and architectural weaknesses, and recommend improvements.Collaborate with cross-functional teams including Product Owners, Architects, Data Engineers, and DevOps teams.Contribute to software engineering communities of practice and evaluate emerging technologies.Leverage enterprise AI-assisted development tools to improve productivity, code quality, testing, troubleshooting, and documentation while ensuring secure and responsible usage.\n\n\nRequired Skills & Qualifications\n\nExperience\n\n6+ years of hands-on experience in software engineering, application development, and large-scale enterprise systems.Strong experience in system design, software architecture, development, testing, deployment, and operational support.\n\n\nTechnical Skills\n\nProficiency in Java.SQL and relational databasesOracle, PostgreSQL, SQL ServerElasticSearchApache KafkaApache SparkExperience with distributed, event-driven, and high-performance systems.Hands-on experience in debugging, code optimization, and production support in enterprise environments.Working knowledge of: AWS Cloud Services, Databricks, CI/CD pipelines and DevOps practices\n\n\nSoftware Engineering Knowledge\n\nStrong understanding of Software Development Life Cycle (SDLC).Experience with software design patterns, code reviews, automated testing, and engineering best practices.Familiarity with secure coding principles and operational stability requirements.\n\n\nAI-Assisted Development\n\nHands-on experience using enterprise-approved AI coding assistants for:Code generation and refactoringUnit test creationTroubleshootingTechnical documentationAbility to validate AI-generated outputs for correctness, performance, security, and maintainability.Understanding of responsible AI usage, data security, and compliance considerations.\n\n\nPreferred Qualifications\n\nAWS Cloud Services DatabricksSnowflakePrior exposure to Credit Risk, Risk Management, or Financial Services domains is a plus.Experience working in Agile/Scrum environments.\n\n\nKey Competencies\n\nStrong analytical and problem-solving capabilities.Excellent communication and stakeholder management skills.Ability to drive technical discussions and influence architecture decisions.Ownership mindset with a focus on delivering high-quality solutions.Passion for continuous learning and adoption of emerging technologies.\n\n\nScreening Criteria\n\n6 years + experience in JAVA Full Stack Proficiency in Java.Proficiency in SQL and relational databasesProficiency in Oracle, PostgreSQL, SQL ServerProficiency in ElasticSearchProficiency in Apache KafkaProficiency in Apache SparkExperience with distributed, event-driven, and high-performance systems.Hands-on experience in debugging, code optimization, and production support in enterprise environments.Working knowledge of: AWS Cloud Services, Databricks, CI/CD pipelines and DevOps practicesAvailable to work from office in Bengaluru Available to join within 45 days",
+            "apply_options": [
+                {
+                    "title": "LinkedIn",
+                    "link": "https://in.linkedin.com/jobs/view/java-fullstack-sr-consultant-lead-bengaluru-employment-immediate-at-10xtd-4498880797?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Jobrapido.com",
+                    "link": "https://in.jobrapido.com/jobpreview/3164712241853366272?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Frontrunner Jobs",
+                    "link": "https://jobsfrontrunner.com/jobs/10xtd-java-fullstack-sr-consultant-lead-bengaluru-employment-immediate-1hxn6?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Kit Job",
+                    "link": "https://www.kitjob.in/job/358064811/java-fullstack-sr-consultant-lead-bengaluru-employment-immediate?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIEZ1bGxTdGFjayAtIFNyLiBDb25zdWx0YW50IHwgTGVhZF9CZW5nYWx1cnUgLSBFbXBsb3ltZW50IHwgSW1tZWRpYXRlIiwiY29tcGFueV9uYW1lIjoiMTBYVEQiLCJodGlkb2NpZCI6IkRwTURDMGl6Y3FvM2ttVzNBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0laUW1WdVoyRnNkWEoxTEV0aGNtNWhkR0ZyWVN4SmJtUnBZUSIsImdsIjoiaW4iLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWW1GQmNWOTFlbmxVZGxZMFNqWlNRVmxhVkhWdk9XSk5OWFZTVFhCWlJYYzRNSEJuU1RsemVrMXRSMFZDVlVKR2IxOVBUVzU1U1c1dGNqQk5WblJVWDBoUVZERnZRell4YWpaVlJtVkNhMjlJV0hCQ1NsWm9hblJPUzBoVlQwaGtNRlZqYldaSWR6RklVVTFvVlZjNE1qZHpibWhYY2pGelNqUlVhM3BuVDBrMWVIbDJiRkVTRjJ0RmExZGhYMWRCVGxsWWFqQlFSVkJ6TFRNeWVVRm5HaUpCU0U0d1JUZEhiVFYxVEMxWlZpMW5SRFJCVmtGYVdYcHVlbEkxWms5UmMxcFIiLCJmY3YiOiIzIiwiZmNfaWQiOiJEcE1EQzBpemNxbzNrbVczQUFBQUFBPT0ifQ=="
+        },
+        {
+            "title": "Java Software Engineer",
+            "company_name": "DataArt",
+            "location": "Bengaluru, Karnataka",
+            "via": "Dataart.team",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=cgxBHiTq1rwQvNMpAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMMQrCQBAAsc0TbNxaJCeCjVaKImjpA8ImrHfRczfcbjSlP7Dwh77Es5lmmCneo8Id8YFwlos9MRHs2bdMlOD7-sBValDC1AQQhoOIjzReB7NOV86pxtKrobVN2cjdCVMtg8uR_lFpyMMuolG1WM6HsmM_nezQcJMMWoYtscfYp34GJ0ycxQ1_oHMzaZIAAAA&shmds=v1_Ac3VAoyUs-4qHcEMH8dbDIE9EWzK45IswqfRJw5XV5X4AVj6rw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=cgxBHiTq1rwQvNMpAAAAAA%3D%3D",
+            "extensions": [
+                "4 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "4 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://www.dataart.team/vacancies/jav00310",
+            "job_title": "Java Software Engineer",
+            "description": "We are looking for a Java Developer to design, develop, and deploy microservices and front end solutions, with a focus on scalability, security, performance, and code quality.\n\nLead the design of Java based microservicesDevelop and deploy Java based microservicesEnsure scalability security and high performance of backend servicesImplement React based user interfaces integrated with backend servicesDrive the adoption of Test Driven DevelopmentEnforce comprehensive unit testing practicesCollaborate with product managers UX UI designers DevOps engineers and other stakeholdersDeliver end to end solutionsUse AI assisted tools in coding workflowsExperience designing developing and deploying Java based microservicesExperience ensuring scalability security and high performance in application developmentExperience with Test Driven DevelopmentExperience with comprehensive unit testingExperience collaborating with product managers UX UI designers DevOps engineers and other stakeholdersExperience using AI assisted tools for coding",
+            "apply_options": [
+                {
+                    "title": "Dataart.team",
+                    "link": "https://www.dataart.team/vacancies/jav00310?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Platform.uplers.com",
+                    "link": "https://platform.uplers.com/talent/all-opportunities/HR1179645620995622?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Foundit",
+                    "link": "https://www.foundit.in/job/java-software-engineer-alten-calsoft-labs-bengaluru-bangalore-69911169?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "DevsUnite",
+                    "link": "https://devsunite.com/jobs/recro-java-software-engineer-bengaluru-nov2026-1d4800?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "JobLeads",
+                    "link": "https://www.jobleads.com/in/job/java-software-engineer--bengaluru--e1ff5e105e3ad393bb4f919e4fe293346?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "MyInternships.in",
+                    "link": "https://myinternships.in/jobs/carl-zeiss-india-bangalore-pvt-ltd-is-hiring-software-engineer-java-in-bengaluru?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Mployee.me",
+                    "link": "https://www.mployee.me/jobs/view/java-software-engineer-in-bangalore-at-luxoft--jid--447184803959140/s1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Foundit",
+                    "link": "https://www.foundit.com.ph/job/java-software-engineer-alten-calsoft-labs-bengaluru-bangalore-69911169?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIFNvZnR3YXJlIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiRGF0YUFydCIsImh0aWRvY2lkIjoiY2d4QkhpVHExcndRdk5NcEFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSVpRbVZ1WjJGc2RYSjFMRXRoY201aGRHRnJZU3hKYm1ScFlRIiwiZ2wiOiJpbiIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZWE56ZW5wRFNIUTFTM1pKTmtZeFowMXFWMmRZTUhjeE9IUmpXbmRTYUVRNE0xSmFaVmRTZG14MGRIaG1iRU5hZFRJemF5MWtTbVU0WlZOQlYwMWpVbGhxTFVFMWVWTTBabk5CZFdwTlpUaHhSVXR5V2pCb1NUWjZVbHBsU21kaVNWbGFiVW94V2tGc01VOUplbEpFTVhCeFlrOVlhV2h5YjJGdWNUTmtaMVp2TWpoeFdVUVNGMnRGYTFkaFgxZEJUbGxZYWpCUVJWQnpMVE15ZVVGbkdpSkJTRTR3UlRkSVJWUnRiWHBYTlZWak1IaG5XVXRzTlVvM2FFZEROMVJTUlc1biIsImZjdiI6IjMiLCJmY19pZCI6ImNneEJIaVRxMXJ3UXZOTXBBQUFBQUE9PSJ9"
+        },
+        {
+            "title": "Java Full Stack Developer (Java + Angular)",
+            "company_name": "VY SYSTEMS PRIVATE LIMITED",
+            "location": "Bengaluru, Karnataka",
+            "via": "Cutshort",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=14N_xz5WhbnVVPwJAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x3LywqCQBSAYdr6CK3OshsaQptaWVpYCZEiuJKjHEZzmpGZUVz2Dr1LD9STdNn8m4_feo2s3RF7hH3HOcQGywZ86onLlhRM_jQHT7COo5rC-_GEmyxAE6qyAingICXjNN5UxrR67Thac5tpg6Yu7VLeHSmokIPznfQvua5QUcvRUO6uloPdCjZz0wziLE6CKIbLNUy9JIBzGIVJ4EMtYEuCIe9Ut4ATKoEGG_wATDbzZLkAAAA&shmds=v1_Ac3VAozbk33bZBMDEY9M1oXfYW1q6GGidJ-JwPYvxtol1vlqMQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=14N_xz5WhbnVVPwJAAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N__AABEIADgAOAMBIgACEQEDEQH_xAAaAAEAAgMBAAAAAAAAAAAAAAAAAQUDBAYH_8QAKhAAAgICAQQBAgYDAAAAAAAAAQIAAwQREgUhMUEiExQjUYKxwfAyYXH_xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgH_xAAYEQEBAQEBAAAAAAAAAAAAAAAAEQFRIf_aAAwDAQACEQMRAD8A9xiIgIiICIiAiIgaGJ1XHysPJyVD1_bPYlyW6U1snkHyPGjv8iDMWb1Z8boY6nT03NymZEcYlSD63y121vWxvv39GYrekueo5b86l6flhLMirR5PYvY79cWUID_pde-1T1XFoyen2dNQK46neFx6vuHoc0q4dyrDZ7EuQOwK6ErMyt8dFldTxsV1rvNn1Cn1OCVs5C7A2db9kf0Tc3KLPwchuo42URWlWJZ8LU5va1RUB62UL8gW0fPoH1K04YKY9VoSta3AZTyb8NCwFZAGieLP32OJ4-dd0wjrldWLBSCVOmAPg-f5Enc5DH6e1ViWWmpqRu66mssurmsLlv8AD5b-I8ggL7BMUYN2J9vcl9FjI_MIS6q5WuwHwp4_iWH9Kj_kTOkdeDEp-hCjp-OuGbQ1hLMX4kchvS8ifLcQoLeyN-4ksXDglSFPEkdj-UwUYddN9l4Z2tsGmZm32BYga8duRH77mxEBERAjiN713PuOI5ctd9a3JiBGokxAREQEREBERAREQP_Z.jpg",
+            "extensions": [
+                "9 days ago",
+                "₹5L–₹19L a year",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "9 days ago",
+                "salary": "₹5L–₹19L a year",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://cutshort.io/job/Java-Full-Stack-Developer-Java-Angular-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-9EAy2plB",
+            "job_title": "Java Full Stack Developer (Java + Angular)",
+            "description": "🚀 WE ARE HIRING | Java Full Stack Developer (Java + Angular)\n\n📍 Location: Bangalore\n\n💼 Experience: 5+ Years\n\n🏢 Work Mode: Hybrid (3 Days Onsite per Week)\n\nRequired Skills:\n\nJavaSpring BootAngularREST API DevelopmentTypeScriptJavaScriptSQL📩 Interested candidates, share your updated resume:\n\n📧 Email: revathi.r@ vysystems.com\n\n📱 WhatsApp: 6 3 8 5 0 7 6 1 4 2",
+            "apply_options": [
+                {
+                    "title": "Cutshort",
+                    "link": "https://cutshort.io/job/Java-Full-Stack-Developer-Java-Angular-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-9EAy2plB?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Iitjobs",
+                    "link": "https://www.iitjobs.com/job/java-full-stack-developer-java-angular-bangalore-karnataka-india-epiq-india-669204?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Jobrapido.com",
+                    "link": "https://in.jobrapido.com/jobpreview/2644490633137356800?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Kit Job",
+                    "link": "https://www.kitjob.in/job/352841897/java-full-stack-developer-java-angular-react-aws-bengaluru?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIEZ1bGwgU3RhY2sgRGV2ZWxvcGVyIChKYXZhICsgQW5ndWxhcikiLCJjb21wYW55X25hbWUiOiJWWSBTWVNURU1TIFBSSVZBVEUgTElNSVRFRCIsImh0aWRvY2lkIjoiMTROX3h6NVdoYm5WVlB3SkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSVpRbVZ1WjJGc2RYSjFMRXRoY201aGRHRnJZU3hKYm1ScFlRIiwiZ2wiOiJpbiIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXVzFzT0VrM1p6QTNiMWxCWjFOcFpVWlZWREprTm0xSlVqQk5jRzF1T1ZOTFZFaHJhMDF4ZEZaR01Hb3liVWQxVkVaUldGOTFiVGRsZFVWVFFXNTFMV050UlZrd1prRjVSMVZTUjFKdGJHcG1lakUwYlRrMU56SlFSVTFRWmtaZk9HRmxkR0pIYURWc1VXWXljRkZsVDA1ak0wcDZhbkp6ZDE4MloyRmllVmMyUkRGRVRWY1NGMnRGYTFkaFgxZEJUbGxZYWpCUVJWQnpMVE15ZVVGbkdpSkJTRTR3UlRkRlRVOXNRVnBXVVRCdGRVRTJVSEkwZVRCclpreEpNVlpPWTBWUiIsImZjdiI6IjMiLCJmY19pZCI6IjE0Tl94ejVXaGJuVlZQd0pBQUFBQUE9PSJ9"
+        },
+        {
+            "title": "Senior Java/Python Developer with Automation _ Exp 8+ Years",
+            "company_name": "Mployee.me",
+            "location": "Bengaluru, Karnataka",
+            "via": "Shine",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=ohqzToiuSrdXGJ3jAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWLMQrCQBBFsc0RrAZLlawIgmilKIIiCNpYhTEM2ehmZ9mdxKTzDh7G-3gS1-bB5_2XfHrJ5Uy2ZA97bFCdOtFsYUMNGXbk4VmKhlUtXKGU0WSwbR3MR3Al9AG-rzfc-QYhrlxDPOyYC0P9pRZxYaFUCCYtgsQ6T3OuFFu6catiFP7IgkZPzqBQNp1N2tTZYjg4OsMdUVoRlBbWZAs0ta_HcEBvUfCBP9Qjx_e6AAAA&shmds=v1_Ac3VAoyTjWnGZ6hbL664L71_T9fY54k6iRdGnVRWg3Y_5uIySQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=ohqzToiuSrdXGJ3jAAAAAA%3D%3D",
+            "extensions": [
+                "5 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "5 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://www.shine.com/jobs/senior-java-python-developer-with-automation-exp-8-years/mployeeme/20179162",
+            "job_title": "Senior Java/Python Developer with Automation _ Exp 8+ Years",
+            "description": "Role & responsibilities8+ years of experience in software development, automation, and scripting.Strong hands-on programming experience in Java and/or Python.Strong communication and stakeholder management skills, with the ability to engage effectively with business and technical stakeholders.Ability to work independently, take ownership of assigned tasks, and drive them to successful completion with minimal supervision.Hands-on experience in designing and developing solutions involving multiple API integrations.Strong understanding of APIs and their implementation using programming languages such as Java or Python.Ability to analyze requirements, design appropriate solutions, and clearly articulate the proposed approach.Candidate must have a thorough understanding of the generated solution, including its logic, design considerations, and implementation details.Capability to retain and apply knowledge across different projects and business scenarios rather than relying solely on AI-generated outputs.Ability to design solutions with future scalability and reusability in mind.Adaptable and capable of working across multiple projects and use cases, rather than being confined to a single requirement area.Demonstrates a proactive mindset, strong ownership, accountability, and the ability to thrive in a dynamic environment. .",
+            "apply_options": [
+                {
+                    "title": "Shine",
+                    "link": "https://www.shine.com/jobs/senior-java-python-developer-with-automation-exp-8-years/mployeeme/20179162?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgSmF2YS9QeXRob24gRGV2ZWxvcGVyIHdpdGggQXV0b21hdGlvbiBfIEV4cCA4KyBZZWFycyIsImNvbXBhbnlfbmFtZSI6Ik1wbG95ZWUubWUiLCJodGlkb2NpZCI6Im9ocXpUb2l1U3JkWEdKM2pBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0laUW1WdVoyRnNkWEoxTEV0aGNtNWhkR0ZyWVN4SmJtUnBZUSIsImdsIjoiaW4iLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWWpacGIyWTVPRGxuYUZwQlRVWnpTRTFUUXpWeVYyRnlWMlpFYjFoUmMxQldSa2N5YzA5dU9GUnRRME5HVDA4MWJtOVpNbWhCVUZKelJqZFlOMk41YUd4U1ZVZFVWakJ6VEhkRFMxVmlPV0UwTUVjdFVteDJUbVJFTFZSdU5rSkpjRXBwUlUxUVJEaE5kRzlSVGxGT1FUaExORmRCVEhBek0xSnFPWEZ5U2t4Tk5XUklOR0VTRjJ0RmExZGhYMWRCVGxsWWFqQlFSVkJ6TFRNeWVVRm5HaUpCU0U0d1JUZEZkMDVvVldGck1YUjFWVjlWWTB0WFEyTXlSVll0Vm10NU16ZFIiLCJmY3YiOiIzIiwiZmNfaWQiOiJvaHF6VG9pdVNyZFhHSjNqQUFBQUFBPT0ifQ=="
+        },
+        {
+            "title": "Java Fullstack Developer (Java + Angular/ ReactJS)",
+            "company_name": "Capgemini",
+            "location": "Bengaluru, Karnataka",
+            "via": "Capgemini Careers",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=GGx9jIcGLg3-f-ITAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x2MOQ7CMBAARZsnUC0dl2KERAMVh0BKOnhAtLFWjsnGtnxEKfkD7-BTvISjmWY0k71GWVlgj3BOzCGibOFEPbF15GH6NwvYG5UYvYAroYzFbQbvxxPutoZA6GUD1sDFWsU03jUxurAVIgTO1XcYtcyl7YQ1VNtBfKPwQxUa9OQYI1XrzWrInVHzyRGdok4bDdrAgYxCTj4toURvMGKLHxJ75PuwAAAA&shmds=v1_Ac3VAowp39LXa7sHJ0tpKzgpKVqqcMQ7hmeR4sDC5jnqbEXbOg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=GGx9jIcGLg3-f-ITAAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAaVBMVEX___8AWKoAUKcAVqkATabM1ef4-fz09vrb4e7h5vH8_P2ZrNEAUqi4xN4ARqPq7fVHcbWouNcAL5x2ksQAQ6JsisA5abGMosxkhb4AEZVZe7nCy-IAJZnV3OuRp84vYa4APaCDnMkANZ6EQRJkAAABWUlEQVRIie2S0XKEIAxFLyICKgKLopUq6v9_ZJHuy3Y67nM7nodMJuZmzA3Azc3NzT9npEVz9X3hz6TKsZ5alRNnwD-qC-EcnsnnOUEVLe2mlMjPJBqf87hOQagalUS9VGuan4qABrM5wdBRQmjnAGvyNNXOEN4XDKtpuI7G1nTsg35IzAu8LDYNmn6vJEnnV1dhnPIeLVL7QwcXCIx2gTk-G7U204rI4K3dLVrwPulIacuewfpTaBQKLXuw0uzoxBC8VNGxfRIzDoZykMrhgO6Srmgi6VTaUQJNF8SDKc9jYL5p2b4J7gsrvAO10yr7EjKKTcAXtPUqbud---H8KDq_UDORIRllXbQDjdzI-qEwGBBjU30mLILPdGBbI7MvQsnsHkT2SZjT_-_7sNfD1NkO48JrGUs8L1LC_eh_iz5SCGmtq-fwK-E8N_WXD_AC_r7l5ubm5q_wBWeUExct_wZWAAAAAElFTkSuQmCC.png",
+            "extensions": [
+                "3 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "3 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://careers.capgemini.com/job/Pune-Java-Fullstack-Developer-%28Java-%2B-Angular-ReactJS%29/1454524433/",
+            "job_title": "Java Fullstack Developer (Java + Angular/ ReactJS)",
+            "description": "Your Role We are seeking a highly skilled Java Fullstack Developer with 5–12 years of experience to join our dynamic team in Pune, Bangalore, Hyderabad & Chennai. The ideal candidate will have strong expertise in back-end development using Java technologies, Frontend: Angular/ ReactJS along with AWS. Exposure to treasury and capital markets will be considered a significant advantage.Your Profile  Strong proficiency in Java, Spring Boot, and RESTful APIs. Proficiency in Anglar/ React JS. Hands-on experience with databases such as Oracle, MySQL, or PostgreSQL. Familiarity with version control systems like Git. Understanding of software development lifecycle and agile methodologies. Excellent problem-solving and analytical skills. Strong communication and collaboration abilities. Strong proficiency in Java, Spring Boot, and RESTful APIs. Hands-on experience with databases such as Oracle, MySQL, or PostgreSQL. Familiarity with version control systems like Git. What you'll love working here  You can shape your career with us. We offer a range of career paths and internal opportunities within Capgemini group. You will also get personalized career guidance from our leaders. You will get comprehensive wellness benefits including health checks, telemedicine, insurance with top-ups, elder care, partner coverage or new parent support via flexible work. At Capgemini, you can work on cutting-edge projects in tech and engineering with industry leaders or create solutions to overcome societal and environmental challenges.",
+            "apply_options": [
+                {
+                    "title": "Capgemini Careers",
+                    "link": "https://careers.capgemini.com/job/Pune-Java-Fullstack-Developer-%28Java-%2B-Angular-ReactJS%29/1454524433/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "SimplyHired",
+                    "link": "https://www.simplyhired.co.in/job/qjsLGIyFnFMxiL3uj5ZHUMywAolYDKaXvYq4fM0cwJRVGxYU053q4g?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Foundit",
+                    "link": "https://www.foundit.in/job/java-fullstack-developer-java-angular-reactjs-capgemini-bengaluru-bangalore-69739688?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Foundit",
+                    "link": "https://www.founditgulf.com/job/java-fullstack-developer-java-angular-reactjs-capgemini-hyderabad-secunderabad-telangana-69739688?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Metaintro",
+                    "link": "https://www.metaintro.com/job/java-fullstack-developer-java-angular-reactjs-at-capgemini-0dfd108a-d167-5813-8880-ba37ac039724?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Jobrapido.com",
+                    "link": "https://in.jobrapido.com/jobpreview/3057331651362160640?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "BeBee",
+                    "link": "https://bebee.com/in/jobs/java-fullstack-developer-java-angular-react-js-capgemini-bengaluru--t7xk-880215010?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "JobOrbit",
+                    "link": "https://joborbit.live/job/6821?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIEZ1bGxzdGFjayBEZXZlbG9wZXIgKEphdmEgKyBBbmd1bGFyLyBSZWFjdEpTKSIsImNvbXBhbnlfbmFtZSI6IkNhcGdlbWluaSIsImh0aWRvY2lkIjoiR0d4OWpJY0dMZzMtZi1JVEFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSVpRbVZ1WjJGc2RYSjFMRXRoY201aGRHRnJZU3hKYm1ScFlRIiwiZ2wiOiJpbiIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVnBuTm1oS1JGUnNkbXBMU1RoR2JrdHBSbVprZVRSamRWaGhZamxFU2tGWWIzSlJiaTF5UlZoRWQxWTNTUzFLU2tWSk9WWkJXbWRmUTFKVGVHbHdiV0k1YmpkeGFtaEtibEJ6U1dOTWFtdHBVakIwYlRsVExYSjBTRzF5TFdoeVFsQk9iRlpoVlRsSVdYSnFOelJhTW1sVlUxUlFiVVoxV2pjMlExTm1hMHhNYlc1ZmNYY1NGMnRGYTFkaFgxZEJUbGxZYWpCUVJWQnpMVE15ZVVGbkdpSkJTRTR3UlRkRk0xUm9UUzFpY1RWU2FqVkxiSEk0YkZscldVWTJSMlk0WWxoUiIsImZjdiI6IjMiLCJmY19pZCI6IkdHeDlqSWNHTGczLWYtSVRBQUFBQUE9PSJ9"
+        },
+        {
+            "title": "Senior Java Full Stack Developer – Java, Spring Boot, React.js, Microservices, Docker, Kubernetes, Kafka & IBM MQ | IBM | Bangalore",
+            "company_name": "International Business Machines Corporation",
+            "location": "Bengaluru, Karnataka",
+            "via": "JobLeads",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=yJsDJ6jvZca5EohnAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x2OsU7DQAyGBWMfgckTA4oShMQCW1qBSpUB8gCVe3KTaw77ZF-iDh14B3YW3ownIZfF-u1fn_ytfq9XP1ctsReFN5wQXsYQoE3oBtjQREEiKfx9fS9tAW1Uzx3UIqmAD0KXypMV0HinYqSTdzSvG3EDaQG78UDKlPJth8cB4Ra2dQPNO1yWcIEaucMgSsuTkxzACNX1IAyvIl2gm-c-pWhPVWUWys4SJu9KJ5-VMB3kXM2Q5bG3HpViwET7h8f7cxm5u1tvOc0OMyOMAerRPJMZNOj6nGAtGkWXHjxDTdln1DEbZw4H_AfmjG-0JgEAAA&shmds=v1_Ac3VAowm3a7h7nAk_94c5IsKmMugJCbA_KM_HShDieA_WVb38w&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=yJsDJ6jvZca5EohnAAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAUVBMVEX___97e3ve3t6UlJTOzs7V1dWNjY2Dg4Pr6-s9PT3w8PB2dnbKysrh4eHHx8eXl5e8vLxpaWlCQkL39_ezs7Otra1XV1empqaenp44ODhLS0sXijQ6AAAA3UlEQVRIie2S3Q7CIAyFO2CUn8HYppv6_g9qO_TChLF4pwkfCadAGko5AI1Go_FvGMG4LMIBLKyGTtw7KJN813V-uLAQEQJH-nXi02Fi1FJKrRILR1ezbwhYdo2HiSEqpaIRLMOgVL9wpAwsLDFUXjlZz7Jaqm-dZ4DNziRI81Rtj-gFS5-hbphdeRLVxBFvLBp3qK8JUdLAG45fJ4YOMW4niaVSeeXCSamF5txB2wd4W2tO-TsABgN99TuKBqC7McCmawb4tJzPlqPa6dKxarmyyfMrqiZvNBqNX-UJ2fMKjrSwzHkAAAAASUVORK5CYII.png",
+            "extensions": [
+                "7 days ago",
+                "₹18L–₹30L a year",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "7 days ago",
+                "salary": "₹18L–₹30L a year",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://www.jobleads.com/in/job/senior-java-full-stack-developer-java-spring-boot-react-js-microservices-docker-kubernetes-kafka-ibm-mq-ibm-bangalore--bengaluru--e341a81472e132fcfbfff54f8c4a22a96",
+            "job_title": "Senior Java Full Stack Developer – Java, Spring Boot, React.js, Microservices, Docker, Kubernetes, Kafka & IBM MQ | IBM | Bangalore",
+            "description": "Position SummaryIBM is hiring Senior Java Full Stack Developers (React) in Bangalore, seeking seasoned engineers with 6+ years of Java backend development experience and 3+ years of hands‑on React.js delivery. Step into enterprise‑grade full‑stack engineering where resilient Java and Spring Boot microservices, responsive React.js interfaces, Docker and Kubernetes orchestration, and event‑driven Apache Kafka or IBM MQ messaging power enterprise platforms in Bangalore. If you pair deep object‑oriented Java design with modern React.js craftsmanship and containerized microservices operations in Bangalore, this opportunity puts your end‑to‑end engineering skills front and center.\n\nDetailed Job DescriptionAs a Senior Java Full Stack Developer with IBM based in Bangalore, you will architect, develop, test, containerize, and support full‑stack enterprise applications spanning Java backend services and modern React.js user interfaces. Drawing on 6+ years of Java backend experience and 3+ years of hands‑on React.js work, you will collaborate with fellow full‑stack developers, architects, and QA engineers in Bangalore to build clean REST APIs, model relational MySQL data with Hibernate/JPA, and uphold Test‑Driven Development (TDD).\n\nYour day‑to‑day execution spans designing Spring Framework and Spring Boot microservices, integrating asynchronous messaging via Kafka or IBM MQ, instrumenting microservices logging, monitoring, debugging, and automated TDD suites, and managing builds and container deployments with Maven or Ant, Docker, and Kubernetes in Bangalore.\n\nKey ResponsibilitiesDesign, develop, and maintain full‑stack Java and React.js enterprise applications in Bangalore with IBM.Architect and implement scalable backend microservices and REST APIs using Java, Spring Framework, and Spring Boot.Build responsive, component‑driven frontend interfaces with React.js aligned to backend service contracts.Apply Object‑Oriented Programming (OOP) principles, software design patterns, and Hibernate/JPA persistence over relational databases such as MySQL.Implement asynchronous, event‑driven service communication using Apache Kafka or IBM MQ.Containerize and deploy microservices using Docker and Kubernetes across enterprise environments.Drive microservices logging, monitoring, debugging, and automated testing using Test‑Driven Development (TDD) practices.Manage project builds and dependencies smoothly using Maven, Ant, or comparable build automation tools.Required Qualifications & Skills6+ years of hands‑on experience in Java Backend Development.3+ years of hands‑on experience building frontend applications with React.js.Strong proficiency in Java, Spring Framework, Spring Boot, and REST APIs.Excellent understanding of Object‑Oriented Programming (OOP) concepts and Design Patterns.Hands‑on experience with Hibernate/JPA and relational databases such as MySQL.Strong experience designing and building Microservices architectures, including logging, monitoring, debugging, and testing.Practical experience with Docker and Kubernetes container orchestration alongside Kafka or IBM MQ messaging.Good understanding of Test‑Driven Development (TDD), familiarity with Maven, Ant, or similar build automation tools, and readiness to work in {city}.Nice‑to‑Have SkillsProven track record scaling high‑throughput Spring Boot microservices backed by Kafka or IBM MQ in production.Strong full‑stack debugging fluency across React.js frontends, REST APIs, Hibernate/JPA queries, and Kubernetes pods.Disciplined Test‑Driven Development (TDD) habits that keep release quality and test coverage consistently high.Experience tuning MySQL schemas, indexes, and transactional persistence layers under enterprise workloads.Local presence in {city} ready for smooth collaboration with IBM engineering teams.",
+            "apply_options": [
+                {
+                    "title": "JobLeads",
+                    "link": "https://www.jobleads.com/in/job/senior-java-full-stack-developer-java-spring-boot-react-js-microservices-docker-kubernetes-kafka-ibm-mq-ibm-bangalore--bengaluru--e341a81472e132fcfbfff54f8c4a22a96?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgSmF2YSBGdWxsIFN0YWNrIERldmVsb3BlciDigJMgSmF2YSwgU3ByaW5nIEJvb3QsIFJlYWN0LmpzLCBNaWNyb3NlcnZpY2VzLCBEb2NrZXIsIEt1YmVybmV0ZXMsIEthZmthIFx1MDAyNiBJQk0gTVEgfCBJQk0gfCBCYW5nYWxvcmUiLCJjb21wYW55X25hbWUiOiJJbnRlcm5hdGlvbmFsIEJ1c2luZXNzIE1hY2hpbmVzIENvcnBvcmF0aW9uIiwiaHRpZG9jaWQiOiJ5SnNESjZqdlpjYTVFb2huQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJWlFtVnVaMkZzZFhKMUxFdGhjbTVoZEdGcllTeEpibVJwWVEiLCJnbCI6ImluIiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdWcHJPSEpxUmpkeE9IbEhSbE5pVGxvMU9YQk9XRFpuVURrMk9XeGlSMDlKYjFaNGRXbEtZazV1U0hoWmJWRnRhVU50UVV4ME4waG5Wak5hUW5aM2JIb3RPSG93VVdoVFZVVkRZblpSU1ZSSmFEWXlWaTFzUVhoRVdrUmxNM1ZPVG10SFlVOUNUVGR4UlY4NGVqUjRjRE53VUhGaFRsSmxiMFJmUzFnMmJtUllRMlZoVERNU0YydEZhMWRoWDFkQlRsbFlhakJRUlZCekxUTXllVUZuR2lKQlNFNHdSVGRJTTNBemNFTkNWbVk0YkRsWWNsSmtTRkk1TUVKWU9XUnFTbWxCIiwiZmN2IjoiMyIsImZjX2lkIjoieUpzREo2anZaY2E1RW9obkFBQUFBQT09In0="
+        },
+        {
+            "title": "Java And Groovy Developer (PriceFx) - Associate",
+            "company_name": "PwC Acceleration Center India",
+            "location": "Bengaluru, Karnataka (+1 other)",
+            "via": "Careerfit",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=mr505IOraeH67CZTAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWOuw3CMBBARZsRqK4EBAlCooEqgPg22QAd5pQYzF3kMyF07MA-DMMkmOZ17-kln06y3WODkPMZNl6kecKKGnJSk4de4a2hdduHEeSqYiwGgu_rDRc5gRJ6U4EwbERKR915FUKtsyxTdWmpAYM1qZFbJkwnabMo6R9HrdBT7WLsOJmO27TmcjAtHkvIjSFHPoqxuiQOcWLHZ4tgGRbEJbq7vw_hgJ4x4BV_FamjcsEAAAA&shmds=v1_Ac3VAox-C1ClIDRVCNRZJiapDmecy8758Ry11oxbWzd5JvnUAQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=mr505IOraeH67CZTAAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAclBMVEX___8AAAD9RAD_-PT-v7GGhob-yrv9PgD9UQDg4OC0tLTU1NTq6uojIyOmpqa_v7_z8_ONjY1ubm5PT08zMzMODg7IyMj-noL9Wx7_5Nv9LwD-0cT_6OP-uqtfX190dHSenp58fHxISEhXV1c_Pz8qKiqAXIydAAABBUlEQVRIie2Sy3qDIBBG-U2tEVTAC2mS5mrz_q_YH3TRjUbdlrOYDydznJGJEJFIJPKG3efIWvGQJZ7sa6V3PGWB03lZ_TnZB5LjbmRho_044GHlgN-Xj8BlpbecQgollT-ZnCFn0No_6SE7gW2BGsBV3HgSwjEUgBM1ygbttKhoVe4FSPXwYjmI-knpDuTTZgoUQgE3UdGxCGLPxN0nzBvRAD3rugI0Oa6hI-cu5o_4oFg2VlOEFhKwS0TWKT9Z509NyrsFSv5o5kd1VXg_Y2j1HNOvNMXMQljRX60vkG3NFbY_Q5eKN93MfWfql7AFu1GsOv5rZtY8iXLO6WJTz0gk8t_4BVjBCxwkcdjeAAAAAElFTkSuQmCC.png",
+            "extensions": [
+                "3 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "3 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://careerfit.ai/find-jobs/java-and-groovy-developer-pricefx-associate-pwc-acceleration-center-india-430429",
+            "job_title": "Java And Groovy Developer (PriceFx) - Associate",
+            "description": "Hiring Associates for Java and Groovy developers at Pricefx Configuration Engineer (Groovy)\nWere building a new PriceFx team and looking for strong Java/Groovy/SaaS developers who want to specialize. You dont need PriceFx experience. Well train you\n\nRole summary\n\nWe are hiring a Associate Pricefx Configuration Engineer for our Pricing Technology practice in India.\nStrong Java/ Groovy/ SaaS developers.\nThis role is focused on configuring and extending Pricefx solutions using Groovy scripting to deliver enterprise pricing capabilities including price execution, deal guidance, approval workflows and rebates/incentives.\nYou will also support pricing analytics (dashboards, KPIs, and insight generation) and enable AI-assisted pricing use cases (e.g., intelligent deal guidance, anomaly detection, segmentation signals) to improve commercial outcomes.\nThis is a client-facing delivery role within cross-functional transformation programs.\n\nLevel-specific expectations\nAssociate (2-5 years)\n• Strong proficiency in Groovy scripting (or equivalent scripting background with demonstrated Groovy delivery).\n• Solid understanding of pricing concepts: price lists, discounts, approvals, segmentation, customer/product hierarchies, rebate structures, governance controls.\n• Proficiency with Git-based version control and practical CI/CD execution (pipelineas-code, automated validation, and controlled environment promotion).\n• Experience working in cross-functional delivery teams (functional, data/integration, QA, release management).\n• Strong troubleshooting and problem-solving skills.\n• Bachelors degree (Engineering / Computer Science / IT or related field preferred).\n• Ability to translate requirements into scalable configuration and analytics outputs; strong troubleshooting skills.\n\nCore competencies\n• Strong Pricefx configuration or Groovy-based extensions\n• Analytics mindset with focus on KPI accuracy and business impact\n• AI-aware delivery (governance, explainability, operationalization of insights)\n• Testing discipline and structured defect management\n• Clear communication of risks, dependencies, and design tradeoffs\n• Collaboration across distributed and multi-time-zone teams",
+            "apply_options": [
+                {
+                    "title": "Careerfit",
+                    "link": "https://careerfit.ai/find-jobs/java-and-groovy-developer-pricefx-associate-pwc-acceleration-center-india-430429?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "JobLeads",
+                    "link": "https://www.jobleads.com/in/job/groovy-java-dvelopers--bengaluru--ef75ce6e54bc9a7ea571d7800c2e04e52?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIEFuZCBHcm9vdnkgRGV2ZWxvcGVyIChQcmljZUZ4KSAtIEFzc29jaWF0ZSIsImNvbXBhbnlfbmFtZSI6IlB3QyBBY2NlbGVyYXRpb24gQ2VudGVyIEluZGlhIiwiaHRpZG9jaWQiOiJtcjUwNUlPcmFlSDY3Q1pUQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJWlFtVnVaMkZzZFhKMUxFdGhjbTVoZEdGcllTeEpibVJwWVEiLCJnbCI6ImluIiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlVNHhaSEZzVUV3eVVsQnZia00zUVhWRGJFUnpkVUZwUmpoTlEySTFNRWxyUlVoR2QzaGhVSE40UlZOWFUyZFpZVE5OV1MxMlVtbHdlRXhSYVhwcFFrbG9MVEV5WVZCUmJFUlFTRk5MTUVwd05WWjRiMHRLZFRoRlRrSm9kR3AzVEdSWFQwTkxXRkl0WjB0TGVHOHpiazlvV1dsTE1tY3dNRmhPUWpaTFRVNURUVGhEUTA0U0YydEZhMWRoWDFkQlRsbFlhakJRUlZCekxUTXllVUZuR2lKQlNFNHdSVGRIYkV4UlZtVllhUzFtUm5GbWFtUnBSalpUTldNemFURldabU5CIiwiZmN2IjoiMyIsImZjX2lkIjoibXI1MDVJT3JhZUg2N0NaVEFBQUFBQT09In0="
+        },
+        {
+            "title": "Java API Developer",
+            "company_name": "Birlasoft Limited",
+            "location": "Bengaluru, Karnataka",
+            "via": "Birlasoft",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=sPBLbUvsfohijfG1AAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLOw7CMAwAULH2CExe-ahBSCwwUSEhPgM3qNxi0kAaR7FbdeQOiAtyEmB528veo2x2xB5heznAjnryHCnB5_mCO1cghKlugAPsma2n8aZRjbI2RsTnVhTV1XnNreFAFQ_ml-RPKQ0mih6VyuVqMeQx2OmkcMmj8E3h7FqndAUXoKBg0Xepm8MJU0DFB34BBeh-35gAAAA&shmds=v1_Ac3VAoyESv-dRWJtx-8E4wc9Gfn8AORlSkb4b6FiHBm1cu76EQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=sPBLbUvsfohijfG1AAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAaCAMAAADVPG8RAAAAilBMVEX____rAABsbG38_Pz29vacnJ3y8vLKysr_-vrc3NzPz8_4wcGlpaa2trfU1NTBwcL4u7z-9fX71teBgYLxZWj84OFcXF71mpv729zm5uaOjo-vr696env0jY_wW13ydnj3sLL5ycrvQUXzgYPtERsnJyr_6urtKzDvR0vsAhH2qatQUFIwMDPjt7gILQTXAAAA6klEQVQ4je3Qy1KDMBQG4B8ScyGEXCiXAFpKFSvq-7-ewDjjAtqFO53-i2TOJN-ckwD3_LOQ37HQtMvGm2Wlabe5IB6f9uXDCplciyTenFf2eAt-ZwceFNDvwlTrwLSG1jzNYlBjDKBs5XCyPfxwPqnnvtiB87NKYnLIl9DMMOfoktGidpOFGJaOLro2aq4XWK6jMsNjjuj1It48ELmDvQE78wPLMDcdXTFNwwJxDZImZqRD24G_U5gSH1ko288zlK8r-AqXSYho9BvIJE0SUCmZDJJIGQiXyJyz83c4VWOsvUOh9ma95w_nCyOWDf2zvduTAAAAAElFTkSuQmCC.png",
+            "extensions": [
+                "6 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "6 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://jobs.birlasoft.com/job/Bengaluru-Java-API-Developer-INDI/61207644/",
+            "job_title": "Java API Developer",
+            "description": "Area(s) of responsibility About the Role We are seeking a Java developer focused on building secure, scalable, and resilient RESTful APIs using Spring Boot. You’ll work closely with product managers, architects, and DevOps to deliver backend services powering web and mobile applications. The ideal candidate brings strong Java fundamentals, Spring ecosystem experience, and hands-on API design/implementation skills and with using GitHub CoPilot experience. ________________________________________ Key Responsibilities •    Design, build, and maintain RESTful APIs using Java and Spring Boot (Web, Data, Security, Actuator). •    Model and integrate with databases (SQL/NoSQL), write efficient queries, and manage schema migrations  •    Implement API security: OAuth2/OIDC, JWT, role-based access, rate limiting, input validation. •    Write clean, testable code with unit, integration, and contract tests  •    Optimize performance and reliability (caching, connection pooling, async/non-blocking I/O, pagination). •    Observability: structured logging (SLF4J/Logback), metrics/tracing (Micrometer, OpenTelemetry), and health checks (Actuator). •    CI/CD and cloud deployment (Docker, basic Kubernetes concepts, pipelines; Azure exposure a must). •    Collaborate in Agile teams: participate in grooming, estimation, code reviews, and documentation (OpenAPI/Swagger). •    Own services end to end: from design and development to deployment and production support (on-call rotation optional). ________________________________________ Required Qualifications •    Strong knowledge of Java 8+ (preferably 11/17 or later) and Spring Boot. •    knowledge and experience of using GitHub Copilot  •    Experience building RESTful APIs and integrating with external/internal services. •    Solid understanding of data structures, concurrency, and error handling. •    Hands-on with RDBMS (e.g., PostgreSQL/MySQL) and ORMs (JPA/Hibernate). •    Proficient with Git, branching strategies, and Maven/Gradle. •    Familiarity with API documentation (OpenAPI/Swagger) and Postman/Rest Assured. Senior / Lead  •    API architecture & design (resource modeling, versioning, idempotency, resilience patterns). •    Security best practices (OAuth2/OIDC, JWT, mTLS, secrets management). •    Scalability & resilience patterns (Circuit Breaker/Retry/Backoff with Resilience4j; async/reactive programming). •    Experience with microservices, message brokers (Kafka/RabbitMQ), and event-driven patterns. •    Cloud-native deployments (Docker/K8s) and IaC (Terraform/Helm is a plus). •    Mentoring developers and leading design/code reviews. ________________________________________ Education •    Bachelor’s in Computer Science/Engineering or equivalent practical experience.",
+            "apply_options": [
+                {
+                    "title": "Birlasoft",
+                    "link": "https://jobs.birlasoft.com/job/Bengaluru-Java-API-Developer-INDI/61207644/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Indeed",
+                    "link": "https://in.indeed.com/viewjob?jk=8bdc10563b38b0ac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Shine",
+                    "link": "https://www.shine.com/jobs/java-api-developer/birlasoft-limited/19687155?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "SimplyHired",
+                    "link": "https://www.simplyhired.co.in/job/gGJXF0tPW9GPzBGwWdnzEmxLAlOb7asDq-O0cG3a9WfN0i_7ZS0d3w?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Jooble",
+                    "link": "https://in.jooble.org/jdp/4896488754575922797?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Rozgar",
+                    "link": "https://www.rozgarjobs.in/job/birlasoft-limited-java-api-developer-205?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Hireclap.com",
+                    "link": "https://www.hireclap.com/jobs/java-api-developer-bangalore-birlasoft-limited-31781?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "MyInternships.in",
+                    "link": "https://myinternships.in/jobs/birlasoft-is-hiring-java-api-developer-bengaluru-0ef3b6?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIEFQSSBEZXZlbG9wZXIiLCJjb21wYW55X25hbWUiOiJCaXJsYXNvZnQgTGltaXRlZCIsImh0aWRvY2lkIjoic1BCTGJVdnNmb2hpamZHMUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSVpRbVZ1WjJGc2RYSjFMRXRoY201aGRHRnJZU3hKYm1ScFlRIiwiZ2wiOiJpbiIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXVk14WlROUlVWbGxlbWxPZDB0WWRFWkhhVFU0UkhGUU0zaFJSamRxUm1OMVNEVTVhbloyWkZGYVVEQndOamgzZURNd1Z6QnBWRlpmYzFVdFIyZFRjbk5qUWtJellrMVJiWFV0VnprMVdua3pOM3BPYkhWTWQzWlNaekZaWVZkSWJGQlljVFF0UTJsUFIxZGFTbEZzVTFBemJFZFlhR05pWXkxU0xVOWFaMWM1Ym0weFpFSVNGMnRGYTFkaFgxZEJUbGxZYWpCUVJWQnpMVE15ZVVGbkdpSkJTRTR3UlRkR1VGTTBabWxGYTNSTlFVNDBkMUZqY1dVd05VaEpMVVJDY2xkbiIsImZjdiI6IjMiLCJmY19pZCI6InNQQkxiVXZzZm9oaWpmRzFBQUFBQUE9PSJ9"
+        },
+        {
+            "title": "Java Backend Developer Senior (Spring Boot, AWS & AI)",
+            "company_name": "Fidelity National Information Services",
+            "location": "Bengaluru, Karnataka",
+            "via": "Shine",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=LqY4d2J_etB7A8v_AAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x2OQWoCQRBFcesRXP1ViEFmJODGQMAhJBjBzSyylLKt9HRsq5rqdjC73CHnyiVykkzcPHiLB2_8MxpvX6knNOSOLAc8cc9RExtalqCG2zZZEI9Gtcywemtxg9V6it-vb3zoHpnJXAcVvKj6yJOHrpSUl3Wdc6x8LlSCq5yeahXe66UeovyPXe7IOEUqvLtfzC9VEn_3-BwOHEP5xHboVChiLe9qp6sNT9YHxxlB0LB4imc7z7AhEyp0pD8YL5uk0AAAAA&shmds=v1_Ac3VAoyGEArq2FmSylcd3Cp-rvJZU7bJW0OCwfqvSvpXXKOMCA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=LqY4d2J_etB7A8v_AAAAAA%3D%3D",
+            "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAYCAMAAACY9M4aAAAAY1BMVEX___9ByzKm5KFIzTqP3Ylf0lSM3IVEzDZt1WSE23xLzT6J24I-yy_l-OPa9df5_fnA7buv5qs3ySbf9d3o-Ofv-u646bRY0EyW4o6i5Zts12Cb4pTR8s2267DB7L4ryBRz1mvOxmzWAAABO0lEQVQ4jdWU3ZKDIAyFgxRTFUFjheqi9v2fcimOrVRtd_ZiZ_ZcRCcnn0L4AfAq1QVAV8bH8tppANN_-XSGNbxVq5TS4IZhALimhYHWnoWDkfKpfQtqDwKoeqgAuiIbQYveNqAmpPd_hLb0wwPlfNRm9K9N53ysiuYD-J90GZNIOmRV-miqi_3EzAWCJFuLupBHKmaszInFmvwyQEKckeQroQr1HLPw1JJjTEp73yXEZb270AvYMfa1df3n2GV_5gvYc7vjGinHg5YtoMB-x80QD7gHmCGprWv5zff99FTqXsGGcpmtKk6hJTkWwNarIfEVhHrCuKk0zuBgxVO23oDQpGJdIfOpCeCHOW7kpHd-A8KN538LOsl_NtTTOZIIzeHsEGRyBsvp5Www8seq6g8vFrNYSZFGum-Ab3NSEeAdRrr9AAAAAElFTkSuQmCC.png",
+            "extensions": [
+                "5 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "5 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://www.shine.com/jobs/java-backend-developer-senior-spring-boot-aws-ai/fidelity-national-information-services/20186052?jobtype=cr&position_in_results=248",
+            "job_title": "Java Backend Developer Senior (Spring Boot, AWS & AI)",
+            "description": "Java Backend Developer Senior (Spring Boot, AWS & AI)  5 -7 Yrs  Pune Location\n\n \n\nAbout the team: \n\n\nFIS offers award-winning Treasury and Risk (T&R) management solutions that support a best-in-class, digital, modernized functions. Hosted in a SaaS, private cloud or on-premises environment, FIS T&R solutions cater to Treasury & Cash management,  Payments & Bank Connectivity, Bank Account Management, Enterprise Risk for firms in Capital Markets space and Accounting & Reporting solution for Insurance Industry.\n\n \n\nAbout the Role\n\n\nYou will join as a Java Backend Developer, contributing to the development and delivery of bank connectivity solutions. You will build secure, scalable backend services using Java, Spring Boot and AWS while incorporating AI-enabled capabilities where appropriate. You will work within an Agile Scrum team throughout the software development lifecycle, from design and development through testing and production support. Success in this role requires strong backend engineering, cloud development and practical AI skills.\n\n \n\nWhat You Will Be Doing\n\n\nDesign, develop and maintain scalable backend applications and microservices using Java and Spring Boot.Build secure REST APIs and integration services supporting enterprise banking and connectivity requirements.Develop, deploy and support cloud-native services using AWS technologies and modern DevOps practices.Integrate AI-powered capabilities using LLM APIs, AI services, RAG patterns and agent-based workflows where appropriate.Participate in sprint planning, technical design, development, unit testing, code reviews and defect resolution.Apply Java design patterns, clean coding principles and resilient microservices architecture to production solutions.Develop automated unit and integration tests to improve application quality, reliability and maintainability.Troubleshoot application issues and provide UAT and production support during customer onboarding and releases.Collaborate with product, architecture, QA, DevOps and distributed engineering teams to deliver high-quality solutions.Mentor junior developers through code reviews, technical guidance and knowledge-sharing sessions. \n\nWhat you will bring\n\n\n57 years of hands-on software engineering experience with strong backend development expertise.Strong hands-on expertise in Java, Spring Boot, REST APIs and microservices architecture.Hands-on experience building, deploying and supporting applications on AWS cloud services.Practical AI experience, including LLM APIs, AI agents, prompt/context management, RAG or AI-assisted development.Strong knowledge of Java design patterns, object-oriented programming, API design and application security.Experience with relational databases and SQL, including Oracle or Microsoft SQL Server.Experience with unit testing, integration testing, observability, CI/CD and modern DevOps practices.Strong analytical, problem-solving and communication skills with experience working in Agile Scrum teams. \n\nPreferred Qualifications\n\n\nFamiliarity with vector search, embeddings, RAG pipelines, AI agent orchestration and evaluation of AI-generated outputs.Knowledge on UI development using Angular.Experience with Git, Bitbucket, Artifactory and automated CI/CD pipelines.Working knowledge of Angular or other modern front-end frameworks.Experience developing financial services, payments, treasury, banking or enterprise connectivity solutions. \n\nWhat We Offer you\n\n\nAt FIS, we are as committed to growing our employees careers as our own business. We offer:\n\nOpportunities to innovate in fintechInclusive and diverse team atmosphereProfessional and personal developmentResources to contribute to your communityCompetitive salary and benefits\n\nPrivacy Statement\n\n\n\nFIS is committed to protecting the privacy and security of all personal information that we process in order to provide services to our clients. For specific information on how FIS protects personal information online, please see the Online Privacy Notice.\n\n\n\nSourcing Model\n\n\n\nRecruitment at FIS works primarily on a direct sourcing model; a relatively small portion of our hiring is through recruitment agencies. FIS does not accept resumes from recruitment agencies which are not on the preferred supplier list and is not responsible for any related fees for resumes submitted to job postings, our employees, or any other part of our company.\n\n\n\n#pridepass .",
+            "apply_options": [
+                {
+                    "title": "Shine",
+                    "link": "https://www.shine.com/jobs/java-backend-developer-senior-spring-boot-aws-ai/fidelity-national-information-services/20186052?jobtype=cr&position_in_results=248&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "BeBee",
+                    "link": "https://bebee.com/in/jobs/java-developer-spring-boot-microservices-aws-worldpay-bengaluru--t7xk-938323815?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJKYXZhIEJhY2tlbmQgRGV2ZWxvcGVyIFNlbmlvciAoU3ByaW5nIEJvb3QsIEFXUyBcdTAwMjYgQUkpIiwiY29tcGFueV9uYW1lIjoiRmlkZWxpdHkgTmF0aW9uYWwgSW5mb3JtYXRpb24gU2VydmljZXMiLCJodGlkb2NpZCI6IkxxWTRkMkpfZXRCN0E4dl9BQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0laUW1WdVoyRnNkWEoxTEV0aGNtNWhkR0ZyWVN4SmJtUnBZUSIsImdsIjoiaW4iLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsV25Wc05HcFphMFJyYmpKUmNUWlFiVXM0YUcxWE9EZFhNRlkxU0hOVWNqbENNMkZVYm1WWmFucENVRFJPU1VwTVFrMWZUakI2VGxGR2VsUTBNMmRyYkZwcFZFSmhZMXBOT0VsMk56aHNMV1pRY1hSblREVlhUalZoVGxveFdFdHFRMlZQYmpWT1F6UnJNV3N4VDI5T1Iwc3pYeTFuY2pWSVZtWnRRbXM1UkRab2RHcHJORGtTRjJ0RmExZGhYMWRCVGxsWWFqQlFSVkJ6TFRNeWVVRm5HaUpCU0U0d1JUZElWRVJtUlVWSlFqVmhNVFZSTFVsS1YxWjJPRmw2V1Rob1JsbFIiLCJmY3YiOiIzIiwiZmNfaWQiOiJMcVk0ZDJKX2V0QjdBOHZfQUFBQUFBPT0ifQ=="
+        },
+        {
+            "title": "Software Engineer-Java (Bangalore)",
+            "company_name": "Dassault Systèmes",
+            "location": "Bengaluru, Karnataka",
+            "via": "Dassault Systèmes",
+            "share_link": "https://www.google.com/search?ibp=htl;jobs&q=java+developer&htidocid=ExClM483Fn5rJLHCAAAAAA%3D%3D&hl=en-IN&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNMQ6CQBBA0dhyBKsplSgYExvpiMZESw5ABjIu6LJDdgbFzjt4B-M9vIknEZrf_bzgPQmSjM96R0-wd6Z2RH55xBvCLEVn0LKnOfyeL7hwAULoywrYwYHZWJomlWor2zgWsZERRa3LqOQmZkcF9_EwyZhcqkFoLSrl682qj1pnwnCHIthZhewh-v00JFA7SGl0O98t4ITeoeIV_27Z5NCpAAAA&shmds=v1_Ac3VAoxVk-e8oiSo_tRoz1KL1hrCmYsdQcNegBp0SHhSe4jVuQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=java+developer&htidocid=ExClM483Fn5rJLHCAAAAAA%3D%3D",
+            "extensions": [
+                "6 days ago",
+                "Full–time"
+            ],
+            "detected_extensions": {
+                "posted_at": "6 days ago",
+                "schedule_type": "Full–time"
+            },
+            "source_link": "https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684",
+            "job_title": "Software Engineer-Java (Bangalore)",
+            "description": "Software Engineer-Java (Bangalore)Dassault Systemes' ENOVIA is the world's leading solution for collaborative product development and lifecycle management. Deployed by global leaders such as Honda, Toyota, Boeing, and Airbus — across 12 industr",
+            "apply_options": [
+                {
+                    "title": "Dassault Systèmes",
+                    "link": "https://www.3ds.com/fr/careers/jobs/software-engineer-java-bangalore-550684?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Foundit",
+                    "link": "https://www.foundit.in/job/software-engineer-javascript-bangalore-dassault-systemes-bengaluru-bangalore-70098641?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Shine",
+                    "link": "https://www.shine.com/jobs/software-engineer-javascript-bangalore/dassault-systemes/19992567?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Jooble",
+                    "link": "https://in.jooble.org/jdp/-8573152379680570603?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "DevsUnite",
+                    "link": "https://devsunite.com/jobs/dassault-systmes-software-engineer-java-bangalore-bengaluru-nov2026-990e0c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "JobLeads",
+                    "link": "https://www.jobleads.com/in/job/software-engineer-java-bangalore--bengaluru--e1dc06f71051a0815af404647cebfb029?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Talent.com",
+                    "link": "https://in.talent.com/view?id=646627195325585728&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                },
+                {
+                    "title": "Mployee.me",
+                    "link": "https://www.mployee.me/jobs/view/software-engineer-javascript-bangalore-in-bangalore-at-dassault-syst%C3%A8mes--jid--449673362344734/s1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+                }
+            ],
+            "job_id": "eyJqb2JfdGl0bGUiOiJTb2Z0d2FyZSBFbmdpbmVlci1KYXZhIChCYW5nYWxvcmUpIiwiY29tcGFueV9uYW1lIjoiRGFzc2F1bHQgU3lzdMOobWVzIiwiaHRpZG9jaWQiOiJFeENsTTQ4M0ZuNXJKTEhDQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJWlFtVnVaMkZzZFhKMUxFdGhjbTVoZEdGcllTeEpibVJwWVEiLCJnbCI6ImluIiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlVMUZWRXBaWjBoRFQzaFVaMmx3VlRKWVdpMVJRMDlXU0VKVmVrTmlNVGxvTFZjMFNIbElVMlJUUzJjMVgxVTRkelZOUmtSWGJIaG5SVEkyUmt0VlVtODJMV1pKZEVSV1pIZElMWFpNY21wdVgxcFJNbnB3VEd0ZmJUbGhNMk5uWDBSRFNqazJWVGRYYkRkRVNtbzJhR0ZUVFhWME5IWndTMlZXZEhGWmIzbEtMV1UzU25vU0YydEZhMWRoWDFkQlRsbFlhakJRUlZCekxUTXllVUZuR2lKQlNFNHdSVGRIYW1wSllrRkdZMG8zVG5OZlluVktjSGczYnpKUVV6VldhelJCIiwiZmN2IjoiMyIsImZjX2lkIjoiRXhDbE00ODNGbjVySkxIQ0FBQUFBQT09In0="
+        }
+    ],
+    "serpapi_pagination": {
+        "next_page_token": "eyJmYyI6IkVxSUVDdUlEUVVSRVlsZGxZblJMTkVsbFJqbElRM1IyTTBsMVgwMWtZMEZDTm1oNlZYVnlUMGh4ZW1KVU5WTXRTRlZ0WjE4MmRESkJOVUY0YjFSWVMxZGxRV2t6VFV0VFpqbDBNMjVCU1ROaFpFODJNRk01U1cxNU5uQnhNMEo1WkhrMFQybGpXVGc1WVRabFowbGpVekJrY1cxaE4yVXhhbGgxVkhVNVpWaFBUVFp5VDJWT1JITTBhR3RsVFZkUlJ6ZFVTbDkzUTJWMVFqSTVVbFUxVWpWR2EzbzRWelEwWXkwMWJUZ3dXR2hoVUZsd2NtZG5SRGRzVjNvM1RraElTbkJuTms0NWExZ3haaTFaYTJ4eFpHdElWbUp2T0d4M1VIaFNTMnhQVkdkQ1VGOVVlR1JQY2tGRVpHRjBTbTFEYUdsRk1XcFlhVTEwWVVNM1VYUk5NMXA1ZEU5cVlUUjVjMjlQVldoVU1tSTRaMHhrZFdkM1NuSk5iR1ZmYlRaTVdDMWtiblJGWW5KaVpWTnNWR1ZNUms5V2JtSXdibVZUZDBkaFVrNW1VVk5sTmt4dmRqQkVNV1ZzVlZJMGJEWlVWSEJ6T0VobFJqaFpSRkppY1hNdFltNUNkRUpCYWprd1ZXdHhWMXBKVTNaamMxVlFYMncwUkhNeWNIaDRhV05vUkdkbVMzWkZUazFNYVVoMFdVd3lka3h2YzJaaE5tb3diM1o2YkhSdmNERmpMWFJsUm1odlowbEdiMVppUWxwcGJtRXpaV2xqYzJWT2EwbEVNM2hqV1d0T1RsTklaR1kxWkhNMFRrTnBkRmt4YkdVellVa3pVVWcyTVdKNFJrbFROVTFyVWxSMmQzY1NGMnRGYTFkaFgxZEJUbGxZYWpCUVJWQnpMVE15ZVVGbkdpSkJTRTR3UlRkR1ozSkdVbUpEWmpKemJsOU1kMk5sTkZkMVRYaG5WM2R3UzFsQiIsImZjdiI6IjMifQ==",
+        "next": "https://serpapi.com/search.json?engine=google_jobs&gl=in&google_domain=google.com&hl=en&location=bengaluru+%2C+India&next_page_token=eyJmYyI6IkVxSUVDdUlEUVVSRVlsZGxZblJMTkVsbFJqbElRM1IyTTBsMVgwMWtZMEZDTm1oNlZYVnlUMGh4ZW1KVU5WTXRTRlZ0WjE4MmRESkJOVUY0YjFSWVMxZGxRV2t6VFV0VFpqbDBNMjVCU1ROaFpFODJNRk01U1cxNU5uQnhNMEo1WkhrMFQybGpXVGc1WVRabFowbGpVekJrY1cxaE4yVXhhbGgxVkhVNVpWaFBUVFp5VDJWT1JITTBhR3RsVFZkUlJ6ZFVTbDkzUTJWMVFqSTVVbFUxVWpWR2EzbzRWelEwWXkwMWJUZ3dXR2hoVUZsd2NtZG5SRGRzVjNvM1RraElTbkJuTms0NWExZ3haaTFaYTJ4eFpHdElWbUp2T0d4M1VIaFNTMnhQVkdkQ1VGOVVlR1JQY2tGRVpHRjBTbTFEYUdsRk1XcFlhVTEwWVVNM1VYUk5NMXA1ZEU5cVlUUjVjMjlQVldoVU1tSTRaMHhrZFdkM1NuSk5iR1ZmYlRaTVdDMWtiblJGWW5KaVpWTnNWR1ZNUms5V2JtSXdibVZUZDBkaFVrNW1VVk5sTmt4dmRqQkVNV1ZzVlZJMGJEWlVWSEJ6T0VobFJqaFpSRkppY1hNdFltNUNkRUpCYWprd1ZXdHhWMXBKVTNaamMxVlFYMncwUkhNeWNIaDRhV05vUkdkbVMzWkZUazFNYVVoMFdVd3lka3h2YzJaaE5tb3diM1o2YkhSdmNERmpMWFJsUm1odlowbEdiMVppUWxwcGJtRXpaV2xqYzJWT2EwbEVNM2hqV1d0T1RsTklaR1kxWkhNMFRrTnBkRmt4YkdVellVa3pVVWcyTVdKNFJrbFROVTFyVWxSMmQzY1NGMnRGYTFkaFgxZEJUbGxZYWpCUVJWQnpMVE15ZVVGbkdpSkJTRTR3UlRkR1ozSkdVbUpEWmpKemJsOU1kMk5sTkZkMVRYaG5WM2R3UzFsQiIsImZjdiI6IjMifQ%3D%3D&q=java+developer"
+    }
+}
